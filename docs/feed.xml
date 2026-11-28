@@ -3,9 +3,9 @@
   <channel>
     <title>DC Sports</title>
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
-    <description>Washington, D.C. sports stories from the last 72 hours</description>
+    <description>Washington, D.C. sports stories from the last 41 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 18:07:18 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 18:27:49 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -13,7 +13,7 @@
       <link>https://www.washingtonsun.com/sports/capitals/inconsistency-panthers-loss</link>
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/capitals/inconsistency-panthers-loss</guid>
       <pubDate>Sat, 28 Nov 2026 13:23:39 GMT</pubDate>
-      <description>Washington Sun · Sat, Nov 28, 8:23 AM EST — Many of Washington's young players and newcomers have been performing well. So why can't they seem to put together a complete game?</description>
+      <description>Washington Sun · Sat 8:23 AM — Many of Washington's young players and newcomers have been performing well. So why can't they seem to put together a complete game?</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
     <item>
@@ -21,7 +21,7 @@
       <link>https://www.nytimes.com/athletic/7816651/2026/11/28/commanders-brandon-aiyuk-dan-quinn-adam-peters/</link>
       <guid isPermaLink="true">https://www.nytimes.com/athletic/7816651/2026/11/28/commanders-brandon-aiyuk-dan-quinn-adam-peters/</guid>
       <pubDate>Sat, 28 Nov 2026 11:00:22 GMT</pubDate>
-      <description>The Athletic · Sat, Nov 28, 6:00 AM EST — After the talented wide receiver acted erratically over the summer, Washington is counting on him to fall in line.</description>
+      <description>The Athletic · Sat 6:00 AM — After the talented wide receiver acted erratically over the summer, Washington is counting on him to fall in line.</description>
       <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
     </item>
     <item>
@@ -29,7 +29,7 @@
       <link>https://www.nytimes.com/athletic/7812986/2026/11/28/nfl-week-12-predictions-betting-picks/</link>
       <guid isPermaLink="true">https://www.nytimes.com/athletic/7812986/2026/11/28/nfl-week-12-predictions-betting-picks/</guid>
       <pubDate>Sat, 28 Nov 2026 10:30:43 GMT</pubDate>
-      <description>The Athletic · Sat, Nov 28, 5:30 AM EST — After going 2-2-1 on the Thanksgiving holiday games, here are our picks for the rest of the Week 12 slate.</description>
+      <description>The Athletic · Sat 5:30 AM — After going 2-2-1 on the Thanksgiving holiday games, here are our picks for the rest of the Week 12 slate.</description>
       <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
     </item>
     <item>
@@ -37,7 +37,7 @@
       <link>https://www.nytimes.com/athletic/7812495/2026/11/27/inter-miami-2026-mls-season-playoff-elimination-messi/</link>
       <guid isPermaLink="true">https://www.nytimes.com/athletic/7812495/2026/11/27/inter-miami-2026-mls-season-playoff-elimination-messi/</guid>
       <pubDate>Sat, 28 Nov 2026 04:01:28 GMT</pubDate>
-      <description>The Athletic · Fri, Nov 27, 11:01 PM EST — It started with early Concacaf Champions Cup elimination, continued with a sudden coaching change and ended with playoff disappointment</description>
+      <description>The Athletic · Fri 11:01 PM — It started with early Concacaf Champions Cup elimination, continued with a sudden coaching change and ended with playoff disappointment</description>
       <source url="https://www.nytimes.com/athletic/rss/football/dcunited/">The Athletic</source>
     </item>
     <item>
@@ -45,7 +45,7 @@
       <link>https://www.washingtonsun.com/sports/capitals/capitals-florida-panthers-loss</link>
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/capitals/capitals-florida-panthers-loss</guid>
       <pubDate>Sat, 28 Nov 2026 00:14:41 GMT</pubDate>
-      <description>Washington Sun · Fri, Nov 27, 7:14 PM EST — Sam Bennett scored with 24 seconds remaining to lift the Panthers to a win.</description>
+      <description>Washington Sun · Fri 7:14 PM — Sam Bennett scored with 24 seconds remaining to lift the Panthers to a win.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
     <item>
@@ -53,7 +53,7 @@
       <link>https://www.washingtonsun.com/sports/colleges/maryland-mens-basketball-oregon</link>
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/colleges/maryland-mens-basketball-oregon</guid>
       <pubDate>Sat, 28 Nov 2026 00:10:13 GMT</pubDate>
-      <description>Washington Sun · Fri, Nov 27, 7:10 PM EST — Mike McNair Jr. and Pharrel Payne each scored 15 points, but it wasn't enough for the Terps.</description>
+      <description>Washington Sun · Fri 7:10 PM — Mike McNair Jr. and Pharrel Payne each scored 15 points, but it wasn't enough for the Terps.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
     <item>
@@ -61,7 +61,7 @@
       <link>https://www.washingtonsun.com/sports/colleges/georgetown-mens-basketball-ucla</link>
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/colleges/georgetown-mens-basketball-ucla</guid>
       <pubDate>Fri, 27 Nov 2026 22:35:43 GMT</pubDate>
-      <description>Washington Sun · Fri, Nov 27, 5:35 PM EST — The Hoyas fell in the third-place game at the Rady Children's Invitational in San Diego.</description>
+      <description>Washington Sun · Fri 5:35 PM — The Hoyas fell in the third-place game at the Rady Children's Invitational in San Diego.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
     <item>
@@ -69,7 +69,7 @@
       <link>https://www.washingtonsun.com/sports/dc-sports-fans-wizards-capitals-spirit-commanders</link>
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/dc-sports-fans-wizards-capitals-spirit-commanders</guid>
       <pubDate>Fri, 27 Nov 2026 18:07:55 GMT</pubDate>
-      <description>Washington Sun · Fri, Nov 27, 1:07 PM EST — As holiday shopping season begins, fans will be looking for everything from a few key wins to a stable head coach.</description>
+      <description>Washington Sun · Fri 1:07 PM — As holiday shopping season begins, fans will be looking for everything from a few key wins to a stable head coach.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
     <item>
@@ -77,7 +77,7 @@
       <link>https://www.washingtonsun.com/sports/nationals/aj-puk-free-agent-signing</link>
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/nationals/aj-puk-free-agent-signing</guid>
       <pubDate>Fri, 27 Nov 2026 16:25:43 GMT</pubDate>
-      <description>Washington Sun · Fri, Nov 27, 11:25 AM EST — The former sixth overall pick hasn’t pitched in the majors since April 2025.</description>
+      <description>Washington Sun · Fri 11:25 AM — The former sixth overall pick hasn’t pitched in the majors since April 2025.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
     <item>
@@ -85,7 +85,7 @@
       <link>https://www.washingtonsun.com/sports/colleges/georgetown-loses-texas-92-83</link>
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/colleges/georgetown-loses-texas-92-83</guid>
       <pubDate>Fri, 27 Nov 2026 11:45:22 GMT</pubDate>
-      <description>Washington Sun · Fri, Nov 27, 6:45 AM EST — Jaland Lowe scored 21 points for the previously undefeated Hoyas. Kayvaun Mulready had 18 and Vincent Iwuchukwu and Elmarco Jackson 17 apiece.</description>
+      <description>Washington Sun · Fri 6:45 AM — Jaland Lowe scored 21 points for the previously undefeated Hoyas. Kayvaun Mulready had 18 and Vincent Iwuchukwu and Elmarco Jackson 17 apiece.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
     <item>
@@ -93,7 +93,7 @@
       <link>https://www.nytimes.com/athletic/7811059/2026/11/27/nhl-playoffs-trade-deadline-thanksgiving/</link>
       <guid isPermaLink="true">https://www.nytimes.com/athletic/7811059/2026/11/27/nhl-playoffs-trade-deadline-thanksgiving/</guid>
       <pubDate>Fri, 27 Nov 2026 11:31:51 GMT</pubDate>
-      <description>The Athletic · Fri, Nov 27, 6:31 AM EST — By U.S. Thanksgiving, GMs across the league want to know what kind of team they have — and to figure out a course forward based on that.</description>
+      <description>The Athletic · Fri 6:31 AM — By U.S. Thanksgiving, GMs across the league want to know what kind of team they have — and to figure out a course forward based on that.</description>
       <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
     </item>
     <item>
@@ -101,7 +101,7 @@
       <link>https://www.nytimes.com/athletic/7814720/2026/11/27/nhl-power-rankings-thanksgiving/</link>
       <guid isPermaLink="true">https://www.nytimes.com/athletic/7814720/2026/11/27/nhl-power-rankings-thanksgiving/</guid>
       <pubDate>Fri, 27 Nov 2026 11:02:09 GMT</pubDate>
-      <description>The Athletic · Fri, Nov 27, 6:02 AM EST — Let's check in with each team’s playoff progress by comparing their current postseason odds to where they started the season.</description>
+      <description>The Athletic · Fri 6:02 AM — Let's check in with each team’s playoff progress by comparing their current postseason odds to where they started the season.</description>
       <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
     </item>
     <item>
@@ -109,7 +109,7 @@
       <link>https://www.nytimes.com/athletic/7812703/2026/11/27/best-worst-free-agent-starter-contracts/</link>
       <guid isPermaLink="true">https://www.nytimes.com/athletic/7812703/2026/11/27/best-worst-free-agent-starter-contracts/</guid>
       <pubDate>Fri, 27 Nov 2026 11:00:10 GMT</pubDate>
-      <description>The Athletic · Fri, Nov 27, 6:00 AM EST — How Tarik Skubal's mega-contract with the Mets will turn out is anyone's guess, but what would it take to join MLB's best or worst deals?</description>
+      <description>The Athletic · Fri 6:00 AM — How Tarik Skubal's mega-contract with the Mets will turn out is anyone's guess, but what would it take to join MLB's best or worst deals?</description>
       <source url="https://www.nytimes.com/athletic/rss/mlb/nationals/">The Athletic</source>
     </item>
     <item>
@@ -117,7 +117,7 @@
       <link>https://www.nytimes.com/athletic/7814833/2026/11/27/mlb-black-friday-free-agent-signings/</link>
       <guid isPermaLink="true">https://www.nytimes.com/athletic/7814833/2026/11/27/mlb-black-friday-free-agent-signings/</guid>
       <pubDate>Fri, 27 Nov 2026 10:30:52 GMT</pubDate>
-      <description>The Athletic · Fri, Nov 27, 5:30 AM EST — The hot stove is about to go cold. Before it does, here are the Black Friday free-agent deals that make the most sense.</description>
+      <description>The Athletic · Fri 5:30 AM — The hot stove is about to go cold. Before it does, here are the Black Friday free-agent deals that make the most sense.</description>
       <source url="https://www.nytimes.com/athletic/rss/mlb/nationals/">The Athletic</source>
     </item>
     <item>
@@ -125,32 +125,8 @@
       <link>https://www.nytimes.com/athletic/7814212/2026/11/27/nationals-bullpen-a-j-puk/</link>
       <guid isPermaLink="true">https://www.nytimes.com/athletic/7814212/2026/11/27/nationals-bullpen-a-j-puk/</guid>
       <pubDate>Fri, 27 Nov 2026 10:23:06 GMT</pubDate>
-      <description>The Athletic · Fri, Nov 27, 5:23 AM EST — The Puk deal is a good encapsulation of how the Nationals are building their bullpen: a lot of risk, but far more upside than last year.</description>
+      <description>The Athletic · Fri 5:23 AM — The Puk deal is a good encapsulation of how the Nationals are building their bullpen: a lot of risk, but far more upside than last year.</description>
       <source url="https://www.nytimes.com/athletic/rss/mlb/nationals/">The Athletic</source>
-    </item>
-    <item>
-      <title>The Caps Snap Their Losing Streak With a 7-3 Win Over Flyers</title>
-      <link>https://www.washingtonsun.com/sports/capitals/capitals-flyers-nov-25</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/capitals/capitals-flyers-nov-25</guid>
-      <pubDate>Thu, 26 Nov 2026 03:16:13 GMT</pubDate>
-      <description>Washington Sun · Wed, Nov 25, 10:16 PM EST — Washington scored four times inside the final three minutes.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>NFL spread, straight-up picks: Jaguars, Commanders top Week 12 confidence rankings</title>
-      <link>https://www.nytimes.com/athletic/7812052/2026/11/25/nfl-spread-straight-up-picks-confidence-jaguars-commanders-week-12/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7812052/2026/11/25/nfl-spread-straight-up-picks-confidence-jaguars-commanders-week-12/</guid>
-      <pubDate>Wed, 25 Nov 2026 19:41:22 GMT</pubDate>
-      <description>The Athletic · Wed, Nov 25, 2:41 PM EST — Nick Kostos ranks straight up and against the spread picks for every Week 12 NFL game.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>Commanders to sign Brandon Aiyuk to practice squad: ‘You can never have enough good players’</title>
-      <link>https://www.nytimes.com/athletic/7806881/2026/11/25/commanders-brandon-aiyuk-signed-practice-squad/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7806881/2026/11/25/commanders-brandon-aiyuk-signed-practice-squad/</guid>
-      <pubDate>Wed, 25 Nov 2026 18:38:34 GMT</pubDate>
-      <description>The Athletic · Wed, Nov 25, 1:38 PM EST — Brandon Aiyuk, 28, was waived by the San Francisco 49ers on Monday and hasn't played in an NFL game in more than two years.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
     </item>
   </channel>
 </rss>
