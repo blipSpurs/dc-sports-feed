@@ -44,10 +44,10 @@ FEEDS = [
     {"name": "The Athletic", "url": "https://www.nytimes.com/athletic/rss/football/dcunited/"},
 ]
 
-MAX_AGE_HOURS = 41          # drop stories older than this
+MAX_AGE_HOURS = 50          # drop stories older than this
 MAX_PER_FEED = 15           # most stories taken from any one feed
 MAX_TOTAL = 90              # most stories in the combined feed (6 feeds x 15)
-SUMMARY_MAX_CHARS = 400     # longer summaries are cut at a word break
+SUMMARY_MAX_CHARS = 500     # longer summaries are cut at a word break
 
 # Put "Source · posting time —" at the start of each summary, so DAKboard
 # always shows them even if it labels every story with the combined feed's
