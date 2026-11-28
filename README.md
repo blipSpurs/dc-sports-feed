@@ -49,14 +49,14 @@ Open `merge_feeds.py` on GitHub, click the pencil icon, edit the **SETTINGS** se
   `{"name": "The Athletic", "url": "https://www.nytimes.com/athletic/rss/football/dcunited/", "keywords": ["D.C. United", "DC United"]},`
 - **Change the time window:** `MAX_AGE_HOURS = 41`
 - **Change how many stories each feed can contribute:** `MAX_PER_FEED = 15`. If you raise it, raise `MAX_TOTAL = 90` too, so the combined feed has room. A good value is the number of feeds times `MAX_PER_FEED`.
-- **Change the summary length:** `SUMMARY_MAX_CHARS = 400`
+- **Change the summary length:** `SUMMARY_MAX_CHARS = 500`
 - **Remove the "Source · time —" label from summaries:** `ADD_SOURCE_AND_TIME_TO_SUMMARY = False`
 
 ## Good to know
 
 - **Timing.** GitHub sometimes starts scheduled runs late when it's busy, and DAKboard checks feeds hourly. A new story can take an hour or more to appear on the screen.
 - **Failures.** If one source can't be reached, that run skips it and lists a warning in the Actions log. If none can be reached, the previous feed stays in place and GitHub emails you that the run failed.
-- **Short feed.** Stories with no posting date are left out, because their age can't be checked. In quiet stretches, like holidays and off-seasons, the 41-hour window may leave only a few stories.
+- **Short feed.** Stories with no posting date are left out, because their age can't be checked. In quiet stretches, like holidays and off-seasons, the 50-hour window may leave only a few stories.
 - **It stays on.** GitHub turns off schedules in repositories with no activity for 60 days. Each run saves the updated feed, which counts as activity.
 - **It's public.** The feed contains only public headlines and short summaries.
 
