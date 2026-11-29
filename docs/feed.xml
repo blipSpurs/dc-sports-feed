@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 13:42:19 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 14:53:02 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -134,14 +134,6 @@
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/nationals/aj-puk-free-agent-signing</guid>
       <pubDate>Fri, 27 Nov 2026 16:25:43 GMT</pubDate>
       <description>Washington Sun · Fri 11:25 AM — The former sixth overall pick hasn’t pitched in the majors since April 2025.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>Georgetown Falls Short Against Texas, Losing 92-83</title>
-      <link>https://www.washingtonsun.com/sports/colleges/georgetown-loses-texas-92-83</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/colleges/georgetown-loses-texas-92-83</guid>
-      <pubDate>Fri, 27 Nov 2026 11:45:22 GMT</pubDate>
-      <description>Washington Sun · Fri 6:45 AM — Jaland Lowe scored 21 points for the previously undefeated Hoyas. Kayvaun Mulready had 18 and Vincent Iwuchukwu and Elmarco Jackson 17 apiece.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
