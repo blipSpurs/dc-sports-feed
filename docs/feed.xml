@@ -5,9 +5,25 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 03:30:52 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 04:39:31 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>Wizards Fire Coach Brian Keefe After a Disappointing Start</title>
+      <link>https://www.washingtonsun.com/sports/wizards/wizards-fire-coach-brian-keefe</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/wizards/wizards-fire-coach-brian-keefe</guid>
+      <pubDate>Sun, 29 Nov 2026 03:59:16 GMT</pubDate>
+      <description>Washington Sun · Sat 10:59 PM — After entering the year with hopes of contending, Washington went 7-13 to open Keefe's third season at the helm.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
+    <item>
+      <title>Washington Wizards fire head coach Brian Keefe: Source</title>
+      <link>https://www.nytimes.com/athletic/7810896/2026/11/28/brian-keefe-fired-washington-wizards/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7810896/2026/11/28/brian-keefe-fired-washington-wizards/</guid>
+      <pubDate>Sun, 29 Nov 2026 03:31:06 GMT</pubDate>
+      <description>The Athletic · Sat 10:31 PM — Keefe compiled a 50-173 record during his tenure as the Wizards’ coach.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
+    </item>
     <item>
       <title>The Caps Have Shown Lots of Promise and Little Consistency</title>
       <link>https://www.washingtonsun.com/sports/capitals/inconsistency-panthers-loss</link>
