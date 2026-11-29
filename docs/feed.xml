@@ -5,15 +5,15 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 19:56:33 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 20:52:26 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
-      <title>Wizards executives explain Brian Keefe’s firing: ‘A sustained absence of effort’</title>
+      <title>Wizards executives explain Brian Keefe’s firing: 'A sustained absence of effort'</title>
       <link>https://www.nytimes.com/athletic/7821435/2026/11/29/wizards-executives-brian-keefe-fired/</link>
       <guid isPermaLink="true">https://www.nytimes.com/athletic/7821435/2026/11/29/wizards-executives-brian-keefe-fired/</guid>
       <pubDate>Sun, 29 Nov 2026 18:24:24 GMT</pubDate>
-      <description>The Athletic · Sun 1:24 PM — After the Wizards lost 10 of their past 13 games, executives wanted to see more fight from their roster</description>
+      <description>The Athletic · Sun 1:24 PM — After the Wizards lost 10 of their past 13 games, executives wanted to see more fight from their roster.</description>
       <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
     </item>
     <item>
@@ -126,14 +126,6 @@
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/colleges/georgetown-mens-basketball-ucla</guid>
       <pubDate>Fri, 27 Nov 2026 22:35:43 GMT</pubDate>
       <description>Washington Sun · Fri 5:35 PM — The Hoyas fell in the third-place game at the Rady Children's Invitational in San Diego.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>A D.C. Sports Fan’s Holiday Wish List</title>
-      <link>https://www.washingtonsun.com/sports/dc-sports-fans-wizards-capitals-spirit-commanders</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/dc-sports-fans-wizards-capitals-spirit-commanders</guid>
-      <pubDate>Fri, 27 Nov 2026 18:07:55 GMT</pubDate>
-      <description>Washington Sun · Fri 1:07 PM — As holiday shopping season begins, fans will be looking for everything from a few key wins to a stable head coach.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
