@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 11:27:07 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 12:26:45 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -150,14 +150,6 @@
       <guid isPermaLink="true">https://www.nytimes.com/athletic/7814833/2026/11/27/mlb-black-friday-free-agent-signings/</guid>
       <pubDate>Fri, 27 Nov 2026 10:30:52 GMT</pubDate>
       <description>The Athletic · Fri 5:30 AM — The hot stove is about to go cold. Before it does, here are the Black Friday free-agent deals that make the most sense.</description>
-      <source url="https://www.nytimes.com/athletic/rss/mlb/nationals/">The Athletic</source>
-    </item>
-    <item>
-      <title>The Nats’ bullpen was abysmal last season. And now? Intriguing</title>
-      <link>https://www.nytimes.com/athletic/7814212/2026/11/27/nationals-bullpen-a-j-puk/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7814212/2026/11/27/nationals-bullpen-a-j-puk/</guid>
-      <pubDate>Fri, 27 Nov 2026 10:23:06 GMT</pubDate>
-      <description>The Athletic · Fri 5:23 AM — The Puk deal is a good encapsulation of how the Nationals are building their bullpen: a lot of risk, but far more upside than last year.</description>
       <source url="https://www.nytimes.com/athletic/rss/mlb/nationals/">The Athletic</source>
     </item>
   </channel>
