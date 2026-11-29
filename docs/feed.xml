@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 09:28:39 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 10:29:37 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>NFL Week 12 what to watch: AFC desperation, Richardson's return, 49ers-Seahawks round 2</title>
+      <link>https://www.nytimes.com/athletic/7812251/2026/11/29/nfl-week-12-what-to-watch-preview-sunday-playbook/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7812251/2026/11/29/nfl-week-12-what-to-watch-preview-sunday-playbook/</guid>
+      <pubDate>Sun, 29 Nov 2026 10:00:46 GMT</pubDate>
+      <description>The Athletic · Sun 5:00 AM — It's a lighter Sunday slate after three days of nail-biting holiday showdowns, but there's still a lot on the line across the NFL.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
     <item>
       <title>Wizards Fire Coach Brian Keefe After a Disappointing Start</title>
       <link>https://www.washingtonsun.com/sports/wizards/wizards-fire-coach-brian-keefe</link>
