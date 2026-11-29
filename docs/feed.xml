@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 17:48:21 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 18:53:27 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>Wizards executives explain Brian Keefe’s firing: ‘A sustained absence of effort’</title>
+      <link>https://www.nytimes.com/athletic/7821435/2026/11/29/wizards-executives-brian-keefe-fired/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7821435/2026/11/29/wizards-executives-brian-keefe-fired/</guid>
+      <pubDate>Sun, 29 Nov 2026 18:24:24 GMT</pubDate>
+      <description>The Athletic · Sun 1:24 PM — After the Wizards lost 10 of their past 13 games, executives wanted to see more fight from their roster</description>
+      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
+    </item>
     <item>
       <title>How to watch Commanders vs. Cardinals: TV channel and streaming options for November 29</title>
       <link>https://www.nytimes.com/athletic/7820833/2026/11/29/commanders-vs-cardinals-stream-how-to-watch-nov-29/</link>
@@ -126,14 +134,6 @@
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/dc-sports-fans-wizards-capitals-spirit-commanders</guid>
       <pubDate>Fri, 27 Nov 2026 18:07:55 GMT</pubDate>
       <description>Washington Sun · Fri 1:07 PM — As holiday shopping season begins, fans will be looking for everything from a few key wins to a stable head coach.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>Looking to Boost Their Bullpen, the Nationals Sign Reliever A.J. Puk</title>
-      <link>https://www.washingtonsun.com/sports/nationals/aj-puk-free-agent-signing</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/nationals/aj-puk-free-agent-signing</guid>
-      <pubDate>Fri, 27 Nov 2026 16:25:43 GMT</pubDate>
-      <description>Washington Sun · Fri 11:25 AM — The former sixth overall pick hasn’t pitched in the majors since April 2025.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
