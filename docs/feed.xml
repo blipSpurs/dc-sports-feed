@@ -5,9 +5,33 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 12:26:45 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 13:42:19 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>How to watch Commanders vs. Cardinals: TV channel and streaming options for November 29</title>
+      <link>https://www.nytimes.com/athletic/7820833/2026/11/29/commanders-vs-cardinals-stream-how-to-watch-nov-29/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7820833/2026/11/29/commanders-vs-cardinals-stream-how-to-watch-nov-29/</guid>
+      <pubDate>Sun, 29 Nov 2026 13:32:21 GMT</pubDate>
+      <description>The Athletic · Sun 8:32 AM — Find out how to watch the Washington Commanders play the Arizona Cardinals, with time, TV channel and streaming information.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
+    <item>
+      <title>The Caps Beat the Blues, 4-1, For a Much-Needed Win</title>
+      <link>https://www.washingtonsun.com/sports/capitals/capitals-blues-nov-28</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/capitals/capitals-blues-nov-28</guid>
+      <pubDate>Sun, 29 Nov 2026 12:47:52 GMT</pubDate>
+      <description>Washington Sun · Sun 7:47 AM — Iyla Protas, Pierre-Luc Dubois, Anthony Beauvillier and Boone Jenner all scored for Washington.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
+    <item>
+      <title>Maryland Blows a 20-Point Lead to Penn State to Lose Season Finale</title>
+      <link>https://www.washingtonsun.com/sports/colleges/maryland-penn-state-nov-28</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/colleges/maryland-penn-state-nov-28</guid>
+      <pubDate>Sun, 29 Nov 2026 12:41:58 GMT</pubDate>
+      <description>Washington Sun · Sun 7:41 AM — The Terps finish the season at 4-8, and await word on who will be the team's next head coach.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>Who says no? 6 mock trades as market for Washington's Dylan Crews remains hot</title>
       <link>https://www.nytimes.com/athletic/7820146/2026/11/29/dylan-crews-nationals-mock-trades/</link>
@@ -119,38 +143,6 @@
       <pubDate>Fri, 27 Nov 2026 11:45:22 GMT</pubDate>
       <description>Washington Sun · Fri 6:45 AM — Jaland Lowe scored 21 points for the previously undefeated Hoyas. Kayvaun Mulready had 18 and Vincent Iwuchukwu and Elmarco Jackson 17 apiece.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>NHL playoff tiers, buyers and sellers: Where each team stands at U.S. Thanksgiving</title>
-      <link>https://www.nytimes.com/athletic/7811059/2026/11/27/nhl-playoffs-trade-deadline-thanksgiving/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7811059/2026/11/27/nhl-playoffs-trade-deadline-thanksgiving/</guid>
-      <pubDate>Fri, 27 Nov 2026 11:31:51 GMT</pubDate>
-      <description>The Athletic · Fri 6:31 AM — By U.S. Thanksgiving, GMs across the league want to know what kind of team they have — and to figure out a course forward based on that.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
-    </item>
-    <item>
-      <title>NHL Power Rankings: Checking in on the playoff race at American Thanksgiving</title>
-      <link>https://www.nytimes.com/athletic/7814720/2026/11/27/nhl-power-rankings-thanksgiving/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7814720/2026/11/27/nhl-power-rankings-thanksgiving/</guid>
-      <pubDate>Fri, 27 Nov 2026 11:02:09 GMT</pubDate>
-      <description>The Athletic · Fri 6:02 AM — Let's check in with each team’s playoff progress by comparing their current postseason odds to where they started the season.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
-    </item>
-    <item>
-      <title>Scherzer? Strasburg? Let's rank MLB's best and worst free-agent starter mega-deals</title>
-      <link>https://www.nytimes.com/athletic/7812703/2026/11/27/best-worst-free-agent-starter-contracts/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7812703/2026/11/27/best-worst-free-agent-starter-contracts/</guid>
-      <pubDate>Fri, 27 Nov 2026 11:00:10 GMT</pubDate>
-      <description>The Athletic · Fri 6:00 AM — How Tarik Skubal's mega-contract with the Mets will turn out is anyone's guess, but what would it take to join MLB's best or worst deals?</description>
-      <source url="https://www.nytimes.com/athletic/rss/mlb/nationals/">The Athletic</source>
-    </item>
-    <item>
-      <title>MLB's Black Friday shopping list: Eight free agents and their ideal landing spots</title>
-      <link>https://www.nytimes.com/athletic/7814833/2026/11/27/mlb-black-friday-free-agent-signings/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7814833/2026/11/27/mlb-black-friday-free-agent-signings/</guid>
-      <pubDate>Fri, 27 Nov 2026 10:30:52 GMT</pubDate>
-      <description>The Athletic · Fri 5:30 AM — The hot stove is about to go cold. Before it does, here are the Black Friday free-agent deals that make the most sense.</description>
-      <source url="https://www.nytimes.com/athletic/rss/mlb/nationals/">The Athletic</source>
     </item>
   </channel>
 </rss>
