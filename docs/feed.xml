@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 01:16:31 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 02:43:02 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -21,7 +21,7 @@
       <link>https://www.nytimes.com/athletic/7822681/2026/11/29/commanders-cardinals-nfl-week-12-score-result-takeaways/</link>
       <guid isPermaLink="true">https://www.nytimes.com/athletic/7822681/2026/11/29/commanders-cardinals-nfl-week-12-score-result-takeaways/</guid>
       <pubDate>Mon, 30 Nov 2026 00:36:57 GMT</pubDate>
-      <description>The Athletic · Sun 7:36 PM — Washington hardly impressed in getting back to .500, but the Commanders' problems pale in comparison to Arizona's struggles</description>
+      <description>The Athletic · Sun 7:36 PM — Washington hardly impressed in getting back to .500, but the Commanders' problems pale in comparison to Arizona's struggles.</description>
       <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
     </item>
     <item>
@@ -119,22 +119,6 @@
       <pubDate>Sat, 28 Nov 2026 04:01:28 GMT</pubDate>
       <description>The Athletic · Fri 11:01 PM — It started with early Concacaf Champions Cup elimination, continued with a sudden coaching change and ended with playoff disappointment</description>
       <source url="https://www.nytimes.com/athletic/rss/football/dcunited/">The Athletic</source>
-    </item>
-    <item>
-      <title>Capitals Surrender a Last-Minute Goal in a 3-2 Loss to Florida</title>
-      <link>https://www.washingtonsun.com/sports/capitals/capitals-florida-panthers-loss</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/capitals/capitals-florida-panthers-loss</guid>
-      <pubDate>Sat, 28 Nov 2026 00:14:41 GMT</pubDate>
-      <description>Washington Sun · Fri 7:14 PM — Sam Bennett scored with 24 seconds remaining to lift the Panthers to a win.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>Struggling Maryland Loses to Oregon, 88-73</title>
-      <link>https://www.washingtonsun.com/sports/colleges/maryland-mens-basketball-oregon</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/colleges/maryland-mens-basketball-oregon</guid>
-      <pubDate>Sat, 28 Nov 2026 00:10:13 GMT</pubDate>
-      <description>Washington Sun · Fri 7:10 PM — Mike McNair Jr. and Pharrel Payne each scored 15 points, but it wasn't enough for the Terps.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
 </rss>
