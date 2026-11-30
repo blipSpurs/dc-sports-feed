@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:48:08 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 16:07:56 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -119,14 +119,6 @@
       <pubDate>Sun, 29 Nov 2026 03:31:06 GMT</pubDate>
       <description>The Athletic · Sat 10:31 PM — Keefe compiled a 50-173 record during his tenure as the Wizards’ coach.</description>
       <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
-    </item>
-    <item>
-      <title>The Caps Have Shown Lots of Promise and Little Consistency</title>
-      <link>https://www.washingtonsun.com/sports/capitals/inconsistency-panthers-loss</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/capitals/inconsistency-panthers-loss</guid>
-      <pubDate>Sat, 28 Nov 2026 13:23:39 GMT</pubDate>
-      <description>Washington Sun · Sat 8:23 AM — Many of Washington's young players and newcomers have been performing well. So why can't they seem to put together a complete game?</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
 </rss>
