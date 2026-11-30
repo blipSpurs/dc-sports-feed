@@ -5,9 +5,25 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 23:48:59 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 01:16:31 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>The Commanders Wake Up in Time to Beat the Cardinals, 27-17</title>
+      <link>https://www.washingtonsun.com/sports/commanders/commanders-cardinals-week-12</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/commanders-cardinals-week-12</guid>
+      <pubDate>Mon, 30 Nov 2026 00:40:30 GMT</pubDate>
+      <description>Washington Sun · Sun 7:40 PM — After a sluggish start against a shorthanded opponent, Washington handled business with 20 points in the second half.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
+    <item>
+      <title>Commanders' offense breaks loose late vs. hopeless Cardinals. Are they back in playoff mix?</title>
+      <link>https://www.nytimes.com/athletic/7822681/2026/11/29/commanders-cardinals-nfl-week-12-score-result-takeaways/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7822681/2026/11/29/commanders-cardinals-nfl-week-12-score-result-takeaways/</guid>
+      <pubDate>Mon, 30 Nov 2026 00:36:57 GMT</pubDate>
+      <description>The Athletic · Sun 7:36 PM — Washington hardly impressed in getting back to .500, but the Commanders' problems pale in comparison to Arizona's struggles</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
     <item>
       <title>Wizards executives explain Brian Keefe’s firing: 'A sustained absence of effort'</title>
       <link>https://www.nytimes.com/athletic/7821435/2026/11/29/wizards-executives-brian-keefe-fired/</link>
@@ -118,14 +134,6 @@
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/colleges/maryland-mens-basketball-oregon</guid>
       <pubDate>Sat, 28 Nov 2026 00:10:13 GMT</pubDate>
       <description>Washington Sun · Fri 7:10 PM — Mike McNair Jr. and Pharrel Payne each scored 15 points, but it wasn't enough for the Terps.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>Georgetown Can't Keep Up With No. 6 UCLA in 75-63 Loss</title>
-      <link>https://www.washingtonsun.com/sports/colleges/georgetown-mens-basketball-ucla</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/colleges/georgetown-mens-basketball-ucla</guid>
-      <pubDate>Fri, 27 Nov 2026 22:35:43 GMT</pubDate>
-      <description>Washington Sun · Fri 5:35 PM — The Hoyas fell in the third-place game at the Rady Children's Invitational in San Diego.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
