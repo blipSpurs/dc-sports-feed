@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 16:07:56 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:35:09 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>NBA Power Rankings: Grizzlies roar into contenders tier but Spurs still at the top</title>
+      <link>https://www.nytimes.com/athletic/7824771/2026/11/30/nba-power-rankings-grizzlies-spurs-lakers/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7824771/2026/11/30/nba-power-rankings-grizzlies-spurs-lakers/</guid>
+      <pubDate>Mon, 30 Nov 2026 16:34:43 GMT</pubDate>
+      <description>The Athletic · Mon 11:34 AM — Which new faces have helped their teams this season and which ones have made less of a positive impact?</description>
+      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
+    </item>
     <item>
       <title>The Verdict: Road to MLS Cup is wide open after Nashville, Miami fall early. Is that a good thing?</title>
       <link>https://www.nytimes.com/athletic/7824007/2026/11/30/mls-cup-playoffs-upsets-nashville-miami-round-one/</link>
