@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 12:04:17 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:23:46 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -105,14 +105,6 @@
       <source url="https://www.nytimes.com/athletic/rss/mlb/nationals/">The Athletic</source>
     </item>
     <item>
-      <title>NFL Week 12 what to watch: AFC desperation, Richardson's return, 49ers-Seahawks round 2</title>
-      <link>https://www.nytimes.com/athletic/7812251/2026/11/29/nfl-week-12-what-to-watch-preview-sunday-playbook/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7812251/2026/11/29/nfl-week-12-what-to-watch-preview-sunday-playbook/</guid>
-      <pubDate>Sun, 29 Nov 2026 10:00:46 GMT</pubDate>
-      <description>The Athletic · Sun 5:00 AM — It's a lighter Sunday slate after three days of nail-biting holiday showdowns, but there's still a lot on the line across the NFL.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
       <title>Wizards Fire Coach Brian Keefe After a Disappointing Start</title>
       <link>https://www.washingtonsun.com/sports/wizards/wizards-fire-coach-brian-keefe</link>
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/wizards/wizards-fire-coach-brian-keefe</guid>
@@ -135,22 +127,6 @@
       <pubDate>Sat, 28 Nov 2026 13:23:39 GMT</pubDate>
       <description>Washington Sun · Sat 8:23 AM — Many of Washington's young players and newcomers have been performing well. So why can't they seem to put together a complete game?</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>Signing Brandon Aiyuk will put the Commanders' organization to the test</title>
-      <link>https://www.nytimes.com/athletic/7816651/2026/11/28/commanders-brandon-aiyuk-dan-quinn-adam-peters/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7816651/2026/11/28/commanders-brandon-aiyuk-dan-quinn-adam-peters/</guid>
-      <pubDate>Sat, 28 Nov 2026 11:00:22 GMT</pubDate>
-      <description>The Athletic · Sat 6:00 AM — After the talented wide receiver acted erratically over the summer, Washington is counting on him to fall in line.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>NFL Week 12 ATS picks: Can 49ers beat Seahawks and lock up NFC West without Brock Purdy?</title>
-      <link>https://www.nytimes.com/athletic/7812986/2026/11/28/nfl-week-12-predictions-betting-picks/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7812986/2026/11/28/nfl-week-12-predictions-betting-picks/</guid>
-      <pubDate>Sat, 28 Nov 2026 10:30:43 GMT</pubDate>
-      <description>The Athletic · Sat 5:30 AM — After going 2-2-1 on the Thanksgiving holiday games, here are our picks for the rest of the Week 12 slate.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
     </item>
   </channel>
 </rss>
