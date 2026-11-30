@@ -5,9 +5,33 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 09:32:40 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 10:50:55 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>Wizards believe they're still on the right path, but history is a drag on their plans</title>
+      <link>https://www.nytimes.com/athletic/7821950/2026/11/30/wizards-rebuild-plan-history-brian-keefe-firing/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7821950/2026/11/30/wizards-rebuild-plan-history-brian-keefe-firing/</guid>
+      <pubDate>Mon, 30 Nov 2026 10:45:17 GMT</pubDate>
+      <description>The Athletic · Mon 5:45 AM — The Wizards need to identify an up-and-coming coach who can grow with their young group. Is Adam Caporn that coach?</description>
+      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
+    </item>
+    <item>
+      <title>November Reign: In One Month, the Commanders Turned Their Season Around</title>
+      <link>https://www.washingtonsun.com/sports/commanders/commanders-cardinals-adam-peters-aiyuk</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/commanders-cardinals-adam-peters-aiyuk</guid>
+      <pubDate>Mon, 30 Nov 2026 10:20:00 GMT</pubDate>
+      <description>Washington Sun · Mon 5:20 AM — At 5-5-1, Washington will enter December fully transformed.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
+    <item>
+      <title>What’s Next for the Wizards? Five Questions After Brian Keefe’s Firing</title>
+      <link>https://www.washingtonsun.com/sports/wizards/wizards-brian-keefe-questions-takeaways</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/wizards/wizards-brian-keefe-questions-takeaways</guid>
+      <pubDate>Mon, 30 Nov 2026 10:05:00 GMT</pubDate>
+      <description>Washington Sun · Mon 5:05 AM — Washington has a losing record, an underperforming roster and now an interim coach.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>The Commanders Wake Up in Time to Beat the Cardinals, 27-17</title>
       <link>https://www.washingtonsun.com/sports/commanders/commanders-cardinals-week-12</link>
