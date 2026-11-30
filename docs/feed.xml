@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 17:35:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:34:52 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>Commanders WR Antonio Williams injures meniscus, increasing focus on Brandon Aiyuk</title>
+      <link>https://www.nytimes.com/athletic/7825326/2026/11/30/antonio-williams-commanders-injury-update-brandon-aiyuk/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7825326/2026/11/30/antonio-williams-commanders-injury-update-brandon-aiyuk/</guid>
+      <pubDate>Mon, 30 Nov 2026 18:14:25 GMT</pubDate>
+      <description>The Athletic · Mon 1:14 PM — Williams' absence, combined with other losses at receiver and offensive inefficiency, could prompt Washington to turn to its newest option.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
     <item>
       <title>NBA Power Rankings: Grizzlies roar into contenders tier but Spurs still at the top</title>
       <link>https://www.nytimes.com/athletic/7824771/2026/11/30/nba-power-rankings-grizzlies-spurs-lakers/</link>
