@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 05:50:25 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:37:26 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -111,14 +111,6 @@
       <pubDate>Sat, 28 Nov 2026 10:30:43 GMT</pubDate>
       <description>The Athletic · Sat 5:30 AM — After going 2-2-1 on the Thanksgiving holiday games, here are our picks for the rest of the Week 12 slate.</description>
       <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>Inter Miami's MLS title defense goes up in flames: Messi &amp; Co.'s debacle of a 2026</title>
-      <link>https://www.nytimes.com/athletic/7812495/2026/11/27/inter-miami-2026-mls-season-playoff-elimination-messi/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7812495/2026/11/27/inter-miami-2026-mls-season-playoff-elimination-messi/</guid>
-      <pubDate>Sat, 28 Nov 2026 04:01:28 GMT</pubDate>
-      <description>The Athletic · Fri 11:01 PM — It started with early Concacaf Champions Cup elimination, continued with a sudden coaching change and ended with playoff disappointment</description>
-      <source url="https://www.nytimes.com/athletic/rss/football/dcunited/">The Athletic</source>
     </item>
   </channel>
 </rss>
