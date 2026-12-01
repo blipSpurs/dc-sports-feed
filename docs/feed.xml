@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 15:14:21 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 17:23:39 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -191,14 +191,6 @@
       <pubDate>Sun, 29 Nov 2026 18:24:24 GMT</pubDate>
       <description>The Athletic · Sun 1:24 PM — After the Wizards lost 10 of their past 13 games, executives wanted to see more fight from their roster.</description>
       <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
-    </item>
-    <item>
-      <title>How to watch Commanders vs. Cardinals: TV channel and streaming options for November 29</title>
-      <link>https://www.nytimes.com/athletic/7820833/2026/11/29/commanders-vs-cardinals-stream-how-to-watch-nov-29/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7820833/2026/11/29/commanders-vs-cardinals-stream-how-to-watch-nov-29/</guid>
-      <pubDate>Sun, 29 Nov 2026 13:32:21 GMT</pubDate>
-      <description>The Athletic · Sun 8:32 AM — Find out how to watch the Washington Commanders play the Arizona Cardinals, with time, TV channel and streaming information.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
     </item>
   </channel>
 </rss>
