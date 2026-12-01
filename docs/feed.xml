@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 02:42:34 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 05:06:00 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>Wizards Fall to Hornets in Third Straight Loss, 115-103</title>
+      <link>https://www.washingtonsun.com/sports/wizards/wizards-hornets-score-11-30-2026</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/wizards/wizards-hornets-score-11-30-2026</guid>
+      <pubDate>Tue, 01 Dec 2026 03:22:19 GMT</pubDate>
+      <description>Washington Sun · Mon 10:22 PM — Washington has lost three straight and 11 of 14.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>GOP Leadership Is Trying to Move the College Sports Bill</title>
       <link>https://www.washingtonsun.com/congress/congress-gop-leadership-pcsa-college-sports-bill</link>
@@ -151,14 +159,6 @@
       <pubDate>Sun, 29 Nov 2026 11:00:54 GMT</pubDate>
       <description>The Athletic · Sun 6:00 AM — Dylan Crews remains a very popular target among teams with outfield needs, but what is a reasonable return for the Nats' outfielder?</description>
       <source url="https://www.nytimes.com/athletic/rss/mlb/nationals/">The Athletic</source>
-    </item>
-    <item>
-      <title>Wizards Fire Coach Brian Keefe After a Disappointing Start</title>
-      <link>https://www.washingtonsun.com/sports/wizards/wizards-fire-coach-brian-keefe</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/wizards/wizards-fire-coach-brian-keefe</guid>
-      <pubDate>Sun, 29 Nov 2026 03:59:16 GMT</pubDate>
-      <description>Washington Sun · Sat 10:59 PM — After entering the year with hopes of contending, Washington went 7-13 to open Keefe's third season at the helm.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
     <item>
       <title>Washington Wizards fire head coach Brian Keefe after disappointing 7-13 start</title>
