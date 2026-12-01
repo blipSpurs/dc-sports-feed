@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 07:24:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 10:15:54 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>Who or What Is to Blame for the Commanders’ Inconsistent Run Game?</title>
+      <link>https://www.washingtonsun.com/sports/commanders/commanders-run-game-cardinals</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/commanders-run-game-cardinals</guid>
+      <pubDate>Tue, 01 Dec 2026 10:05:00 GMT</pubDate>
+      <description>Washington Sun · Tue 5:05 AM — Washington averaged a paltry 2.7 yards a carry against the Cardinals.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>Wizards Fall to Hornets in Third Straight Loss, 115-103</title>
       <link>https://www.washingtonsun.com/sports/wizards/wizards-hornets-score-11-30-2026</link>
@@ -142,14 +150,6 @@
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/capitals/capitals-blues-nov-28</guid>
       <pubDate>Sun, 29 Nov 2026 12:47:52 GMT</pubDate>
       <description>Washington Sun · Sun 7:47 AM — Iyla Protas, Pierre-Luc Dubois, Anthony Beauvillier and Boone Jenner all scored for Washington.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>Maryland Blows a 20-Point Lead to Penn State to Lose Season Finale</title>
-      <link>https://www.washingtonsun.com/sports/colleges/maryland-penn-state-nov-28</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/colleges/maryland-penn-state-nov-28</guid>
-      <pubDate>Sun, 29 Nov 2026 12:41:58 GMT</pubDate>
-      <description>Washington Sun · Sun 7:41 AM — The Terps finish the season at 4-8, and await word on who will be the team's next head coach.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
     <item>
