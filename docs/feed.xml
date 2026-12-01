@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 12:50:26 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 15:14:21 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>NFL Week 13 Power Rankings: You decide</title>
+      <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-13/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-13/</guid>
+      <pubDate>Tue, 01 Dec 2026 14:33:20 GMT</pubDate>
+      <description>The Athletic · Tue 9:33 AM</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
     <item>
       <title>The Nationals are in a perfect spot to start spending. They haven’t</title>
       <link>https://www.nytimes.com/athletic/7826721/2026/12/01/nationals-payroll-free-agency-lockout/</link>
@@ -81,6 +89,14 @@
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
     <item>
+      <title>NHL Playoffs 2026: Latest projections</title>
+      <link>https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/</guid>
+      <pubDate>Mon, 30 Nov 2026 18:48:46 GMT</pubDate>
+      <description>The Athletic · Mon 1:48 PM</description>
+      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
+    </item>
+    <item>
       <title>Commanders WR Antonio Williams injures meniscus, increasing focus on Brandon Aiyuk</title>
       <link>https://www.nytimes.com/athletic/7825326/2026/11/30/antonio-williams-commanders-injury-update-brandon-aiyuk/</link>
       <guid isPermaLink="true">https://www.nytimes.com/athletic/7825326/2026/11/30/antonio-williams-commanders-injury-update-brandon-aiyuk/</guid>
@@ -95,6 +111,14 @@
       <pubDate>Mon, 30 Nov 2026 16:34:43 GMT</pubDate>
       <description>The Athletic · Mon 11:34 AM — Which new faces have helped their teams this season and which ones have made less of a positive impact?</description>
       <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
+    </item>
+    <item>
+      <title>NHL 2026-27: Schedule, game projections and scores</title>
+      <link>https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/scores-schedule-win-probabilities/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/scores-schedule-win-probabilities/</guid>
+      <pubDate>Mon, 30 Nov 2026 12:58:43 GMT</pubDate>
+      <description>The Athletic · Mon 7:58 AM</description>
+      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
     </item>
     <item>
       <title>The Verdict: Road to MLS Cup is wide open after Nashville, Miami fall early. Is that a good thing?</title>
@@ -119,6 +143,14 @@
       <pubDate>Mon, 30 Nov 2026 10:45:17 GMT</pubDate>
       <description>The Athletic · Mon 5:45 AM — The Wizards need to identify an up-and-coming coach who can grow with their young group. Is Adam Caporn that coach?</description>
       <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
+    </item>
+    <item>
+      <title>NHL Playoffs 2026: Latest bracket projections</title>
+      <link>https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/bracket/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/bracket/</guid>
+      <pubDate>Mon, 30 Nov 2026 10:30:46 GMT</pubDate>
+      <description>The Athletic · Mon 5:30 AM</description>
+      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
     </item>
     <item>
       <title>November Reign: In One Month, the Commanders Turned Their Season Around</title>
@@ -167,22 +199,6 @@
       <pubDate>Sun, 29 Nov 2026 13:32:21 GMT</pubDate>
       <description>The Athletic · Sun 8:32 AM — Find out how to watch the Washington Commanders play the Arizona Cardinals, with time, TV channel and streaming information.</description>
       <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>The Caps Beat the Blues, 4-1, For a Much-Needed Win</title>
-      <link>https://www.washingtonsun.com/sports/capitals/capitals-blues-nov-28</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/capitals/capitals-blues-nov-28</guid>
-      <pubDate>Sun, 29 Nov 2026 12:47:52 GMT</pubDate>
-      <description>Washington Sun · Sun 7:47 AM — Iyla Protas, Pierre-Luc Dubois, Anthony Beauvillier and Boone Jenner all scored for Washington.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>Who says no? 6 mock trades as market for Washington's Dylan Crews remains hot</title>
-      <link>https://www.nytimes.com/athletic/7820146/2026/11/29/dylan-crews-nationals-mock-trades/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7820146/2026/11/29/dylan-crews-nationals-mock-trades/</guid>
-      <pubDate>Sun, 29 Nov 2026 11:00:54 GMT</pubDate>
-      <description>The Athletic · Sun 6:00 AM — Dylan Crews remains a very popular target among teams with outfield needs, but what is a reasonable return for the Nats' outfielder?</description>
-      <source url="https://www.nytimes.com/athletic/rss/mlb/nationals/">The Athletic</source>
     </item>
   </channel>
 </rss>
