@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 05:06:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 07:24:04 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -159,14 +159,6 @@
       <pubDate>Sun, 29 Nov 2026 11:00:54 GMT</pubDate>
       <description>The Athletic · Sun 6:00 AM — Dylan Crews remains a very popular target among teams with outfield needs, but what is a reasonable return for the Nats' outfielder?</description>
       <source url="https://www.nytimes.com/athletic/rss/mlb/nationals/">The Athletic</source>
-    </item>
-    <item>
-      <title>Washington Wizards fire head coach Brian Keefe after disappointing 7-13 start</title>
-      <link>https://www.nytimes.com/athletic/7810896/2026/11/28/brian-keefe-fired-washington-wizards/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7810896/2026/11/28/brian-keefe-fired-washington-wizards/</guid>
-      <pubDate>Sun, 29 Nov 2026 03:31:06 GMT</pubDate>
-      <description>The Athletic · Sat 10:31 PM — Keefe compiled a 50-173 record during his tenure as the Wizards’ coach.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
     </item>
   </channel>
 </rss>
