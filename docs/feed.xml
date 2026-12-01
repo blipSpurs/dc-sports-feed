@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 19:24:24 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 21:35:32 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>Maryland Football Is Expected to Hire Western Michigan Coach Lance Taylor</title>
+      <link>https://www.washingtonsun.com/sports/colleges/maryland-football-hire-lance-taylor</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/colleges/maryland-football-hire-lance-taylor</guid>
+      <pubDate>Tue, 01 Dec 2026 20:40:20 GMT</pubDate>
+      <description>Washington Sun · Tue 3:40 PM — An Alabama native, Taylor went 28-23 in four seasons with the Broncos.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>NFL Week 13 Power Rankings: You decide</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-13/</link>
@@ -183,14 +191,6 @@
       <pubDate>Mon, 30 Nov 2026 00:36:57 GMT</pubDate>
       <description>The Athletic · Sun 7:36 PM — Washington hardly impressed in getting back to .500, but the Commanders' problems pale in comparison to Arizona's struggles.</description>
       <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>Wizards executives explain Brian Keefe’s firing: 'A sustained absence of effort'</title>
-      <link>https://www.nytimes.com/athletic/7821435/2026/11/29/wizards-executives-brian-keefe-fired/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7821435/2026/11/29/wizards-executives-brian-keefe-fired/</guid>
-      <pubDate>Sun, 29 Nov 2026 18:24:24 GMT</pubDate>
-      <description>The Athletic · Sun 1:24 PM — After the Wizards lost 10 of their past 13 games, executives wanted to see more fight from their roster.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
     </item>
   </channel>
 </rss>
