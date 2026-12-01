@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:31:21 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 02:42:34 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>GOP Leadership Is Trying to Move the College Sports Bill</title>
+      <link>https://www.washingtonsun.com/congress/congress-gop-leadership-pcsa-college-sports-bill</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/congress/congress-gop-leadership-pcsa-college-sports-bill</guid>
+      <pubDate>Tue, 01 Dec 2026 02:15:09 GMT</pubDate>
+      <description>Washington Sun · Mon 9:15 PM — The Senate-passed measure still faces hurdles after GOP leaders met with members, Trump advisers and industry representatives.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>Nationals Add Another Lefty Reliever to Their Bullpen</title>
       <link>https://www.washingtonsun.com/sports/nationals/nationals-free-agent-signing-taylor-hearn</link>
