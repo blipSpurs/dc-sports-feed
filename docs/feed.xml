@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 23:14:24 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:31:21 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>Nationals Add Another Lefty Reliever to Their Bullpen</title>
+      <link>https://www.washingtonsun.com/sports/nationals/nationals-free-agent-signing-taylor-hearn</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/nationals/nationals-free-agent-signing-taylor-hearn</guid>
+      <pubDate>Mon, 30 Nov 2026 23:19:00 GMT</pubDate>
+      <description>Washington Sun · Mon 6:19 PM — Washington signed Taylor Hearn to a one-year deal that includes a club option for a second season.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>New York Knicks Reportedly Plan to Skip White House Visit</title>
       <link>https://www.washingtonsun.com/us-news/new-york-knicks-skip-white-house-visit</link>
