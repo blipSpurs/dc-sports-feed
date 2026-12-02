@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 21:06:14 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 22:55:01 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>After landing with Commanders, Brandon Aiyuk says ‘everything worked out’ as he wanted</title>
+      <link>https://www.nytimes.com/athletic/7831702/2026/12/02/brandon-aiyuk-commanders-press-conference-social-media/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7831702/2026/12/02/brandon-aiyuk-commanders-press-conference-social-media/</guid>
+      <pubDate>Wed, 02 Dec 2026 21:58:19 GMT</pubDate>
+      <description>The Athletic · Wed 4:58 PM — The veteran receiver said Wednesday he is excited for a fresh start and "new everything" as he ramps up with the Commanders.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
     <item>
       <title>NFL spread, straight-up picks: Broncos, Lions, Texans top Week 13 confidence rankings</title>
       <link>https://www.nytimes.com/athletic/7831335/2026/12/02/nfl-spread-straight-up-picks-confidence-broncos-lions-texans-week-13/</link>
@@ -174,14 +182,6 @@
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/nationals/nationals-free-agent-signing-taylor-hearn</guid>
       <pubDate>Mon, 30 Nov 2026 23:19:00 GMT</pubDate>
       <description>Washington Sun · Mon 6:19 PM — Washington signed Taylor Hearn to a one-year deal that includes a club option for a second season.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>New York Knicks Reportedly Plan to Skip White House Visit</title>
-      <link>https://www.washingtonsun.com/us-news/new-york-knicks-skip-white-house-visit</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/us-news/new-york-knicks-skip-white-house-visit</guid>
-      <pubDate>Mon, 30 Nov 2026 20:23:27 GMT</pubDate>
-      <description>Washington Sun · Mon 3:23 PM — James Dolan, the team’s owner and a longtime friend of Donald Trump’s, announced in June that the Knicks had accepted the White House’s invitation.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
