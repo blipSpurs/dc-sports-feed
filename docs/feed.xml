@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 14:11:15 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:43:00 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>D.C. Council Paves the Way for a $410 Million Face-Lift of Nats Park</title>
+      <link>https://www.washingtonsun.com/sports/nationals-park-renovation-dc-council</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/nationals-park-renovation-dc-council</guid>
+      <pubDate>Wed, 02 Dec 2026 14:11:50 GMT</pubDate>
+      <description>Washington Sun · Wed 9:11 AM — The decision comes amid a broader public spending spree on sports facilities in the District.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>The Caps Beat the Canucks, 3-0, For First Shutout of the Season</title>
       <link>https://www.washingtonsun.com/sports/capitals/capitals-canucks-dec-1</link>
@@ -49,7 +57,7 @@
       <source url="https://www.nytimes.com/athletic/rss/mlb/nationals/">The Athletic</source>
     </item>
     <item>
-      <title>NHL arena attendance check-in: Mammoth, Jets surge while Senators, Canucks dip</title>
+      <title>NHL arena attendance check-in: Mammoth, Sabres surge while Senators, Canucks dip</title>
       <link>https://www.nytimes.com/athletic/7828920/2026/12/02/nhl-arena-attendance-mammoth-jets-senators-canucks/</link>
       <guid isPermaLink="true">https://www.nytimes.com/athletic/7828920/2026/12/02/nhl-arena-attendance-mammoth-jets-senators-canucks/</guid>
       <pubDate>Wed, 02 Dec 2026 10:30:11 GMT</pubDate>
@@ -191,14 +199,6 @@
       <pubDate>Mon, 30 Nov 2026 16:34:43 GMT</pubDate>
       <description>The Athletic · Mon 11:34 AM — Which new faces have helped their teams this season and which ones have made less of a positive impact?</description>
       <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
-    </item>
-    <item>
-      <title>NHL 2026-27: Schedule, game projections and scores</title>
-      <link>https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/scores-schedule-win-probabilities/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/scores-schedule-win-probabilities/</guid>
-      <pubDate>Mon, 30 Nov 2026 12:58:43 GMT</pubDate>
-      <description>The Athletic · Mon 7:58 AM</description>
-      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
     </item>
   </channel>
 </rss>
