@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 11:51:18 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 14:11:15 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -199,46 +199,6 @@
       <pubDate>Mon, 30 Nov 2026 12:58:43 GMT</pubDate>
       <description>The Athletic · Mon 7:58 AM</description>
       <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
-    </item>
-    <item>
-      <title>The Verdict: Road to MLS Cup is wide open after Nashville, Miami fall early. Is that a good thing?</title>
-      <link>https://www.nytimes.com/athletic/7824007/2026/11/30/mls-cup-playoffs-upsets-nashville-miami-round-one/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7824007/2026/11/30/mls-cup-playoffs-upsets-nashville-miami-round-one/</guid>
-      <pubDate>Mon, 30 Nov 2026 11:01:55 GMT</pubDate>
-      <description>The Athletic · Mon 6:01 AM — The championship is well and truly up for grabs after several big name, big spending teams fell by the wayside</description>
-      <source url="https://www.nytimes.com/athletic/rss/football/dcunited/">The Athletic</source>
-    </item>
-    <item>
-      <title>Commanders are in a playoff race, but their lackluster offense needs a jolt</title>
-      <link>https://www.nytimes.com/athletic/7824081/2026/11/30/commanders-offense-jayden-daniels-cardinals/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7824081/2026/11/30/commanders-offense-jayden-daniels-cardinals/</guid>
-      <pubDate>Mon, 30 Nov 2026 11:00:23 GMT</pubDate>
-      <description>The Athletic · Mon 6:00 AM — Twelve weeks into the season, Washington's offense is running out of time to find its identity.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>Wizards believe they're still on the right path, but history is a drag on their plans</title>
-      <link>https://www.nytimes.com/athletic/7821950/2026/11/30/wizards-rebuild-plan-history-brian-keefe-firing/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7821950/2026/11/30/wizards-rebuild-plan-history-brian-keefe-firing/</guid>
-      <pubDate>Mon, 30 Nov 2026 10:45:17 GMT</pubDate>
-      <description>The Athletic · Mon 5:45 AM — The Wizards need to identify an up-and-coming coach who can grow with their young group. Is Adam Caporn that coach?</description>
-      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
-    </item>
-    <item>
-      <title>NHL Playoffs 2026: Latest bracket projections</title>
-      <link>https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/bracket/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/bracket/</guid>
-      <pubDate>Mon, 30 Nov 2026 10:30:46 GMT</pubDate>
-      <description>The Athletic · Mon 5:30 AM</description>
-      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
-    </item>
-    <item>
-      <title>November Reign: In One Month, the Commanders Turned Their Season Around</title>
-      <link>https://www.washingtonsun.com/sports/commanders/commanders-cardinals-adam-peters-aiyuk</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/commanders-cardinals-adam-peters-aiyuk</guid>
-      <pubDate>Mon, 30 Nov 2026 10:20:00 GMT</pubDate>
-      <description>Washington Sun · Mon 5:20 AM — At 5-5-1, Washington will enter December fully transformed.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
 </rss>
