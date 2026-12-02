@@ -5,9 +5,65 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 09:07:34 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 11:51:18 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>The Caps Beat the Canucks, 3-0, For First Shutout of the Season</title>
+      <link>https://www.washingtonsun.com/sports/capitals/capitals-canucks-dec-1</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/capitals/capitals-canucks-dec-1</guid>
+      <pubDate>Wed, 02 Dec 2026 11:39:41 GMT</pubDate>
+      <description>Washington Sun · Wed 6:39 AM — Logan Thompson made 23 saves and Cole Hutson’s second-period goal was enough to send Washington past Vancouver.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
+    <item>
+      <title>Nationals make one more signing before lockout. Here's what's left on to-do list</title>
+      <link>https://www.nytimes.com/athletic/7829090/2026/12/02/nationals-lockout-primer-nick-pivetta/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7829090/2026/12/02/nationals-lockout-primer-nick-pivetta/</guid>
+      <pubDate>Wed, 02 Dec 2026 11:31:24 GMT</pubDate>
+      <description>The Athletic · Wed 6:31 AM — Even the Marlins spent more than the Nationals, who gave $7.5 million to two relievers before the lockout began.</description>
+      <source url="https://www.nytimes.com/athletic/rss/mlb/nationals/">The Athletic</source>
+    </item>
+    <item>
+      <title>5 active NHL players who could make for tricky retired number decisions some day</title>
+      <link>https://www.nytimes.com/athletic/7829020/2026/12/02/nhl-retired-numbers-decisions/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7829020/2026/12/02/nhl-retired-numbers-decisions/</guid>
+      <pubDate>Wed, 02 Dec 2026 11:25:29 GMT</pubDate>
+      <description>The Athletic · Wed 6:25 AM — Not every NHL franchise approaches jersey retirements the same way, and some current stars are up against a stacked pool to choose from.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
+    </item>
+    <item>
+      <title>Grading every MLB team’s offseason as baseball officially enters the lockout</title>
+      <link>https://www.nytimes.com/athletic/7828555/2026/12/02/mlb-offseason-grades-2026-lockout-mets-padres/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7828555/2026/12/02/mlb-offseason-grades-2026-lockout-mets-padres/</guid>
+      <pubDate>Wed, 02 Dec 2026 11:00:33 GMT</pubDate>
+      <description>The Athletic · Wed 6:00 AM — Grades from A to F for all 30 teams for the offseason work they did before the MLB lockout.</description>
+      <source url="https://www.nytimes.com/athletic/rss/mlb/nationals/">The Athletic</source>
+    </item>
+    <item>
+      <title>Winners, losers and snoozers after the first act of MLB free agency: Which teams got the job done?</title>
+      <link>https://www.nytimes.com/athletic/7830268/2026/12/02/mlb-free-agency-lockout-winners-losers-snoozers/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7830268/2026/12/02/mlb-free-agency-lockout-winners-losers-snoozers/</guid>
+      <pubDate>Wed, 02 Dec 2026 10:30:51 GMT</pubDate>
+      <description>The Athletic · Wed 5:30 AM — Which teams took care of business in this rushed free agency period, and which teams flopped?</description>
+      <source url="https://www.nytimes.com/athletic/rss/mlb/nationals/">The Athletic</source>
+    </item>
+    <item>
+      <title>NHL arena attendance check-in: Mammoth, Jets surge while Senators, Canucks dip</title>
+      <link>https://www.nytimes.com/athletic/7828920/2026/12/02/nhl-arena-attendance-mammoth-jets-senators-canucks/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7828920/2026/12/02/nhl-arena-attendance-mammoth-jets-senators-canucks/</guid>
+      <pubDate>Wed, 02 Dec 2026 10:30:11 GMT</pubDate>
+      <description>The Athletic · Wed 5:30 AM — An examination of how much teams are filling up their home buildings in 2026-27, and how average attendance compares to last season.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
+    </item>
+    <item>
+      <title>The End of Baseball (For Now)</title>
+      <link>https://www.washingtonsun.com/sports/mlb-lockout-scott-boras</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/mlb-lockout-scott-boras</guid>
+      <pubDate>Wed, 02 Dec 2026 10:26:00 GMT</pubDate>
+      <description>Washington Sun · Wed 5:26 AM — At midnight Wednesday, the MLB owners locked out the players, beginning what many expect to be a long work stoppage.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>MLB owners lock out players, putting the 2027 season in jeopardy</title>
       <link>https://www.nytimes.com/athletic/7828447/2026/12/02/mlb-lockout-news-start-2027-season/</link>
@@ -182,14 +238,6 @@
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/commanders-cardinals-adam-peters-aiyuk</guid>
       <pubDate>Mon, 30 Nov 2026 10:20:00 GMT</pubDate>
       <description>Washington Sun · Mon 5:20 AM — At 5-5-1, Washington will enter December fully transformed.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>What’s Next for the Wizards? Five Questions After Brian Keefe’s Firing</title>
-      <link>https://www.washingtonsun.com/sports/wizards/wizards-brian-keefe-questions-takeaways</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/wizards/wizards-brian-keefe-questions-takeaways</guid>
-      <pubDate>Mon, 30 Nov 2026 10:05:00 GMT</pubDate>
-      <description>Washington Sun · Mon 5:05 AM — Washington has a losing record, an underperforming roster and now an interim coach.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
