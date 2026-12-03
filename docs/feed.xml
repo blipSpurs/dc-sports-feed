@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 01:02:42 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 03:40:11 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>Brandon Aiyuk Has No Regrets About His Journey to the Commanders</title>
+      <link>https://www.washingtonsun.com/sports/commanders/brandon-aiyuk-commanders-jayden-daniels</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/brandon-aiyuk-commanders-jayden-daniels</guid>
+      <pubDate>Thu, 03 Dec 2026 01:26:06 GMT</pubDate>
+      <description>Washington Sun · Wed 8:26 PM — After months of social media drama and even a brief feud with Jayden Daniels, Washington’s new receiver is ready to contribute.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>After landing with Commanders, Brandon Aiyuk says ‘everything worked out’ as he wanted</title>
       <link>https://www.nytimes.com/athletic/7831702/2026/12/02/brandon-aiyuk-commanders-press-conference-social-media/</link>
@@ -174,14 +182,6 @@
       <guid isPermaLink="true">https://www.washingtonsun.com/congress/congress-gop-leadership-pcsa-college-sports-bill</guid>
       <pubDate>Tue, 01 Dec 2026 02:15:09 GMT</pubDate>
       <description>Washington Sun · Mon 9:15 PM — The Senate-passed measure still faces hurdles after GOP leaders met with members, Trump advisers and industry representatives.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>Nationals Add Another Lefty Reliever to Their Bullpen</title>
-      <link>https://www.washingtonsun.com/sports/nationals/nationals-free-agent-signing-taylor-hearn</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/nationals/nationals-free-agent-signing-taylor-hearn</guid>
-      <pubDate>Mon, 30 Nov 2026 23:19:00 GMT</pubDate>
-      <description>Washington Sun · Mon 6:19 PM — Washington signed Taylor Hearn to a one-year deal that includes a club option for a second season.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
