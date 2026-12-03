@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 11:57:58 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 14:13:17 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>The NFL had a shortage of off-ball linebackers. Four star rookies are changing things</title>
+      <link>https://www.nytimes.com/athletic/7831075/2026/12/03/nfl-linebackers-arvell-reese-sonny-styles-jacob-rodriguez-josiah-trotter/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7831075/2026/12/03/nfl-linebackers-arvell-reese-sonny-styles-jacob-rodriguez-josiah-trotter/</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:31 GMT</pubDate>
+      <description>The Athletic · Thu 7:00 AM — Arvell Reese and Sonny Styles are among those who have led an infusion of talent at a position that is difficult to develop.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
     <item>
       <title>In Alex Ovechkin's final season, the Capitals are still finding themselves</title>
       <link>https://www.nytimes.com/athletic/7830891/2026/12/03/alex-ovechkin-final-season-capitals/</link>
@@ -66,8 +74,8 @@
     </item>
     <item>
       <title>What Does the Commanders’ Path to the Playoffs Look Like?</title>
-      <link>https://www.washingtonsun.com/sports/commanders/commanders-playoff-chances-nfc-east</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/commanders-playoff-chances-nfc-east</guid>
+      <link>https://www.washingtonsun.com/sports/commanders/playoff-chances-nfc-east</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/playoff-chances-nfc-east</guid>
       <pubDate>Thu, 03 Dec 2026 10:15:00 GMT</pubDate>
       <description>Washington Sun · Thu 5:15 AM — After Washington resurrected its season with a three-game win streak, five key games could determine its fate.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
@@ -199,38 +207,6 @@
       <pubDate>Tue, 01 Dec 2026 14:33:20 GMT</pubDate>
       <description>The Athletic · Tue 9:33 AM</description>
       <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>The Nationals are in a perfect spot to start spending. They haven’t</title>
-      <link>https://www.nytimes.com/athletic/7826721/2026/12/01/nationals-payroll-free-agency-lockout/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7826721/2026/12/01/nationals-payroll-free-agency-lockout/</guid>
-      <pubDate>Tue, 01 Dec 2026 11:33:38 GMT</pubDate>
-      <description>The Athletic · Tue 6:33 AM — It is much, much harder these days for the Lerners to hide behind baseball justifications as the rationale for frugality.</description>
-      <source url="https://www.nytimes.com/athletic/rss/mlb/nationals/">The Athletic</source>
-    </item>
-    <item>
-      <title>Wizards don't look much different under Adam Caporn than Brian Keefe</title>
-      <link>https://www.nytimes.com/athletic/7827121/2026/12/01/washington-wizards-adam-caporn/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7827121/2026/12/01/washington-wizards-adam-caporn/</guid>
-      <pubDate>Tue, 01 Dec 2026 11:15:23 GMT</pubDate>
-      <description>The Athletic · Tue 6:15 AM — In Caporn's debut as interim coach, the Wizards lost for the 11th time in their last 14 games.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
-    </item>
-    <item>
-      <title>NFL Week 13 power rankings: 49ers, Bills, Bears on top, but questions remain for everyone</title>
-      <link>https://www.nytimes.com/athletic/7825374/2026/12/01/nfl-power-rankings-week-13-49ers-bills-bears-questions/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7825374/2026/12/01/nfl-power-rankings-week-13-49ers-bills-bears-questions/</guid>
-      <pubDate>Tue, 01 Dec 2026 10:30:11 GMT</pubDate>
-      <description>The Athletic · Tue 5:30 AM — This week sees the NFL's elite continuing to separate themselves from the pack as we ask an important question about each of the 32 teams.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>Who or What Is to Blame for the Commanders’ Inconsistent Run Game?</title>
-      <link>https://www.washingtonsun.com/sports/commanders/run-game-cardinals</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/run-game-cardinals</guid>
-      <pubDate>Tue, 01 Dec 2026 10:05:00 GMT</pubDate>
-      <description>Washington Sun · Tue 5:05 AM — Washington averaged a paltry 2.7 yards a carry against the Cardinals.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
 </rss>
