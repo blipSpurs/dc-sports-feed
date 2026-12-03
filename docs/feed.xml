@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 19:02:26 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 21:05:43 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>MLS confirms new divisions, playoff format to launch with league's calendar flip</title>
+      <link>https://www.nytimes.com/athletic/7834528/2026/12/03/mls-season-format-playoffs-divisions-2027-2028-calendar/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7834528/2026/12/03/mls-season-format-playoffs-divisions-2027-2028-calendar/</guid>
+      <pubDate>Thu, 03 Dec 2026 19:01:44 GMT</pubDate>
+      <description>The Athletic · Thu 2:01 PM — Goodbye conferences, hello divisions. MLS confirmed its competition restructuring prior to the calendar flip that'll take place next summer</description>
+      <source url="https://www.nytimes.com/athletic/rss/football/dcunited/">The Athletic</source>
+    </item>
     <item>
       <title>Howard Becomes the First HBCU to Add a Fencing Program</title>
       <link>https://www.washingtonsun.com/sports/colleges/howard-fencing-program-hbcu</link>
