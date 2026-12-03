@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 03:40:11 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:23:11 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -166,22 +166,6 @@
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/run-game-cardinals</guid>
       <pubDate>Tue, 01 Dec 2026 10:05:00 GMT</pubDate>
       <description>Washington Sun · Tue 5:05 AM — Washington averaged a paltry 2.7 yards a carry against the Cardinals.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>Wizards Fall to Hornets in Third Straight Loss, 115-103</title>
-      <link>https://www.washingtonsun.com/sports/wizards/wizards-hornets-score-11-30-2026</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/wizards/wizards-hornets-score-11-30-2026</guid>
-      <pubDate>Tue, 01 Dec 2026 03:22:19 GMT</pubDate>
-      <description>Washington Sun · Mon 10:22 PM — Washington has lost three straight and 11 of 14.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>GOP Leadership Is Trying to Move the College Sports Bill</title>
-      <link>https://www.washingtonsun.com/congress/congress-gop-leadership-pcsa-college-sports-bill</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/congress/congress-gop-leadership-pcsa-college-sports-bill</guid>
-      <pubDate>Tue, 01 Dec 2026 02:15:09 GMT</pubDate>
-      <description>Washington Sun · Mon 9:15 PM — The Senate-passed measure still faces hurdles after GOP leaders met with members, Trump advisers and industry representatives.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
