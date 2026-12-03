@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 16:46:13 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 19:02:26 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>Howard Becomes the First HBCU to Add a Fencing Program</title>
+      <link>https://www.washingtonsun.com/sports/colleges/howard-fencing-program-hbcu</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/colleges/howard-fencing-program-hbcu</guid>
+      <pubDate>Thu, 03 Dec 2026 18:26:45 GMT</pubDate>
+      <description>Washington Sun · Thu 1:26 PM — The Bison will add men’s and women’s teams as part of an effort to establish more college programs ahead of the 2028 Olympics.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>The NFL had a shortage of off-ball linebackers. Four star rookies are changing things</title>
       <link>https://www.nytimes.com/athletic/7831075/2026/12/03/nfl-linebackers-arvell-reese-sonny-styles-jacob-rodriguez-josiah-trotter/</link>
