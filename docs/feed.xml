@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 06:03:50 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:25:24 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -191,14 +191,6 @@
       <pubDate>Wed, 02 Dec 2026 10:26:00 GMT</pubDate>
       <description>Washington Sun · Wed 5:26 AM — At midnight Wednesday, the MLB owners locked out the players, beginning what many expect to be a long work stoppage.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>MLB owners lock out players, putting the 2027 season in jeopardy</title>
-      <link>https://www.nytimes.com/athletic/7828447/2026/12/02/mlb-lockout-news-start-2027-season/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7828447/2026/12/02/mlb-lockout-news-start-2027-season/</guid>
-      <pubDate>Wed, 02 Dec 2026 05:02:30 GMT</pubDate>
-      <description>The Athletic · Wed 12:02 AM — A decades-old fight over a salary cap has reignited, with profound consequences for the sport and no clear timetable for baseball's return.</description>
-      <source url="https://www.nytimes.com/athletic/rss/mlb/nationals/">The Athletic</source>
     </item>
   </channel>
 </rss>
