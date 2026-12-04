@@ -5,9 +5,33 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 10:12:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 11:34:00 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>MLB Purgatory Power Rankings: How all 30 teams currently stack up until ... who knows when</title>
+      <link>https://www.nytimes.com/athletic/7825624/2026/12/04/mlb-power-rankings-lockout-free-agency/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7825624/2026/12/04/mlb-power-rankings-lockout-free-agency/</guid>
+      <pubDate>Fri, 04 Dec 2026 10:30:29 GMT</pubDate>
+      <description>The Athletic · Fri 5:30 AM — This time around, we're factoring in offseason additions and what each team has left to do when the lockout ends.</description>
+      <source url="https://www.nytimes.com/athletic/rss/mlb/nationals/">The Athletic</source>
+    </item>
+    <item>
+      <title>The Commanders Are Surging. So Why Is Jayden Daniels Frustrated?</title>
+      <link>https://www.washingtonsun.com/sports/commanders/commanders-offense-struggles-jayden-daniels</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/commanders-offense-struggles-jayden-daniels</guid>
+      <pubDate>Fri, 04 Dec 2026 10:20:00 GMT</pubDate>
+      <description>Washington Sun · Fri 5:20 AM — As Washington enters the home stretch of the regular season, its offense remains a work in progress.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
+    <item>
+      <title>Why Aren’t the Nats Willing to Spend? The Owners Declined to Say.</title>
+      <link>https://www.washingtonsun.com/sports/nationals/nationals-owners-lerner-spending</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/nationals/nationals-owners-lerner-spending</guid>
+      <pubDate>Fri, 04 Dec 2026 10:15:00 GMT</pubDate>
+      <description>Washington Sun · Fri 5:15 AM — Even if this wasn't necessarily the offseason for Washington to go all the way in, the team's lack of spending is less and less defensible each winter.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>MLS confirms new divisions, playoff format to launch with league's calendar flip</title>
       <link>https://www.nytimes.com/athletic/7834528/2026/12/03/mls-season-format-playoffs-divisions-2027-2028-calendar/</link>
