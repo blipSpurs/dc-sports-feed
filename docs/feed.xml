@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 03:21:29 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 04:51:57 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -198,14 +198,6 @@
       <guid isPermaLink="true">https://www.nytimes.com/athletic/7828447/2026/12/02/mlb-lockout-news-start-2027-season/</guid>
       <pubDate>Wed, 02 Dec 2026 05:02:30 GMT</pubDate>
       <description>The Athletic · Wed 12:02 AM — A decades-old fight over a salary cap has reignited, with profound consequences for the sport and no clear timetable for baseball's return.</description>
-      <source url="https://www.nytimes.com/athletic/rss/mlb/nationals/">The Athletic</source>
-    </item>
-    <item>
-      <title>Nationals, working as the lockout clock ticks, land veteran Nick Pivetta</title>
-      <link>https://www.nytimes.com/athletic/7737013/2026/12/01/nick-pivetta-signs-nationals-mlb-free-agent-contract/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7737013/2026/12/01/nick-pivetta-signs-nationals-mlb-free-agent-contract/</guid>
-      <pubDate>Wed, 02 Dec 2026 02:29:01 GMT</pubDate>
-      <description>The Athletic · Tue 9:29 PM — The Nationals were enamored of Pivetta's track record, according to a team source.</description>
       <source url="https://www.nytimes.com/athletic/rss/mlb/nationals/">The Athletic</source>
     </item>
   </channel>
