@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 15:40:16 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 17:06:20 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -191,14 +191,6 @@
       <pubDate>Wed, 02 Dec 2026 20:31:16 GMT</pubDate>
       <description>The Athletic · Wed 3:31 PM — The Whitecaps' MLS future in Vancouver remains murky, with a buyer and new stadium plan failing to materialize as of yet</description>
       <source url="https://www.nytimes.com/athletic/rss/football/dcunited/">The Athletic</source>
-    </item>
-    <item>
-      <title>D.C. Council Paves the Way for a $410 Million Face-Lift of Nats Park</title>
-      <link>https://www.washingtonsun.com/sports/nationals-park-renovation-dc-council</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/nationals-park-renovation-dc-council</guid>
-      <pubDate>Wed, 02 Dec 2026 14:11:50 GMT</pubDate>
-      <description>Washington Sun · Wed 9:11 AM — The decision comes amid a broader public spending spree on sports facilities in the District.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
 </rss>
