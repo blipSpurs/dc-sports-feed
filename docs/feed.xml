@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 14:22:04 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 15:40:16 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>NHL Power Rankings: Our Christmas wish list and a top-5 shakeup</title>
+      <link>https://www.nytimes.com/athletic/7836111/2026/12/04/nhl-power-rankings-christmas-wish-list/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7836111/2026/12/04/nhl-power-rankings-christmas-wish-list/</guid>
+      <pubDate>Fri, 04 Dec 2026 15:02:53 GMT</pubDate>
+      <description>The Athletic · Fri 10:02 AM — None of these are available in stores, and some of them aren’t available at all — but every team deserves something nice.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
+    </item>
     <item>
       <title>The Capitals Fall to the Oilers, 4-2</title>
       <link>https://www.washingtonsun.com/sports/capitals/capitals-edmonton-oilers-dec-3</link>
