@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 22:29:49 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 23:30:38 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -183,22 +183,6 @@
       <pubDate>Wed, 02 Dec 2026 21:58:19 GMT</pubDate>
       <description>The Athletic · Wed 4:58 PM — The veteran receiver said Wednesday he is excited for a fresh start and "new everything" as he ramps up with the Commanders.</description>
       <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>NFL spread, straight-up picks: Broncos, Lions, Texans top Week 13 confidence rankings</title>
-      <link>https://www.nytimes.com/athletic/7831335/2026/12/02/nfl-spread-straight-up-picks-confidence-broncos-lions-texans-week-13/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7831335/2026/12/02/nfl-spread-straight-up-picks-confidence-broncos-lions-texans-week-13/</guid>
-      <pubDate>Wed, 02 Dec 2026 20:31:55 GMT</pubDate>
-      <description>The Athletic · Wed 3:31 PM — Nick Kostos ranks straight up and against the spread picks for every Week 13 NFL game.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>Sacramento supplants Las Vegas as focus of Vancouver Whitecaps' potential MLS relocation: Sources</title>
-      <link>https://www.nytimes.com/athletic/7829721/2026/12/02/vancouver-whitecaps-relocation-mls-sacramento-las-vegas/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7829721/2026/12/02/vancouver-whitecaps-relocation-mls-sacramento-las-vegas/</guid>
-      <pubDate>Wed, 02 Dec 2026 20:31:16 GMT</pubDate>
-      <description>The Athletic · Wed 3:31 PM — The Whitecaps' MLS future in Vancouver remains murky, with a buyer and new stadium plan failing to materialize as of yet</description>
-      <source url="https://www.nytimes.com/athletic/rss/football/dcunited/">The Athletic</source>
     </item>
   </channel>
 </rss>
