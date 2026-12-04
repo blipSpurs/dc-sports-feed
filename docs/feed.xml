@@ -5,9 +5,33 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 12:44:16 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:22:04 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>The Capitals Fall to the Oilers, 4-2</title>
+      <link>https://www.washingtonsun.com/sports/capitals/capitals-edmonton-oilers-dec-3</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/capitals/capitals-edmonton-oilers-dec-3</guid>
+      <pubDate>Fri, 04 Dec 2026 13:04:00 GMT</pubDate>
+      <description>Washington Sun · Fri 8:04 AM — NHL scoring leader Connor McDavid had a goal and two assists for Edmonton.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
+    <item>
+      <title>What to expect from Capitals after big offseason, slow start? GM Chris Patrick: 'This is our group'</title>
+      <link>https://www.nytimes.com/athletic/7831409/2026/12/04/capitals-chris-patrick-trade-deadline/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7831409/2026/12/04/capitals-chris-patrick-trade-deadline/</guid>
+      <pubDate>Fri, 04 Dec 2026 13:01:12 GMT</pubDate>
+      <description>The Athletic · Fri 8:01 AM — The Caps opened a road trip on Thursday that their general manager says could be "season-defining."</description>
+      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
+    </item>
+    <item>
+      <title>The Wizards Lose a Shootout to the Heat, 125-121</title>
+      <link>https://www.washingtonsun.com/sports/wizards/wizards-lose-to-heat-125-121</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/wizards/wizards-lose-to-heat-125-121</guid>
+      <pubDate>Fri, 04 Dec 2026 12:45:04 GMT</pubDate>
+      <description>Washington Sun · Fri 7:45 AM — Kyshawn George had 28 points for Washington, while AJ Dybantsa added 25 points and 14 rebounds.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>The Commanders' defense, suddenly on the hunt, is Washington's best chance at the playoffs</title>
       <link>https://www.nytimes.com/athletic/7834964/2026/12/04/commanders-defense-playoff-hunt-nfl/</link>
@@ -167,38 +191,6 @@
       <pubDate>Wed, 02 Dec 2026 14:11:50 GMT</pubDate>
       <description>Washington Sun · Wed 9:11 AM — The decision comes amid a broader public spending spree on sports facilities in the District.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>The Caps Beat the Canucks, 3-0, For First Shutout of the Season</title>
-      <link>https://www.washingtonsun.com/sports/capitals/capitals-canucks-dec-1</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/capitals/capitals-canucks-dec-1</guid>
-      <pubDate>Wed, 02 Dec 2026 11:39:41 GMT</pubDate>
-      <description>Washington Sun · Wed 6:39 AM — Logan Thompson made 23 saves and Cole Hutson’s second-period goal was enough to send Washington past Vancouver.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>Nationals make one more signing before lockout. Here's what's left on to-do list</title>
-      <link>https://www.nytimes.com/athletic/7829090/2026/12/02/nationals-lockout-primer-nick-pivetta/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7829090/2026/12/02/nationals-lockout-primer-nick-pivetta/</guid>
-      <pubDate>Wed, 02 Dec 2026 11:31:24 GMT</pubDate>
-      <description>The Athletic · Wed 6:31 AM — Even the Marlins spent more than the Nationals, who gave $7.5 million to two relievers before the lockout began.</description>
-      <source url="https://www.nytimes.com/athletic/rss/mlb/nationals/">The Athletic</source>
-    </item>
-    <item>
-      <title>5 active NHL players who could make for tricky retired number decisions some day</title>
-      <link>https://www.nytimes.com/athletic/7829020/2026/12/02/nhl-retired-numbers-decisions/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7829020/2026/12/02/nhl-retired-numbers-decisions/</guid>
-      <pubDate>Wed, 02 Dec 2026 11:25:29 GMT</pubDate>
-      <description>The Athletic · Wed 6:25 AM — Not every NHL franchise approaches jersey retirements the same way, and some current stars are up against a stacked pool to choose from.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
-    </item>
-    <item>
-      <title>Grading every MLB team’s offseason as baseball officially enters the lockout</title>
-      <link>https://www.nytimes.com/athletic/7828555/2026/12/02/mlb-offseason-grades-2026-lockout-mets-padres/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7828555/2026/12/02/mlb-offseason-grades-2026-lockout-mets-padres/</guid>
-      <pubDate>Wed, 02 Dec 2026 11:00:33 GMT</pubDate>
-      <description>The Athletic · Wed 6:00 AM — Grades from A to F for all 30 teams for the offseason work they did before the MLB lockout.</description>
-      <source url="https://www.nytimes.com/athletic/rss/mlb/nationals/">The Athletic</source>
     </item>
   </channel>
 </rss>
