@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 11:34:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:44:16 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>The Commanders' defense, suddenly on the hunt, is Washington's best chance at the playoffs</title>
+      <link>https://www.nytimes.com/athletic/7834964/2026/12/04/commanders-defense-playoff-hunt-nfl/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7834964/2026/12/04/commanders-defense-playoff-hunt-nfl/</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:11 GMT</pubDate>
+      <description>The Athletic · Fri 7:00 AM — Washington's defenders are starting to trust each other on "a friend level, more than just a teammate level." They're playing better for it.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
     <item>
       <title>MLB Purgatory Power Rankings: How all 30 teams currently stack up until ... who knows when</title>
       <link>https://www.nytimes.com/athletic/7825624/2026/12/04/mlb-power-rankings-lockout-free-agency/</link>
@@ -18,16 +26,16 @@
     </item>
     <item>
       <title>The Commanders Are Surging. So Why Is Jayden Daniels Frustrated?</title>
-      <link>https://www.washingtonsun.com/sports/commanders/commanders-offense-struggles-jayden-daniels</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/commanders-offense-struggles-jayden-daniels</guid>
+      <link>https://www.washingtonsun.com/sports/commanders/offense-struggles-jayden-daniels</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/offense-struggles-jayden-daniels</guid>
       <pubDate>Fri, 04 Dec 2026 10:20:00 GMT</pubDate>
       <description>Washington Sun · Fri 5:20 AM — As Washington enters the home stretch of the regular season, its offense remains a work in progress.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
     <item>
       <title>Why Aren’t the Nats Willing to Spend? The Owners Declined to Say.</title>
-      <link>https://www.washingtonsun.com/sports/nationals/nationals-owners-lerner-spending</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/nationals/nationals-owners-lerner-spending</guid>
+      <link>https://www.washingtonsun.com/sports/nationals/owners-lerner-spending</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/nationals/owners-lerner-spending</guid>
       <pubDate>Fri, 04 Dec 2026 10:15:00 GMT</pubDate>
       <description>Washington Sun · Fri 5:15 AM — Even if this wasn't necessarily the offseason for Washington to go all the way in, the team's lack of spending is less and less defensible each winter.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
@@ -191,30 +199,6 @@
       <pubDate>Wed, 02 Dec 2026 11:00:33 GMT</pubDate>
       <description>The Athletic · Wed 6:00 AM — Grades from A to F for all 30 teams for the offseason work they did before the MLB lockout.</description>
       <source url="https://www.nytimes.com/athletic/rss/mlb/nationals/">The Athletic</source>
-    </item>
-    <item>
-      <title>Winners, losers and snoozers after the first act of MLB free agency: Which teams got the job done?</title>
-      <link>https://www.nytimes.com/athletic/7830268/2026/12/02/mlb-free-agency-lockout-winners-losers-snoozers/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7830268/2026/12/02/mlb-free-agency-lockout-winners-losers-snoozers/</guid>
-      <pubDate>Wed, 02 Dec 2026 10:30:51 GMT</pubDate>
-      <description>The Athletic · Wed 5:30 AM — Which teams took care of business in this rushed free agency period, and which teams flopped?</description>
-      <source url="https://www.nytimes.com/athletic/rss/mlb/nationals/">The Athletic</source>
-    </item>
-    <item>
-      <title>NHL arena attendance check-in: Mammoth, Sabres surge while Senators, Canucks dip</title>
-      <link>https://www.nytimes.com/athletic/7828920/2026/12/02/nhl-arena-attendance-mammoth-jets-senators-canucks/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7828920/2026/12/02/nhl-arena-attendance-mammoth-jets-senators-canucks/</guid>
-      <pubDate>Wed, 02 Dec 2026 10:30:11 GMT</pubDate>
-      <description>The Athletic · Wed 5:30 AM — An examination of how much teams are filling up their home buildings in 2026-27, and how average attendance compares to last season.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
-    </item>
-    <item>
-      <title>The End of Baseball (For Now)</title>
-      <link>https://www.washingtonsun.com/sports/mlb-lockout-scott-boras</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/mlb-lockout-scott-boras</guid>
-      <pubDate>Wed, 02 Dec 2026 10:26:00 GMT</pubDate>
-      <description>Washington Sun · Wed 5:26 AM — At midnight Wednesday, the MLB owners locked out the players, beginning what many expect to be a long work stoppage.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
 </rss>
