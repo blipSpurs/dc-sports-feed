@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 07:51:01 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:55:17 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>What I’m hearing about Sam Darnold’s struggles, Mike Tomlin’s future, Shedeur Sanders’ big chance</title>
+      <link>https://www.nytimes.com/athletic/7837768/2026/12/05/nfl-news-rumors-updates/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7837768/2026/12/05/nfl-news-rumors-updates/</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:44 GMT</pubDate>
+      <description>The Athletic · Sat 3:00 AM — Plus, the big data value that's been brewing behind the scenes.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
     <item>
       <title>2026 NFL playoff forecast for every team: Latest odds and updates</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/team-forecast-projections/</link>
