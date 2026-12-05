@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 21:23:56 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 22:21:36 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -25,12 +25,28 @@
       <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
     </item>
     <item>
+      <title>The Titans cut Treylon Burks. His stint as a Commander? 'It's actually been life-changing'</title>
+      <link>https://www.nytimes.com/athletic/7836965/2026/12/05/treylon-burks-commanders-titans-wide-receiver/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7836965/2026/12/05/treylon-burks-commanders-titans-wide-receiver/</guid>
+      <pubDate>Sat, 05 Dec 2026 11:00:09 GMT</pubDate>
+      <description>The Athletic · Sat 6:00 AM — Treylon Burks, a country kid in the football spotlight, will face his old team Sunday in Nashville.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
+    <item>
       <title>Hal Hershfelt Says Her Time With the Spirit Is Over</title>
       <link>https://www.washingtonsun.com/sports/spirit/hal-hershfelt-spirit-goodbye</link>
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/spirit/hal-hershfelt-spirit-goodbye</guid>
       <pubDate>Sat, 05 Dec 2026 00:16:36 GMT</pubDate>
       <description>Washington Sun · Fri 7:16 PM — The former fifth overall pick announced her departure in a video Friday night.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
+    <item>
+      <title>Washington Commanders 2026 NFL Playoff Simulator</title>
+      <link>https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/washington-commanders-season-projections/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/washington-commanders-season-projections/</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:49 GMT</pubDate>
+      <description>The Athletic · Fri 7:00 PM</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
     </item>
     <item>
       <title>Trump Vows to Stay Out of MLB Labor Dispute — For Now</title>
@@ -71,6 +87,14 @@
       <pubDate>Fri, 04 Dec 2026 12:45:04 GMT</pubDate>
       <description>Washington Sun · Fri 7:45 AM — Kyshawn George had 28 points for Washington, while AJ Dybantsa added 25 points and 14 rebounds.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
+    <item>
+      <title>The Commanders' defense, suddenly on the hunt, is Washington's best chance at the playoffs</title>
+      <link>https://www.nytimes.com/athletic/7834964/2026/12/04/commanders-defense-playoff-hunt-nfl/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7834964/2026/12/04/commanders-defense-playoff-hunt-nfl/</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:11 GMT</pubDate>
+      <description>The Athletic · Fri 7:00 AM — Washington's defenders are starting to trust each other on "a friend level, more than just a teammate level." They're playing better for it.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
     </item>
     <item>
       <title>MLB Purgatory Power Rankings: How all 30 teams currently stack up until ... who knows when</title>
