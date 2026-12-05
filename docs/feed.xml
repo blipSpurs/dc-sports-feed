@@ -5,9 +5,25 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 23:30:38 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:33:45 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>Hal Hershfelt Says Her Time With the Spirit Is Over</title>
+      <link>https://www.washingtonsun.com/sports/spirit/hal-hershfelt-spirit-goodbye</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/spirit/hal-hershfelt-spirit-goodbye</guid>
+      <pubDate>Sat, 05 Dec 2026 00:16:36 GMT</pubDate>
+      <description>Washington Sun · Fri 7:16 PM — The former fifth overall pick announced her departure in a video Friday night.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
+    <item>
+      <title>Washington Commanders 2026 NFL Playoff Simulator</title>
+      <link>https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/washington-commanders-season-projections/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/washington-commanders-season-projections/</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:49 GMT</pubDate>
+      <description>The Athletic · Fri 7:00 PM</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
     <item>
       <title>Trump Vows to Stay Out of MLB Labor Dispute — For Now</title>
       <link>https://www.washingtonsun.com/whitehouse/trump-vows-to-stay-out-of-mlb-major-league-baseball-labor-dispute-lockout</link>
@@ -175,14 +191,6 @@
       <pubDate>Thu, 03 Dec 2026 01:26:06 GMT</pubDate>
       <description>Washington Sun · Wed 8:26 PM — After months of social media drama and even a brief feud with Jayden Daniels, Washington’s new receiver is ready to contribute.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>After landing with Commanders, Brandon Aiyuk says ‘everything worked out’ as he wanted</title>
-      <link>https://www.nytimes.com/athletic/7831702/2026/12/02/brandon-aiyuk-commanders-press-conference-social-media/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7831702/2026/12/02/brandon-aiyuk-commanders-press-conference-social-media/</guid>
-      <pubDate>Wed, 02 Dec 2026 21:58:19 GMT</pubDate>
-      <description>The Athletic · Wed 4:58 PM — The veteran receiver said Wednesday he is excited for a fresh start and "new everything" as he ramps up with the Commanders.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
     </item>
   </channel>
 </rss>
