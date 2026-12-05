@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 13:02:35 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:11:57 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -143,14 +143,6 @@
       <pubDate>Thu, 03 Dec 2026 18:26:45 GMT</pubDate>
       <description>Washington Sun · Thu 1:26 PM — The Bison will add men’s and women’s teams as part of an effort to establish more college programs ahead of the 2028 Olympics.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>The NFL had a shortage of off-ball linebackers. Four star rookies are changing things</title>
-      <link>https://www.nytimes.com/athletic/7831075/2026/12/03/nfl-linebackers-arvell-reese-sonny-styles-jacob-rodriguez-josiah-trotter/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7831075/2026/12/03/nfl-linebackers-arvell-reese-sonny-styles-jacob-rodriguez-josiah-trotter/</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:31 GMT</pubDate>
-      <description>The Athletic · Thu 7:00 AM — Arvell Reese and Sonny Styles are among those who have led an infusion of talent at a position that is difficult to develop.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
     </item>
   </channel>
 </rss>
