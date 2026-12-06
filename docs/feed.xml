@@ -5,23 +5,23 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 18:53:40 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 19:57:12 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
-      <title>Jayden Daniels Returns to Commanders Game After Ankle Injury</title>
+      <title>Jayden Daniels Exits the Commanders Game with an Ankle Injury</title>
       <link>https://www.washingtonsun.com/sports/commanders/jayden-daniels-commanders-injury</link>
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/jayden-daniels-commanders-injury</guid>
       <pubDate>Sun, 06 Dec 2026 18:24:26 GMT</pubDate>
-      <description>Washington Sun · Sun 1:24 PM — The quarterback was carted to the locker room in the first quarter of Sunday's game, but returned shortly after.</description>
+      <description>Washington Sun · Sun 1:24 PM — The quarterback was carted to the locker room in the first quarter of Sunday's meeting with the Titans.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
     <item>
-      <title>Commanders' Jayden Daniels returns to game vs. Titans despite ankle injury</title>
+      <title>Commanders' Jayden Daniels ruled out with ankle injury vs. Titans</title>
       <link>https://www.nytimes.com/athletic/7841518/2026/12/06/jayden-daniels-commanders-ankle-injury/</link>
       <guid isPermaLink="true">https://www.nytimes.com/athletic/7841518/2026/12/06/jayden-daniels-commanders-ankle-injury/</guid>
       <pubDate>Sun, 06 Dec 2026 18:17:39 GMT</pubDate>
-      <description>The Athletic · Sun 1:17 PM — Daniels initially jogged to the bench before grabbing his left ankle in pain.</description>
+      <description>The Athletic · Sun 1:17 PM — Daniels returned to the game briefly but was later ruled out.</description>
       <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
     </item>
     <item>
@@ -119,14 +119,6 @@
       <pubDate>Sat, 05 Dec 2026 00:00:49 GMT</pubDate>
       <description>The Athletic · Fri 7:00 PM</description>
       <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>Trump Vows to Stay Out of MLB Labor Dispute — For Now</title>
-      <link>https://www.washingtonsun.com/whitehouse/trump-vows-to-stay-out-of-mlb-major-league-baseball-labor-dispute-lockout</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/whitehouse/trump-vows-to-stay-out-of-mlb-major-league-baseball-labor-dispute-lockout</guid>
-      <pubDate>Fri, 04 Dec 2026 17:13:12 GMT</pubDate>
-      <description>Washington Sun · Fri 12:13 PM — The president said his instinct is to let team owners and their players fight it out like “children in a park.”</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
 </rss>
