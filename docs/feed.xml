@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 19:57:12 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 20:52:18 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>Maryland Opens Big Ten Play With a 66-65 Upset of Ohio State</title>
+      <link>https://www.washingtonsun.com/sports/colleges/maryland-basketball-ohio-state-upset</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/colleges/maryland-basketball-ohio-state-upset</guid>
+      <pubDate>Sun, 06 Dec 2026 19:59:10 GMT</pubDate>
+      <description>Washington Sun · Sun 2:59 PM — Freshman Baba Oladotun hit a go-ahead three with 15 seconds remaining to lift the Terps to a road win.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>Jayden Daniels Exits the Commanders Game with an Ankle Injury</title>
       <link>https://www.washingtonsun.com/sports/commanders/jayden-daniels-commanders-injury</link>
