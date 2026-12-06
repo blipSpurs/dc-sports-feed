@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 16:50:53 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 17:48:54 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -111,14 +111,6 @@
       <pubDate>Fri, 04 Dec 2026 17:13:12 GMT</pubDate>
       <description>Washington Sun · Fri 12:13 PM — The president said his instinct is to let team owners and their players fight it out like “children in a park.”</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>NHL Power Rankings: Our Christmas wish list and a top-5 shakeup</title>
-      <link>https://www.nytimes.com/athletic/7836111/2026/12/04/nhl-power-rankings-christmas-wish-list/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7836111/2026/12/04/nhl-power-rankings-christmas-wish-list/</guid>
-      <pubDate>Fri, 04 Dec 2026 15:02:53 GMT</pubDate>
-      <description>The Athletic · Fri 10:02 AM — None of these are available in stores, and some of them aren’t available at all — but every team deserves something nice.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
     </item>
   </channel>
 </rss>
