@@ -5,9 +5,25 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 00:20:39 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 01:52:48 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>Capitals coach Spencer Carbery ejected for sending players to fist bump Tom Wilson</title>
+      <link>https://www.nytimes.com/athletic/7839110/2026/12/05/capitals-spencer-carbery-ejected-delay-of-game-penalty-box/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7839110/2026/12/05/capitals-spencer-carbery-ejected-delay-of-game-penalty-box/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:38:10 GMT</pubDate>
+      <description>The Athletic · Sat 7:38 PM — The NHL sent a memo to teams Friday warning that players leaving the bench to congratulate a teammate would result in discipline.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
+    </item>
+    <item>
+      <title>Alex Ovechkin Snaps Goal Drought as Capitals Rout the Flames, 10-3</title>
+      <link>https://www.washingtonsun.com/sports/alex-ovechkin-snaps-goal-drought-as-capitals-rout-the-flames-10-3</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/alex-ovechkin-snaps-goal-drought-as-capitals-rout-the-flames-10-3</guid>
+      <pubDate>Sun, 06 Dec 2026 00:37:35 GMT</pubDate>
+      <description>Washington Sun · Sat 7:37 PM — Washington tied a team record for most goals in a road game.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>Maryland's Upset Bid Comes Up Short Against UConn, 81-72</title>
       <link>https://www.washingtonsun.com/sports/marylands-upset-bid-falls-short-to-uconn-81-72</link>
