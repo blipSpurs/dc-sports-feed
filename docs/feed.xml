@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 14:52:51 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 15:49:23 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -118,22 +118,6 @@
       <guid isPermaLink="true">https://www.nytimes.com/athletic/7836111/2026/12/04/nhl-power-rankings-christmas-wish-list/</guid>
       <pubDate>Fri, 04 Dec 2026 15:02:53 GMT</pubDate>
       <description>The Athletic · Fri 10:02 AM — None of these are available in stores, and some of them aren’t available at all — but every team deserves something nice.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
-    </item>
-    <item>
-      <title>The Capitals Fall to the Oilers, 4-2</title>
-      <link>https://www.washingtonsun.com/sports/capitals/capitals-edmonton-oilers-dec-3</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/capitals/capitals-edmonton-oilers-dec-3</guid>
-      <pubDate>Fri, 04 Dec 2026 13:04:00 GMT</pubDate>
-      <description>Washington Sun · Fri 8:04 AM — NHL scoring leader Connor McDavid had a goal and two assists for Edmonton.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>What to expect from Capitals after big offseason, slow start? GM Chris Patrick: 'This is our group'</title>
-      <link>https://www.nytimes.com/athletic/7831409/2026/12/04/capitals-chris-patrick-trade-deadline/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7831409/2026/12/04/capitals-chris-patrick-trade-deadline/</guid>
-      <pubDate>Fri, 04 Dec 2026 13:01:12 GMT</pubDate>
-      <description>The Athletic · Fri 8:01 AM — The Caps opened a road trip on Thursday that their general manager says could be "season-defining."</description>
       <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
     </item>
   </channel>
