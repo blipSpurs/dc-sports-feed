@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 11:26:44 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 12:27:22 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -135,22 +135,6 @@
       <pubDate>Fri, 04 Dec 2026 10:30:29 GMT</pubDate>
       <description>The Athletic · Fri 5:30 AM — This time around, we're factoring in offseason additions and what each team has left to do when the lockout ends.</description>
       <source url="https://www.nytimes.com/athletic/rss/mlb/nationals/">The Athletic</source>
-    </item>
-    <item>
-      <title>The Commanders Are Surging. So Why Is Jayden Daniels Frustrated?</title>
-      <link>https://www.washingtonsun.com/sports/commanders/offense-struggles-jayden-daniels</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/offense-struggles-jayden-daniels</guid>
-      <pubDate>Fri, 04 Dec 2026 10:20:00 GMT</pubDate>
-      <description>Washington Sun · Fri 5:20 AM — As Washington enters the home stretch of the regular season, its offense remains a work in progress.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>Why Aren’t the Nats Willing to Spend? The Owners Declined to Say.</title>
-      <link>https://www.washingtonsun.com/sports/nationals/owners-lerner-spending</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/nationals/owners-lerner-spending</guid>
-      <pubDate>Fri, 04 Dec 2026 10:15:00 GMT</pubDate>
-      <description>Washington Sun · Fri 5:15 AM — Even if this wasn't necessarily the offseason for Washington to go all the way in, the team's lack of spending is less and less defensible each winter.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
 </rss>
