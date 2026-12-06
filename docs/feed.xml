@@ -5,9 +5,25 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 20:52:18 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 21:51:14 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>The Commanders Fall to the Titans, 27-20, in a Nashville Nightmare</title>
+      <link>https://www.washingtonsun.com/sports/commanders/commanders-titans-week-13</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/commanders-titans-week-13</guid>
+      <pubDate>Sun, 06 Dec 2026 21:20:18 GMT</pubDate>
+      <description>Washington Sun · Sun 4:20 PM — Jayden Daniels exited with an injury and Washington lost to a Tennessee team that entered Sunday with one win.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
+    <item>
+      <title>Commanders lose Jayden Daniels, then lose to Titans as playoff chances take major hit</title>
+      <link>https://www.nytimes.com/athletic/7840954/2026/12/06/commanders-titans-nfl-week-13-score-result-takeaways/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7840954/2026/12/06/commanders-titans-nfl-week-13-score-result-takeaways/</guid>
+      <pubDate>Sun, 06 Dec 2026 21:03:54 GMT</pubDate>
+      <description>The Athletic · Sun 4:03 PM — Things went bad from the start for Washington, which gave up an 83-yard touchdown catch to Carnell Tate on Tennessee’s first snap.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
     <item>
       <title>Maryland Opens Big Ten Play With a 66-65 Upset of Ohio State</title>
       <link>https://www.washingtonsun.com/sports/colleges/maryland-basketball-ohio-state-upset</link>
@@ -17,11 +33,11 @@
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
     <item>
-      <title>Jayden Daniels Exits the Commanders Game with an Ankle Injury</title>
+      <title>Jayden Daniels Injures His Ankle in Commanders' Loss to Titans</title>
       <link>https://www.washingtonsun.com/sports/commanders/jayden-daniels-commanders-injury</link>
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/jayden-daniels-commanders-injury</guid>
       <pubDate>Sun, 06 Dec 2026 18:24:26 GMT</pubDate>
-      <description>Washington Sun · Sun 1:24 PM — The quarterback was carted to the locker room in the first quarter of Sunday's meeting with the Titans.</description>
+      <description>Washington Sun · Sun 1:24 PM — The quarterback was ruled out for the second half and was seen leaving the stadium in a walking boot.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
     <item>
