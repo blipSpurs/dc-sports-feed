@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 13:21:49 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:46:12 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>Former Nats Manager Dusty Baker Is Headed to the Hall of Fame</title>
+      <link>https://www.washingtonsun.com/sports/nationals/dusty-baker-hall-of-fame-nationals</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/nationals/dusty-baker-hall-of-fame-nationals</guid>
+      <pubDate>Mon, 07 Dec 2026 14:34:20 GMT</pubDate>
+      <description>Washington Sun · Mon 9:34 AM — Baker, the first African American manager to be elected to the Baseball Hall of Fame, joins Frank Robinson and Ivan Rodriguez as the Nationals’ three members.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>The Wizards Pick Up Their Best Win of the Season</title>
       <link>https://www.washingtonsun.com/sports/wizards/wizards-knicks-adam-caporn</link>
@@ -15,14 +23,6 @@
       <pubDate>Mon, 07 Dec 2026 12:51:13 GMT</pubDate>
       <description>Washington Sun · Mon 7:51 AM — Washington captured its first victory under interim coach Adam Caporn on Sunday, beating the Knicks 115-112 at Madison Square Garden.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>NHL weekend rankings: A break from the drama, but we all learned a new rule</title>
-      <link>https://www.nytimes.com/athletic/7843715/2026/12/07/nhl-weekend-rankings-carbery-ejection-kraken-flames/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7843715/2026/12/07/nhl-weekend-rankings-carbery-ejection-kraken-flames/</guid>
-      <pubDate>Mon, 07 Dec 2026 11:05:14 GMT</pubDate>
-      <description>The Athletic · Mon 6:05 AM — GMs of the NHL got a bit of a break this weekend, but then Capitals coach Spencer Carbery got himself ejected in a 10-3 rout of the Ducks.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
     </item>
     <item>
       <title>Jayden Daniels' latest injury could have lasting reverberations for Commanders</title>
@@ -63,14 +63,6 @@
       <pubDate>Mon, 07 Dec 2026 10:15:00 GMT</pubDate>
       <description>Washington Sun · Mon 5:15 AM — The life of a rookie is not as tough as it used to be, but Washington’s young star takes pride in paying his dues.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>NHL player poll shows Austin as top pick for expansion, Winnipeg as choice to relocate or contract</title>
-      <link>https://www.nytimes.com/athletic/7831136/2026/12/07/nhl-player-poll-expansion-contraction/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7831136/2026/12/07/nhl-player-poll-expansion-contraction/</guid>
-      <pubDate>Mon, 07 Dec 2026 10:05:24 GMT</pubDate>
-      <description>The Athletic · Mon 5:05 AM — Atlanta may seem like a shoo-in for an NHL return, and Houston's size may be hard to resist, but neither is players' favorite for expansion.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
     </item>
     <item>
       <title>NFL Simulator 2026: Live forecast of the playoff picture and outcomes for every team</title>
@@ -199,22 +191,6 @@
       <pubDate>Sun, 06 Dec 2026 00:11:21 GMT</pubDate>
       <description>Washington Sun · Sat 7:11 PM — After a strong start, Terps fade late in the Women's Champions Classic.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>Dominant Quince Orchard Three-Peats as Maryland Football Champions</title>
-      <link>https://www.washingtonsun.com/sports/all-dmv/quince-orchard-hs-football-championship</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/quince-orchard-hs-football-championship</guid>
-      <pubDate>Sat, 05 Dec 2026 15:41:39 GMT</pubDate>
-      <description>Washington Sun · Sat 10:41 AM — With a 10-0 win over C.H. Flowers, the Montgomery County football power secured another title and extended its winning streak to 41 games.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>One player for every NHL team to target as a potential trade candidate</title>
-      <link>https://www.nytimes.com/athletic/7835550/2026/12/05/nhl-trade-candidates-players-targets/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7835550/2026/12/05/nhl-trade-candidates-players-targets/</guid>
-      <pubDate>Sat, 05 Dec 2026 11:31:34 GMT</pubDate>
-      <description>The Athletic · Sat 6:31 AM — With the trade deadline just over three months away, it’s a good time to start thinking about which players make sense for different teams.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
     </item>
   </channel>
 </rss>
