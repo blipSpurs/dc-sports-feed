@@ -5,9 +5,41 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 09:32:33 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 10:49:38 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>Wizards give Adam Caporn his first win — and give themselves reason for hope</title>
+      <link>https://www.nytimes.com/athletic/7844194/2026/12/07/washington-wizards-adam-caporn-first-win/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7844194/2026/12/07/washington-wizards-adam-caporn-first-win/</guid>
+      <pubDate>Mon, 07 Dec 2026 10:33:07 GMT</pubDate>
+      <description>The Athletic · Mon 5:33 AM — A game like Sunday's was exactly what Wizards officials said they envisioned for this season.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
+    </item>
+    <item>
+      <title>How Kalshi Is Getting Around D.C.’s Rules for Sports Betting</title>
+      <link>https://www.washingtonsun.com/metro/kalshi-sports-betting-dc-colleges</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/metro/kalshi-sports-betting-dc-colleges</guid>
+      <pubDate>Mon, 07 Dec 2026 10:25:00 GMT</pubDate>
+      <description>Washington Sun · Mon 5:25 AM — It looks like sports betting, but the prediction market platform says it isn’t.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
+    <item>
+      <title>AJ Dybantsa, Chick-Fil-A and the Evolution of NBA Rookie Duties</title>
+      <link>https://www.washingtonsun.com/sports/wizards/nba-rookie-duties-aj-dybantsa</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/wizards/nba-rookie-duties-aj-dybantsa</guid>
+      <pubDate>Mon, 07 Dec 2026 10:15:00 GMT</pubDate>
+      <description>Washington Sun · Mon 5:15 AM — The life of a rookie is not as tough as it used to be, but Washington’s young star takes pride in paying his dues.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
+    <item>
+      <title>NHL player poll shows Austin as top pick for expansion, Winnipeg as choice to relocate or contract</title>
+      <link>https://www.nytimes.com/athletic/7831136/2026/12/07/nhl-player-poll-expansion-contraction/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7831136/2026/12/07/nhl-player-poll-expansion-contraction/</guid>
+      <pubDate>Mon, 07 Dec 2026 10:05:24 GMT</pubDate>
+      <description>The Athletic · Mon 5:05 AM — Atlanta may seem like a shoo-in for an NHL return, and Houston's size may be hard to resist, but neither is players' favorite for expansion.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
+    </item>
     <item>
       <title>NFL Simulator 2026: Live forecast of the playoff picture and outcomes for every team</title>
       <link>https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/</link>
