@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 01:12:49 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 02:41:21 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>Dusty Baker, Bruce Bochy elected to Hall of Fame by Contemporary Era Committee</title>
+      <link>https://www.nytimes.com/athletic/7841218/2026/12/06/baseball-hall-of-fame-election-dusty-baker-bruce-bochy/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7841218/2026/12/06/baseball-hall-of-fame-election-dusty-baker-bruce-bochy/</guid>
+      <pubDate>Mon, 07 Dec 2026 01:32:17 GMT</pubDate>
+      <description>The Athletic · Sun 8:32 PM — Bochy and Baker — who rank sixth and eighth, respectively, in career managerial wins — will be inducted in Cooperstown on July 25.</description>
+      <source url="https://www.nytimes.com/athletic/rss/mlb/nationals/">The Athletic</source>
+    </item>
     <item>
       <title>Dan Quinn's path to a future with the Commanders just got harder to envision</title>
       <link>https://www.nytimes.com/athletic/7842969/2026/12/06/dan-quinn-commanders-titans-future-hot-seat/</link>
@@ -142,22 +150,6 @@
       <guid isPermaLink="true">https://www.nytimes.com/athletic/7836965/2026/12/05/treylon-burks-commanders-titans-wide-receiver/</guid>
       <pubDate>Sat, 05 Dec 2026 11:00:09 GMT</pubDate>
       <description>The Athletic · Sat 6:00 AM — Treylon Burks, a country kid in the football spotlight, will face his old team Sunday in Nashville.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>Hal Hershfelt Says Her Time With the Spirit Is Over</title>
-      <link>https://www.washingtonsun.com/sports/spirit/hal-hershfelt-spirit-goodbye</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/spirit/hal-hershfelt-spirit-goodbye</guid>
-      <pubDate>Sat, 05 Dec 2026 00:16:36 GMT</pubDate>
-      <description>Washington Sun · Fri 7:16 PM — The former fifth overall pick announced her departure in a video Friday night.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>Washington Commanders 2026 NFL Playoff Simulator</title>
-      <link>https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/washington-commanders-season-projections/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/washington-commanders-season-projections/</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:49 GMT</pubDate>
-      <description>The Athletic · Fri 7:00 PM</description>
       <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
     </item>
   </channel>
