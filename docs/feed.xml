@@ -5,9 +5,25 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 20:05:51 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 21:01:42 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>Commanders QB Jayden Daniels gets good news on MRI, will practice this week</title>
+      <link>https://www.nytimes.com/athletic/7845614/2026/12/07/jayden-daniels-commanders-ankle-injury-update/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7845614/2026/12/07/jayden-daniels-commanders-ankle-injury-update/</guid>
+      <pubDate>Mon, 07 Dec 2026 20:54:22 GMT</pubDate>
+      <description>The Athletic · Mon 3:54 PM — Daniels missed the final three quarters of Washington's Week 13 loss to the Tennessee Titans.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
+    <item>
+      <title>Jayden Daniels Avoids Major Injury, Will Practice This Week</title>
+      <link>https://www.washingtonsun.com/sports/commanders/jayden-daniels-avoids-major-injury-will-practice-this-week</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/jayden-daniels-avoids-major-injury-will-practice-this-week</guid>
+      <pubDate>Mon, 07 Dec 2026 20:26:19 GMT</pubDate>
+      <description>Washington Sun · Mon 3:26 PM — Commanders coach Dan Quinn said Monday that an MRI of Daniels’ left ankle came back clean.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>NBA Power Rankings: Rockets, Spurs and Lakers get our top first-quarter grades</title>
       <link>https://www.nytimes.com/athletic/7844869/2026/12/07/nba-power-rankings-rockets-spurs-lakers/</link>
@@ -190,14 +206,6 @@
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/alex-ovechkin-snaps-goal-drought-as-capitals-rout-the-flames-10-3</guid>
       <pubDate>Sun, 06 Dec 2026 00:37:35 GMT</pubDate>
       <description>Washington Sun · Sat 7:37 PM — Washington tied a team record for most goals in a road game.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>Maryland's Upset Bid Comes Up Short Against UConn, 81-72</title>
-      <link>https://www.washingtonsun.com/sports/marylands-upset-bid-falls-short-to-uconn-81-72</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/marylands-upset-bid-falls-short-to-uconn-81-72</guid>
-      <pubDate>Sun, 06 Dec 2026 00:11:21 GMT</pubDate>
-      <description>Washington Sun · Sat 7:11 PM — After a strong start, Terps fade late in the Women's Champions Classic.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
