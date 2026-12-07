@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 21:01:42 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 22:02:08 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>Knicks Owner Gives Trump a Championship Ring During White House Visit</title>
+      <link>https://www.washingtonsun.com/whitehouse/knicks-owner-james-dolan-trump-nba-championship-ring-white-house-visit</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/whitehouse/knicks-owner-james-dolan-trump-nba-championship-ring-white-house-visit</guid>
+      <pubDate>Mon, 07 Dec 2026 21:11:49 GMT</pubDate>
+      <description>Washington Sun · Mon 4:11 PM — He was also given a team jersey.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>Commanders QB Jayden Daniels gets good news on MRI, will practice this week</title>
       <link>https://www.nytimes.com/athletic/7845614/2026/12/07/jayden-daniels-commanders-ankle-injury-update/</link>
@@ -199,14 +207,6 @@
       <pubDate>Sun, 06 Dec 2026 00:38:10 GMT</pubDate>
       <description>The Athletic · Sat 7:38 PM — The NHL sent a memo to teams Friday warning that players leaving the bench to congratulate a teammate would result in discipline.</description>
       <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
-    </item>
-    <item>
-      <title>Alex Ovechkin Snaps Goal Drought as Capitals Rout the Flames, 10-3</title>
-      <link>https://www.washingtonsun.com/sports/alex-ovechkin-snaps-goal-drought-as-capitals-rout-the-flames-10-3</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/alex-ovechkin-snaps-goal-drought-as-capitals-rout-the-flames-10-3</guid>
-      <pubDate>Sun, 06 Dec 2026 00:37:35 GMT</pubDate>
-      <description>Washington Sun · Sat 7:37 PM — Washington tied a team record for most goals in a road game.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
 </rss>
