@@ -5,11 +5,35 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 10:49:38 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:01:27 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
-      <title>Wizards give Adam Caporn his first win — and give themselves reason for hope</title>
+      <title>NHL weekend rankings: A break from the drama, but we all learned a new rule</title>
+      <link>https://www.nytimes.com/athletic/7843715/2026/12/07/nhl-weekend-rankings-carbery-ejection-kraken-flames/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7843715/2026/12/07/nhl-weekend-rankings-carbery-ejection-kraken-flames/</guid>
+      <pubDate>Mon, 07 Dec 2026 11:05:14 GMT</pubDate>
+      <description>The Athletic · Mon 6:05 AM — GMs of the NHL got a bit of a break this weekend, but then Capitals coach Spencer Carbery got himself ejected in a 10-3 rout of the Ducks.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
+    </item>
+    <item>
+      <title>Jayden Daniels' latest injury could have lasting reverberations for Commanders</title>
+      <link>https://www.nytimes.com/athletic/7843834/2026/12/07/jayden-daniels-ankle-injury-commanders-offense/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7843834/2026/12/07/jayden-daniels-ankle-injury-commanders-offense/</guid>
+      <pubDate>Mon, 07 Dec 2026 11:00:45 GMT</pubDate>
+      <description>The Athletic · Mon 6:00 AM — Daniels was on the sideline again on Sunday, injured and frustrated during a season that hasn't gone according to plan.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
+    <item>
+      <title>The Verdict: MLS has an unexpected final four, yet it's full of playoff intrigue</title>
+      <link>https://www.nytimes.com/athletic/7843690/2026/12/07/mls-conference-finals-vancouver-st-louis-new-england-charlotte-playoffs/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7843690/2026/12/07/mls-conference-finals-vancouver-st-louis-new-england-charlotte-playoffs/</guid>
+      <pubDate>Mon, 07 Dec 2026 11:00:05 GMT</pubDate>
+      <description>The Athletic · Mon 6:00 AM — What to make of an unusual conference finals; plus, more on the officiating controversy in New England and a big coaching splash in L.A.</description>
+      <source url="https://www.nytimes.com/athletic/rss/football/dcunited/">The Athletic</source>
+    </item>
+    <item>
+      <title>Wizards give Adam Caporn his first win, and give themselves reason for hope</title>
       <link>https://www.nytimes.com/athletic/7844194/2026/12/07/washington-wizards-adam-caporn-first-win/</link>
       <guid isPermaLink="true">https://www.nytimes.com/athletic/7844194/2026/12/07/washington-wizards-adam-caporn-first-win/</guid>
       <pubDate>Mon, 07 Dec 2026 10:33:07 GMT</pubDate>
