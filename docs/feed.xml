@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 01:57:33 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 02:59:28 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -198,14 +198,6 @@
       <guid isPermaLink="true">https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/bracket/</guid>
       <pubDate>Sun, 06 Dec 2026 10:30:46 GMT</pubDate>
       <description>The Athletic · Sun 5:30 AM</description>
-      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
-    </item>
-    <item>
-      <title>Capitals coach Spencer Carbery ejected for sending players to fist bump Tom Wilson</title>
-      <link>https://www.nytimes.com/athletic/7839110/2026/12/05/capitals-spencer-carbery-ejected-delay-of-game-penalty-box/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7839110/2026/12/05/capitals-spencer-carbery-ejected-delay-of-game-penalty-box/</guid>
-      <pubDate>Sun, 06 Dec 2026 00:38:10 GMT</pubDate>
-      <description>The Athletic · Sat 7:38 PM — The NHL sent a memo to teams Friday warning that players leaving the bench to congratulate a teammate would result in discipline.</description>
       <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
     </item>
   </channel>
