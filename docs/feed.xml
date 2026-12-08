@@ -5,17 +5,9 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 13:21:12 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 14:43:50 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
-    <item>
-      <title>What 10 NBA teams reveal about winning, and losing, across 5 key stats</title>
-      <link>https://www.nytimes.com/athletic/7830380/2026/12/08/nba-best-worst-teams-stats-winning-analysis/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7830380/2026/12/08/nba-best-worst-teams-stats-winning-analysis/</guid>
-      <pubDate>Tue, 08 Dec 2026 10:49:25 GMT</pubDate>
-      <description>The Athletic · Tue 5:49 AM — The Spurs, Hawks and Pistons are among teams finding ways to win despite not employing many elite shooters.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
-    </item>
     <item>
       <title>NFL Week 14 power rankings: Patriots rise, Bengals fall, but are 49ers inevitable?</title>
       <link>https://www.nytimes.com/athletic/7845562/2026/12/08/nfl-power-rankings-week-14-vikings-bengals-49ers-scenarios/</link>
@@ -55,14 +47,6 @@
       <pubDate>Tue, 08 Dec 2026 10:15:00 GMT</pubDate>
       <description>Washington Sun · Tue 5:15 AM — Poor blocking and decision-making on first and second down did no favors for one of the worst third-down offenses in the league.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>What matters most to NHL players: Term, dollars or trade protection? A surprising answer</title>
-      <link>https://www.nytimes.com/athletic/7831407/2026/12/08/nhl-player-poll-contracts-no-trade-clauses/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7831407/2026/12/08/nhl-player-poll-contracts-no-trade-clauses/</guid>
-      <pubDate>Tue, 08 Dec 2026 10:05:13 GMT</pubDate>
-      <description>The Athletic · Tue 5:05 AM — Even with salaries skyrocketing, our polling showed term as players' top priority in a contract — but maybe not for the reason you'd think.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
     </item>
     <item>
       <title>The Caps Beat the Canucks, 4-2, For Second Straight Win</title>
