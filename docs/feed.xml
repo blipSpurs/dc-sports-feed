@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 04:07:19 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:33:39 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>Capitals Beat Canucks, 4-2, For Second Straight Win</title>
+      <link>https://www.washingtonsun.com/sports/capitals-beat-canucks-4-2-for-second-straight-win</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/capitals-beat-canucks-4-2-for-second-straight-win</guid>
+      <pubDate>Tue, 08 Dec 2026 05:19:48 GMT</pubDate>
+      <description>Washington Sun · Tue 12:19 AM — Rookie Cole Hutson extended his point streak to seven games with a goal and an assist.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>Knicks Owner Gives Trump a Championship Ring During White House Visit</title>
       <link>https://www.washingtonsun.com/whitehouse/knicks-owner-james-dolan-trump-nba-championship-ring-white-house-visit</link>
@@ -150,14 +158,6 @@
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/colleges/maryland-basketball-ohio-state-upset</guid>
       <pubDate>Sun, 06 Dec 2026 19:59:10 GMT</pubDate>
       <description>Washington Sun · Sun 2:59 PM — Freshman Baba Oladotun hit a go-ahead three with 15 seconds remaining to lift the Terps to a road win.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>Jayden Daniels Injures His Ankle in Commanders' Loss to Titans</title>
-      <link>https://www.washingtonsun.com/sports/commanders/jayden-daniels-commanders-injury</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/jayden-daniels-commanders-injury</guid>
-      <pubDate>Sun, 06 Dec 2026 18:24:26 GMT</pubDate>
-      <description>Washington Sun · Sun 1:24 PM — The quarterback was ruled out for the second half and was seen leaving the stadium in a walking boot.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
     <item>
