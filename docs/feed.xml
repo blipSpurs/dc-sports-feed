@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 18:26:06 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 19:40:21 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>A Young Maryland Team Enters Big Ten Play After Some Tough Early Tests</title>
+      <link>https://www.washingtonsun.com/sports/colleges/maryland-womens-basketball-big-ten-schedule</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/colleges/maryland-womens-basketball-big-ten-schedule</guid>
+      <pubDate>Tue, 08 Dec 2026 18:25:34 GMT</pubDate>
+      <description>Washington Sun · Tue 1:25 PM — “We’re playing a lot of young kids that haven’t put any time together,” says coach Brenda Frese. “We’ll learn from that and be able to grow.”</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>NFL Week 14 power rankings: Patriots rise, Bengals fall, but are 49ers inevitable?</title>
       <link>https://www.nytimes.com/athletic/7845562/2026/12/08/nfl-power-rankings-week-14-vikings-bengals-49ers-scenarios/</link>
@@ -174,14 +182,6 @@
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/commanders-titans-offense-daniels-injury</guid>
       <pubDate>Mon, 07 Dec 2026 00:01:08 GMT</pubDate>
       <description>Washington Sun · Sun 7:01 PM — Its quarterback is injured, its offense is inept and, after an ugly loss to the Titans, Washington’s playoff hopes are fading.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>The Commanders Fall to the Titans, 27-20, in a Nashville Nightmare</title>
-      <link>https://www.washingtonsun.com/sports/commanders/commanders-titans-week-13</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/commanders-titans-week-13</guid>
-      <pubDate>Sun, 06 Dec 2026 21:20:18 GMT</pubDate>
-      <description>Washington Sun · Sun 4:20 PM — Jayden Daniels exited with an injury and Washington lost to a Tennessee team that entered Sunday with one win.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
     <item>
