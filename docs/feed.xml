@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 11:37:35 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:21:12 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -50,8 +50,8 @@
     </item>
     <item>
       <title>In a Stunning Loss, the Commanders’ Offense Set Itself Up for Failure</title>
-      <link>https://www.washingtonsun.com/sports/commanders/commanders-titans-first-second-down-efficiency</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/commanders-titans-first-second-down-efficiency</guid>
+      <link>https://www.washingtonsun.com/sports/commanders/titans-first-second-down-efficiency</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/titans-first-second-down-efficiency</guid>
       <pubDate>Tue, 08 Dec 2026 10:15:00 GMT</pubDate>
       <description>Washington Sun · Tue 5:15 AM — Poor blocking and decision-making on first and second down did no favors for one of the worst third-down offenses in the league.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
@@ -65,7 +65,7 @@
       <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
     </item>
     <item>
-      <title>Capitals Beat Canucks, 4-2, For Second Straight Win</title>
+      <title>The Caps Beat the Canucks, 4-2, For Second Straight Win</title>
       <link>https://www.washingtonsun.com/sports/capitals-beat-canucks-4-2-for-second-straight-win</link>
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/capitals-beat-canucks-4-2-for-second-straight-win</guid>
       <pubDate>Tue, 08 Dec 2026 05:19:48 GMT</pubDate>
@@ -215,38 +215,6 @@
       <pubDate>Sun, 06 Dec 2026 18:17:39 GMT</pubDate>
       <description>The Athletic · Sun 1:17 PM — Daniels returned to the game briefly but was later ruled out.</description>
       <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>NHL Playoffs 2026: Latest projections</title>
-      <link>https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/</guid>
-      <pubDate>Sun, 06 Dec 2026 10:55:46 GMT</pubDate>
-      <description>The Athletic · Sun 5:55 AM</description>
-      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
-    </item>
-    <item>
-      <title>NHL 2026-27: Schedule, game projections and scores</title>
-      <link>https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/scores-schedule-win-probabilities/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/scores-schedule-win-probabilities/</guid>
-      <pubDate>Sun, 06 Dec 2026 10:54:43 GMT</pubDate>
-      <description>The Athletic · Sun 5:54 AM</description>
-      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
-    </item>
-    <item>
-      <title>How to watch Commanders vs. Titans: TV channel and streaming options for December 6</title>
-      <link>https://www.nytimes.com/athletic/7839924/2026/12/06/commanders-vs-titans-stream-how-to-watch-dec-6/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7839924/2026/12/06/commanders-vs-titans-stream-how-to-watch-dec-6/</guid>
-      <pubDate>Sun, 06 Dec 2026 10:31:07 GMT</pubDate>
-      <description>The Athletic · Sun 5:31 AM — Find out how to watch the Washington Commanders play the Tennessee Titans, with time, TV channel and streaming information.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>NHL Playoffs 2026: Latest bracket projections</title>
-      <link>https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/bracket/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/bracket/</guid>
-      <pubDate>Sun, 06 Dec 2026 10:30:46 GMT</pubDate>
-      <description>The Athletic · Sun 5:30 AM</description>
-      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
     </item>
   </channel>
 </rss>
