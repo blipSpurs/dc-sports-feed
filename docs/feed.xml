@@ -5,9 +5,57 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 09:10:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 10:35:40 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>NFL Week 14 power rankings: Patriots rise, Bengals fall, but are 49ers inevitable?</title>
+      <link>https://www.nytimes.com/athletic/7845562/2026/12/08/nfl-power-rankings-week-14-vikings-bengals-49ers-scenarios/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7845562/2026/12/08/nfl-power-rankings-week-14-vikings-bengals-49ers-scenarios/</guid>
+      <pubDate>Tue, 08 Dec 2026 10:30:42 GMT</pubDate>
+      <description>The Athletic · Tue 5:30 AM — With the 49ers firmly entrenched at No. 1, we explore the best-case scenario for each team for the rest of the regular season.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
+    <item>
+      <title>What do NHL players give each other as postgame awards? Rocks, helmet, biker vest and more</title>
+      <link>https://www.nytimes.com/athletic/7845376/2026/12/08/nhl-postgame-awards-locker-room/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7845376/2026/12/08/nhl-postgame-awards-locker-room/</guid>
+      <pubDate>Tue, 08 Dec 2026 10:30:39 GMT</pubDate>
+      <description>The Athletic · Tue 5:30 AM — There's nothing better than a win. Here's how almost every NHL team chooses to honor their player of the game afterward.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
+    </item>
+    <item>
+      <title>NFL Week 14 Power Rankings: You decide</title>
+      <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-14/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-14/</guid>
+      <pubDate>Tue, 08 Dec 2026 10:30:18 GMT</pubDate>
+      <description>The Athletic · Tue 5:30 AM</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
+    <item>
+      <title>Dusty Baker sat for an interview years before Cooperstown came calling. Here’s what I remember</title>
+      <link>https://www.nytimes.com/athletic/7845010/2026/12/08/dusty-baker-manager-legacy/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7845010/2026/12/08/dusty-baker-manager-legacy/</guid>
+      <pubDate>Tue, 08 Dec 2026 10:29:38 GMT</pubDate>
+      <description>The Athletic · Tue 5:29 AM — Remembering a 2018 conversation between The Athletic's Ken Rosenthal and Baker, who is Hall of Fame-bound.</description>
+      <source url="https://www.nytimes.com/athletic/rss/mlb/nationals/">The Athletic</source>
+    </item>
+    <item>
+      <title>In a Stunning Loss, the Commanders’ Offense Set Itself Up for Failure</title>
+      <link>https://www.washingtonsun.com/sports/commanders/commanders-titans-first-second-down-efficiency</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/commanders-titans-first-second-down-efficiency</guid>
+      <pubDate>Tue, 08 Dec 2026 10:15:00 GMT</pubDate>
+      <description>Washington Sun · Tue 5:15 AM — Poor blocking and decision-making on first and second down did no favors for one of the worst third-down offenses in the league.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
+    <item>
+      <title>What matters most to NHL players: Term, dollars or trade protection? A surprising answer</title>
+      <link>https://www.nytimes.com/athletic/7831407/2026/12/08/nhl-player-poll-contracts-no-trade-clauses/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7831407/2026/12/08/nhl-player-poll-contracts-no-trade-clauses/</guid>
+      <pubDate>Tue, 08 Dec 2026 10:05:13 GMT</pubDate>
+      <description>The Athletic · Tue 5:05 AM — Even with salaries skyrocketing, our polling showed term as players' top priority in a contract — but maybe not for the reason you'd think.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
+    </item>
     <item>
       <title>Capitals Beat Canucks, 4-2, For Second Straight Win</title>
       <link>https://www.washingtonsun.com/sports/capitals-beat-canucks-4-2-for-second-straight-win</link>
@@ -151,14 +199,6 @@
       <pubDate>Sun, 06 Dec 2026 21:03:54 GMT</pubDate>
       <description>The Athletic · Sun 4:03 PM — Things went bad from the start for Washington, which gave up an 83-yard touchdown catch to Carnell Tate on Tennessee’s first snap.</description>
       <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>Maryland Opens Big Ten Play With a 66-65 Upset of Ohio State</title>
-      <link>https://www.washingtonsun.com/sports/colleges/maryland-basketball-ohio-state-upset</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/colleges/maryland-basketball-ohio-state-upset</guid>
-      <pubDate>Sun, 06 Dec 2026 19:59:10 GMT</pubDate>
-      <description>Washington Sun · Sun 2:59 PM — Freshman Baba Oladotun hit a go-ahead three with 15 seconds remaining to lift the Terps to a road win.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
     <item>
       <title>Commanders' Jayden Daniels ruled out with ankle injury vs. Titans</title>
