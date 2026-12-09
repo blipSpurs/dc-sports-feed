@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 10:52:06 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:40:21 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>Will Nationals pick prospects or track records? Our way-too-early roster projection</title>
+      <link>https://www.nytimes.com/athletic/7848274/2026/12/09/nationals-early-roster-projection-2027/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7848274/2026/12/09/nationals-early-roster-projection-2027/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:00:39 GMT</pubDate>
+      <description>The Athletic · Wed 6:00 AM — Let’s treat this as what it is: a state of the roster during a time when nothing can be done about it.</description>
+      <source url="https://www.nytimes.com/athletic/rss/mlb/nationals/">The Athletic</source>
+    </item>
     <item>
       <title>Which goalie fights NHL players want to see, and why most involve Jordan Binnington</title>
       <link>https://www.nytimes.com/athletic/7831523/2026/12/09/nhl-player-poll-goalie-fight-jordan-binnington/</link>
@@ -18,8 +26,8 @@
     </item>
     <item>
       <title>Meet the Japanese Superfans Who Can’t Get Enough of the Nats</title>
-      <link>https://www.washingtonsun.com/sports/nationals/japanese-nationals-fans</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/nationals/japanese-nationals-fans</guid>
+      <link>https://www.washingtonsun.com/sports/nationals/japanese-fans</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/nationals/japanese-fans</guid>
       <pubDate>Wed, 09 Dec 2026 10:05:00 GMT</pubDate>
       <description>Washington Sun · Wed 5:05 AM — Most Japanese fans of MLB teams begin rooting because of a Japanese player. This group of Nationals fans developed more organically.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
@@ -143,30 +151,6 @@
       <pubDate>Mon, 07 Dec 2026 11:00:05 GMT</pubDate>
       <description>The Athletic · Mon 6:00 AM — What to make of an unusual conference finals; plus, more on the officiating controversy in New England and a big coaching splash in L.A.</description>
       <source url="https://www.nytimes.com/athletic/rss/football/dcunited/">The Athletic</source>
-    </item>
-    <item>
-      <title>Wizards give Adam Caporn his first win, and give themselves reason for hope</title>
-      <link>https://www.nytimes.com/athletic/7844194/2026/12/07/washington-wizards-adam-caporn-first-win/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7844194/2026/12/07/washington-wizards-adam-caporn-first-win/</guid>
-      <pubDate>Mon, 07 Dec 2026 10:33:07 GMT</pubDate>
-      <description>The Athletic · Mon 5:33 AM — A game like Sunday's was exactly what Wizards officials said they envisioned for this season.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
-    </item>
-    <item>
-      <title>How Kalshi Is Getting Around D.C.’s Rules for Sports Betting</title>
-      <link>https://www.washingtonsun.com/metro/kalshi-sports-betting-dc-colleges</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/metro/kalshi-sports-betting-dc-colleges</guid>
-      <pubDate>Mon, 07 Dec 2026 10:25:00 GMT</pubDate>
-      <description>Washington Sun · Mon 5:25 AM — It looks like sports betting, but the prediction market platform says it isn’t.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>AJ Dybantsa, Chick-Fil-A and the Evolution of NBA Rookie Duties</title>
-      <link>https://www.washingtonsun.com/sports/wizards/nba-rookie-duties-aj-dybantsa</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/wizards/nba-rookie-duties-aj-dybantsa</guid>
-      <pubDate>Mon, 07 Dec 2026 10:15:00 GMT</pubDate>
-      <description>Washington Sun · Mon 5:15 AM — The life of a rookie is not as tough as it used to be, but Washington’s young star takes pride in paying his dues.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
 </rss>
