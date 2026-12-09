@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 14:58:34 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 16:48:55 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>Rasmus Sandin Is Back to (Hopefully) Fix the Caps’ Defense</title>
+      <link>https://www.washingtonsun.com/sports/capitals/rasmus-sandin-capitals-injury</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/capitals/rasmus-sandin-capitals-injury</guid>
+      <pubDate>Wed, 09 Dec 2026 15:16:06 GMT</pubDate>
+      <description>Washington Sun · Wed 10:16 AM — The 26-year old defenseman returned to action this week after suffering a torn ACL in April — joining a Capitals team that has been allowing a ton of goals.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>Will Nationals pick prospects or track records? Our way-too-early roster projection</title>
       <link>https://www.nytimes.com/athletic/7848274/2026/12/09/nationals-early-roster-projection-2027/</link>
@@ -119,14 +127,6 @@
       <pubDate>Mon, 07 Dec 2026 16:59:17 GMT</pubDate>
       <description>The Athletic · Mon 11:59 AM — Every team has passed the 20-games played milestone this season. That means it's time for us to hand out our marks for the first quarter.</description>
       <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
-    </item>
-    <item>
-      <title>Former Nats Manager Dusty Baker Is Headed to the Hall of Fame</title>
-      <link>https://www.washingtonsun.com/sports/nationals/dusty-baker-hall-of-fame-nationals</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/nationals/dusty-baker-hall-of-fame-nationals</guid>
-      <pubDate>Mon, 07 Dec 2026 14:34:20 GMT</pubDate>
-      <description>Washington Sun · Mon 9:34 AM — Baker, the first African American manager to be elected to the Baseball Hall of Fame, joins Frank Robinson and Ivan Rodriguez as the Nationals’ three members.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
 </rss>
