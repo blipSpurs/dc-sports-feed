@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 12:40:21 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 14:58:34 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -17,11 +17,11 @@
       <source url="https://www.nytimes.com/athletic/rss/mlb/nationals/">The Athletic</source>
     </item>
     <item>
-      <title>Which goalie fights NHL players want to see, and why most involve Jordan Binnington</title>
-      <link>https://www.nytimes.com/athletic/7831523/2026/12/09/nhl-player-poll-goalie-fight-jordan-binnington/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7831523/2026/12/09/nhl-player-poll-goalie-fight-jordan-binnington/</guid>
-      <pubDate>Wed, 09 Dec 2026 10:05:40 GMT</pubDate>
-      <description>The Athletic · Wed 5:05 AM — Binnington received by far the most individual votes in our player polling and also appeared in the most-desired matchup.</description>
+      <title>NHL Playoffs 2026: Latest projections</title>
+      <link>https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/</guid>
+      <pubDate>Wed, 09 Dec 2026 10:55:46 GMT</pubDate>
+      <description>The Athletic · Wed 5:55 AM</description>
       <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
     </item>
     <item>
@@ -127,30 +127,6 @@
       <pubDate>Mon, 07 Dec 2026 14:34:20 GMT</pubDate>
       <description>Washington Sun · Mon 9:34 AM — Baker, the first African American manager to be elected to the Baseball Hall of Fame, joins Frank Robinson and Ivan Rodriguez as the Nationals’ three members.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>The Wizards Pick Up Their Best Win of the Season</title>
-      <link>https://www.washingtonsun.com/sports/wizards/wizards-knicks-adam-caporn</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/wizards/wizards-knicks-adam-caporn</guid>
-      <pubDate>Mon, 07 Dec 2026 12:51:13 GMT</pubDate>
-      <description>Washington Sun · Mon 7:51 AM — Washington captured its first victory under interim coach Adam Caporn on Sunday, beating the Knicks 115-112 at Madison Square Garden.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>Jayden Daniels' latest injury could have lasting reverberations for Commanders</title>
-      <link>https://www.nytimes.com/athletic/7843834/2026/12/07/jayden-daniels-ankle-injury-commanders-offense/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7843834/2026/12/07/jayden-daniels-ankle-injury-commanders-offense/</guid>
-      <pubDate>Mon, 07 Dec 2026 11:00:45 GMT</pubDate>
-      <description>The Athletic · Mon 6:00 AM — Daniels was on the sideline again on Sunday, injured and frustrated during a season that hasn't gone according to plan.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>The Verdict: MLS has an unexpected final four, yet it's full of playoff intrigue</title>
-      <link>https://www.nytimes.com/athletic/7843690/2026/12/07/mls-conference-finals-vancouver-st-louis-new-england-charlotte-playoffs/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7843690/2026/12/07/mls-conference-finals-vancouver-st-louis-new-england-charlotte-playoffs/</guid>
-      <pubDate>Mon, 07 Dec 2026 11:00:05 GMT</pubDate>
-      <description>The Athletic · Mon 6:00 AM — What to make of an unusual conference finals; plus, more on the officiating controversy in New England and a big coaching splash in L.A.</description>
-      <source url="https://www.nytimes.com/athletic/rss/football/dcunited/">The Athletic</source>
     </item>
   </channel>
 </rss>
