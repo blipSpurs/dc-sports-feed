@@ -5,9 +5,25 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 08:39:51 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 10:52:06 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>Which goalie fights NHL players want to see, and why most involve Jordan Binnington</title>
+      <link>https://www.nytimes.com/athletic/7831523/2026/12/09/nhl-player-poll-goalie-fight-jordan-binnington/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7831523/2026/12/09/nhl-player-poll-goalie-fight-jordan-binnington/</guid>
+      <pubDate>Wed, 09 Dec 2026 10:05:40 GMT</pubDate>
+      <description>The Athletic · Wed 5:05 AM — Binnington received by far the most individual votes in our player polling and also appeared in the most-desired matchup.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
+    </item>
+    <item>
+      <title>Meet the Japanese Superfans Who Can’t Get Enough of the Nats</title>
+      <link>https://www.washingtonsun.com/sports/nationals/japanese-nationals-fans</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/nationals/japanese-nationals-fans</guid>
+      <pubDate>Wed, 09 Dec 2026 10:05:00 GMT</pubDate>
+      <description>Washington Sun · Wed 5:05 AM — Most Japanese fans of MLB teams begin rooting because of a Japanese player. This group of Nationals fans developed more organically.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>A Young Maryland Team Enters Big Ten Play After Some Tough Early Tests</title>
       <link>https://www.washingtonsun.com/sports/colleges/maryland-womens-basketball-big-ten-schedule</link>
