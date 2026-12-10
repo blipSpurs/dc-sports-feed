@@ -5,9 +5,25 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 21:20:12 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 22:51:52 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>College Sports Bill Needs a Hail Mary</title>
+      <link>https://www.washingtonsun.com/congress/college-sports-bill-needs-a-hail-mary</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/congress/college-sports-bill-needs-a-hail-mary</guid>
+      <pubDate>Thu, 10 Dec 2026 22:22:31 GMT</pubDate>
+      <description>Washington Sun · Thu 5:22 PM — Opponents blocked the House from bringing the Senate’s version of the Protect College Sports Act to the floor following bipartisan grumblings.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
+    <item>
+      <title>Maryland’s New Football Coach Says He Was ‘Destined to be a Terp’</title>
+      <link>https://www.washingtonsun.com/sports/colleges/maryland-football-lance-taylor-press-conference</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/colleges/maryland-football-lance-taylor-press-conference</guid>
+      <pubDate>Thu, 10 Dec 2026 21:47:33 GMT</pubDate>
+      <description>Washington Sun · Thu 4:47 PM — After four years at Western Michigan, Lance Taylor will be tasked with turning around a struggling Maryland program.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>The Commanders' offensive makeover hasn't worked. Here are the biggest problems</title>
       <link>https://www.nytimes.com/athletic/7852218/2026/12/10/commanders-offense-jayden-daniels-david-blough/</link>
@@ -33,17 +49,17 @@
       <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
     </item>
     <item>
-      <title>All-DMV Awards: The Top Offensive Football Players of 2026</title>
-      <link>https://www.washingtonsun.com/sports/all-dmv/football-offense-fall-2026</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/football-offense-fall-2026</guid>
+      <title>All-DMV Awards: The Top Girls Soccer Players of 2026</title>
+      <link>https://www.washingtonsun.com/sports/all-dmv/girls-soccer-fall-2026</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/girls-soccer-fall-2026</guid>
       <pubDate>Thu, 10 Dec 2026 10:15:00 GMT</pubDate>
       <description>Washington Sun · Thu 5:15 AM — See the player of the year, coach of the year and more from the fall season.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
     <item>
-      <title>All-DMV Awards: The Top Girls Soccer Players of 2026</title>
-      <link>https://www.washingtonsun.com/sports/all-dmv/girls-soccer-fall-2026</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/girls-soccer-fall-2026</guid>
+      <title>All-DMV Awards: The Top Offensive Football Players of 2026</title>
+      <link>https://www.washingtonsun.com/sports/all-dmv/football-offense-fall-2026</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/football-offense-fall-2026</guid>
       <pubDate>Thu, 10 Dec 2026 10:15:00 GMT</pubDate>
       <description>Washington Sun · Thu 5:15 AM — See the player of the year, coach of the year and more from the fall season.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
@@ -105,14 +121,6 @@
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
     <item>
-      <title>Rasmus Sandin Is Back to (Hopefully) Fix the Caps’ Defense</title>
-      <link>https://www.washingtonsun.com/sports/capitals/rasmus-sandin-capitals-injury</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/capitals/rasmus-sandin-capitals-injury</guid>
-      <pubDate>Wed, 09 Dec 2026 15:16:06 GMT</pubDate>
-      <description>Washington Sun · Wed 10:16 AM — The 26-year old defenseman returned to action this week after suffering a torn ACL in April — joining a Capitals team that has been allowing a ton of goals.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
       <title>Will Nationals pick prospects or track records? Our way-too-early roster projection</title>
       <link>https://www.nytimes.com/athletic/7848274/2026/12/09/nationals-early-roster-projection-2027/</link>
       <guid isPermaLink="true">https://www.nytimes.com/athletic/7848274/2026/12/09/nationals-early-roster-projection-2027/</guid>
@@ -127,14 +135,6 @@
       <pubDate>Wed, 09 Dec 2026 10:55:46 GMT</pubDate>
       <description>The Athletic · Wed 5:55 AM</description>
       <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
-    </item>
-    <item>
-      <title>Meet the Japanese Superfans Who Can’t Get Enough of the Nats</title>
-      <link>https://www.washingtonsun.com/sports/nationals/japanese-fans</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/nationals/japanese-fans</guid>
-      <pubDate>Wed, 09 Dec 2026 10:05:00 GMT</pubDate>
-      <description>Washington Sun · Wed 5:05 AM — Most Japanese fans of MLB teams begin rooting because of a Japanese player. This group of Nationals fans developed more organically.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
 </rss>
