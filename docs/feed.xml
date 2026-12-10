@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 18:29:15 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:03:10 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -33,17 +33,17 @@
       <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
     </item>
     <item>
-      <title>All-DMV Awards: The Top Girls Soccer Players of 2026</title>
-      <link>https://www.washingtonsun.com/sports/all-dmv/girls-soccer-fall-2026</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/girls-soccer-fall-2026</guid>
+      <title>All-DMV Awards: The Top Offensive Football Players of 2026</title>
+      <link>https://www.washingtonsun.com/sports/all-dmv/football-offense-fall-2026</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/football-offense-fall-2026</guid>
       <pubDate>Thu, 10 Dec 2026 10:15:00 GMT</pubDate>
       <description>Washington Sun · Thu 5:15 AM — See the player of the year, coach of the year and more from the fall season.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
     <item>
-      <title>All-DMV Awards: The Top Offensive Football Players of 2026</title>
-      <link>https://www.washingtonsun.com/sports/all-dmv/football-offense-fall-2026</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/football-offense-fall-2026</guid>
+      <title>All-DMV Awards: The Top Girls Soccer Players of 2026</title>
+      <link>https://www.washingtonsun.com/sports/all-dmv/girls-soccer-fall-2026</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/girls-soccer-fall-2026</guid>
       <pubDate>Thu, 10 Dec 2026 10:15:00 GMT</pubDate>
       <description>Washington Sun · Thu 5:15 AM — See the player of the year, coach of the year and more from the fall season.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
