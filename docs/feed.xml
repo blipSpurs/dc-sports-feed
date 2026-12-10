@@ -5,9 +5,25 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 04:16:48 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:23:34 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>NFL picks against the spread for Week 14: Back the Bills at Lambeau and Burrow to beat the Chiefs</title>
+      <link>https://www.nytimes.com/athletic/7848468/2026/12/10/ats-picks-nfl-week-14/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7848468/2026/12/10/ats-picks-nfl-week-14/</guid>
+      <pubDate>Thu, 10 Dec 2026 06:10:22 GMT</pubDate>
+      <description>The Athletic · Thu 1:10 AM — The Bills will be just fine if they lean again on James Cook. Meanwhile, as everyone turns on the Bengals, we like them to upset the Chiefs.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
+    <item>
+      <title>Maryland Fades Late in a 76-66 Loss to Michigan State</title>
+      <link>https://www.washingtonsun.com/sports/colleges/maryland-mens-basketball-loses-michigan-state</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/colleges/maryland-mens-basketball-loses-michigan-state</guid>
+      <pubDate>Thu, 10 Dec 2026 04:28:22 GMT</pubDate>
+      <description>Washington Sun · Wed 11:28 PM — The Terps took a 60-59 lead with 5:54 remaining, but the No. 4 Spartans held them without another field goal until the final minute.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>The Spirit Moves On From Several Players, Including Casey Krueger</title>
       <link>https://www.washingtonsun.com/sports/spirit/spirit-roster-moves-casey-krueger</link>
