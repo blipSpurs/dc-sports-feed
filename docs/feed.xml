@@ -5,21 +5,37 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 10:48:51 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 12:36:40 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
+      <title>16 NHL stats: Cole Hutson has arrived as a star for the Washington Capitals</title>
+      <link>https://www.nytimes.com/athletic/7850409/2026/12/10/nhl-stats-cole-hutson-capitals/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7850409/2026/12/10/nhl-stats-cole-hutson-capitals/</guid>
+      <pubDate>Thu, 10 Dec 2026 11:01:55 GMT</pubDate>
+      <description>The Athletic · Thu 6:01 AM — Hutson has quickly arrived in Washington, and the hope is Ryan Leonard can take that same leap. In Vegas, Marner is having a better Year 2.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
+    </item>
+    <item>
+      <title>Top 15 remaining MLB free agents and their best team fits when the lockout ends</title>
+      <link>https://www.nytimes.com/athletic/7848117/2026/12/10/mlb-top-free-agents-2027-lockout/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7848117/2026/12/10/mlb-top-free-agents-2027-lockout/</guid>
+      <pubDate>Thu, 10 Dec 2026 11:00:57 GMT</pubDate>
+      <description>The Athletic · Thu 6:00 AM — These 15 players are the top free agents still looking for a new contract. They will have to wait to sign until after the lockout.</description>
+      <source url="https://www.nytimes.com/athletic/rss/mlb/nationals/">The Athletic</source>
+    </item>
+    <item>
       <title>All-DMV Awards: The Top Offensive Football Players of 2026</title>
-      <link>https://www.washingtonsun.com/sports/all-dmv/football-offense-all-dmv-fall-2026</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/football-offense-all-dmv-fall-2026</guid>
+      <link>https://www.washingtonsun.com/sports/all-dmv/football-offense-fall-2026</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/football-offense-fall-2026</guid>
       <pubDate>Thu, 10 Dec 2026 10:15:00 GMT</pubDate>
       <description>Washington Sun · Thu 5:15 AM — See the player of the year, coach of the year and more from the fall season.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
     <item>
       <title>All-DMV Awards: The Top Girls Soccer Players of 2026</title>
-      <link>https://www.washingtonsun.com/sports/all-dmv/girls-soccer-all-dmv-fall-2026</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/girls-soccer-all-dmv-fall-2026</guid>
+      <link>https://www.washingtonsun.com/sports/all-dmv/girls-soccer-fall-2026</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/girls-soccer-fall-2026</guid>
       <pubDate>Thu, 10 Dec 2026 10:15:00 GMT</pubDate>
       <description>Washington Sun · Thu 5:15 AM — See the player of the year, coach of the year and more from the fall season.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
@@ -42,8 +58,8 @@
     </item>
     <item>
       <title>All-DMV Awards: The Top Defensive Football Players of 2026</title>
-      <link>https://www.washingtonsun.com/sports/all-dmv/football-defense-all-dmv-fall-2026</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/football-defense-all-dmv-fall-2026</guid>
+      <link>https://www.washingtonsun.com/sports/all-dmv/football-defense-fall-2026</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/football-defense-fall-2026</guid>
       <pubDate>Thu, 10 Dec 2026 10:14:00 GMT</pubDate>
       <description>Washington Sun · Thu 5:14 AM — See the player of the year, coach of the year and more from the fall season.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
@@ -135,38 +151,6 @@
       <pubDate>Wed, 09 Dec 2026 10:05:00 GMT</pubDate>
       <description>Washington Sun · Wed 5:05 AM — Most Japanese fans of MLB teams begin rooting because of a Japanese player. This group of Nationals fans developed more organically.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>NFL Week 14 power rankings: Patriots rise, Bengals fall, but are 49ers inevitable?</title>
-      <link>https://www.nytimes.com/athletic/7845562/2026/12/08/nfl-power-rankings-week-14-vikings-bengals-49ers-scenarios/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7845562/2026/12/08/nfl-power-rankings-week-14-vikings-bengals-49ers-scenarios/</guid>
-      <pubDate>Tue, 08 Dec 2026 10:30:42 GMT</pubDate>
-      <description>The Athletic · Tue 5:30 AM — With the 49ers firmly entrenched at No. 1, we explore the best-case scenario for each team for the rest of the regular season.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>What do NHL players give each other as postgame awards? Rocks, helmet, biker vest and more</title>
-      <link>https://www.nytimes.com/athletic/7845376/2026/12/08/nhl-postgame-awards-locker-room/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7845376/2026/12/08/nhl-postgame-awards-locker-room/</guid>
-      <pubDate>Tue, 08 Dec 2026 10:30:39 GMT</pubDate>
-      <description>The Athletic · Tue 5:30 AM — There's nothing better than a win. Here's how almost every NHL team chooses to honor their player of the game afterward.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
-    </item>
-    <item>
-      <title>NFL Week 14 Power Rankings: You decide</title>
-      <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-14/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-14/</guid>
-      <pubDate>Tue, 08 Dec 2026 10:30:18 GMT</pubDate>
-      <description>The Athletic · Tue 5:30 AM</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>Dusty Baker sat for an interview years before Cooperstown came calling. Here’s what I remember</title>
-      <link>https://www.nytimes.com/athletic/7845010/2026/12/08/dusty-baker-manager-legacy/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7845010/2026/12/08/dusty-baker-manager-legacy/</guid>
-      <pubDate>Tue, 08 Dec 2026 10:29:38 GMT</pubDate>
-      <description>The Athletic · Tue 5:29 AM — Remembering a 2018 conversation between The Athletic's Ken Rosenthal and Baker, who is Hall of Fame-bound.</description>
-      <source url="https://www.nytimes.com/athletic/rss/mlb/nationals/">The Athletic</source>
     </item>
   </channel>
 </rss>
