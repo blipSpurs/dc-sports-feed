@@ -5,9 +5,25 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 08:33:21 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 10:17:30 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>How many NHL players use Zyn or snus? Polling estimates run as high as 90 percent</title>
+      <link>https://www.nytimes.com/athletic/7853513/2026/12/11/nhl-player-poll-zyn-snus-tobacco-nicotine/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7853513/2026/12/11/nhl-player-poll-zyn-snus-tobacco-nicotine/</guid>
+      <pubDate>Fri, 11 Dec 2026 10:05:38 GMT</pubDate>
+      <description>The Athletic · Fri 5:05 AM — In The Athletic's player poll, 28 percent of respondents admitted to using nicotine pouches, but estimates of usage ran much higher.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
+    </item>
+    <item>
+      <title>Back on the Brink, the Commanders Try to Keep Calm</title>
+      <link>https://www.washingtonsun.com/sports/commanders/commanders-titans-loss-playoff-chase</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/commanders-titans-loss-playoff-chase</guid>
+      <pubDate>Fri, 11 Dec 2026 10:05:00 GMT</pubDate>
+      <description>Washington Sun · Fri 5:05 AM — An unexpected loss to the Titans has left no room for mistakes as Washington clings to the edge of the playoff picture.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>Wizards' 20 blocked shots are the most in an NBA game in nearly 7 years</title>
       <link>https://www.nytimes.com/athletic/7854596/2026/12/11/washington-wizards-block-20-shots/</link>
@@ -73,17 +89,17 @@
       <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
     </item>
     <item>
-      <title>All-DMV Awards: The Top Girls Soccer Players of 2026</title>
-      <link>https://www.washingtonsun.com/sports/all-dmv/girls-soccer-fall-2026</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/girls-soccer-fall-2026</guid>
+      <title>All-DMV Awards: The Top Offensive Football Players of 2026</title>
+      <link>https://www.washingtonsun.com/sports/all-dmv/football-offense-fall-2026</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/football-offense-fall-2026</guid>
       <pubDate>Thu, 10 Dec 2026 10:15:00 GMT</pubDate>
       <description>Washington Sun · Thu 5:15 AM — See the player of the year, coach of the year and more from the fall season.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
     <item>
-      <title>All-DMV Awards: The Top Offensive Football Players of 2026</title>
-      <link>https://www.washingtonsun.com/sports/all-dmv/football-offense-fall-2026</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/football-offense-fall-2026</guid>
+      <title>All-DMV Awards: The Top Girls Soccer Players of 2026</title>
+      <link>https://www.washingtonsun.com/sports/all-dmv/girls-soccer-fall-2026</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/girls-soccer-fall-2026</guid>
       <pubDate>Thu, 10 Dec 2026 10:15:00 GMT</pubDate>
       <description>Washington Sun · Thu 5:15 AM — See the player of the year, coach of the year and more from the fall season.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
@@ -119,14 +135,6 @@
       <pubDate>Thu, 10 Dec 2026 10:00:50 GMT</pubDate>
       <description>The Athletic · Thu 5:00 AM — The German great's comment about the lack of relegation in the league wasn't ingested with the full context of what he was talking about</description>
       <source url="https://www.nytimes.com/athletic/rss/football/dcunited/">The Athletic</source>
-    </item>
-    <item>
-      <title>Maryland Fades Late in a 76-66 Loss to Michigan State</title>
-      <link>https://www.washingtonsun.com/sports/colleges/maryland-mens-basketball-loses-michigan-state</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/colleges/maryland-mens-basketball-loses-michigan-state</guid>
-      <pubDate>Thu, 10 Dec 2026 04:28:22 GMT</pubDate>
-      <description>Washington Sun · Wed 11:28 PM — The Terps took a 60-59 lead with 5:54 remaining, but the No. 4 Spartans held them without another field goal until the final minute.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
     <item>
       <title>Will Nationals pick prospects or track records? Our way-too-early roster projection</title>
