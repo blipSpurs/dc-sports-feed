@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 13:38:46 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 15:38:40 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>NHL Power Rankings: Atlantic surges, Wild plummet — plus Santa's naughty list</title>
+      <link>https://www.nytimes.com/athletic/7855145/2026/12/11/nhl-power-rankings-santas-lists/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7855145/2026/12/11/nhl-power-rankings-santas-lists/</guid>
+      <pubDate>Fri, 11 Dec 2026 15:00:55 GMT</pubDate>
+      <description>The Athletic · Fri 10:00 AM — We’ve got the official breakdown of the NHL's naughty and nice lists, plus surges from the Atlantic Division.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
+    </item>
     <item>
       <title>Everything you need to know about the $410 million Nationals Park upgrades</title>
       <link>https://www.nytimes.com/athletic/7854039/2026/12/11/nationals-park-upgrades-410-million/</link>
@@ -121,17 +129,17 @@
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
     <item>
-      <title>All-DMV Awards: The Top Boys Soccer Players of 2026</title>
-      <link>https://www.washingtonsun.com/sports/all-dmv/boys-soccer-all-dmv-fall-2026</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/boys-soccer-all-dmv-fall-2026</guid>
+      <title>All-DMV Awards: The Top Volleyball Players of 2026</title>
+      <link>https://www.washingtonsun.com/sports/all-dmv/volleyball-all-dmv-fall-2026</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/volleyball-all-dmv-fall-2026</guid>
       <pubDate>Thu, 10 Dec 2026 10:14:00 GMT</pubDate>
       <description>Washington Sun · Thu 5:14 AM — See the player of the year, coach of the year and more from the fall season.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
     <item>
-      <title>All-DMV Awards: The Top Volleyball Players of 2026</title>
-      <link>https://www.washingtonsun.com/sports/all-dmv/volleyball-all-dmv-fall-2026</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/volleyball-all-dmv-fall-2026</guid>
+      <title>All-DMV Awards: The Top Boys Soccer Players of 2026</title>
+      <link>https://www.washingtonsun.com/sports/all-dmv/boys-soccer-all-dmv-fall-2026</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/boys-soccer-all-dmv-fall-2026</guid>
       <pubDate>Thu, 10 Dec 2026 10:14:00 GMT</pubDate>
       <description>Washington Sun · Thu 5:14 AM — See the player of the year, coach of the year and more from the fall season.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
