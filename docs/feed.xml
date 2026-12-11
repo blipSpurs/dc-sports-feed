@@ -5,9 +5,33 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 10:17:30 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:59:42 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>Everything you need to know about the $410 million Nationals Park upgrades</title>
+      <link>https://www.nytimes.com/athletic/7854039/2026/12/11/nationals-park-upgrades-410-million/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7854039/2026/12/11/nationals-park-upgrades-410-million/</guid>
+      <pubDate>Fri, 11 Dec 2026 11:00:26 GMT</pubDate>
+      <description>The Athletic · Fri 6:00 AM — The bonds will be repaid via an existing sales tax on tickets, concessions, parking and other goods and services in and around the park.</description>
+      <source url="https://www.nytimes.com/athletic/rss/mlb/nationals/">The Athletic</source>
+    </item>
+    <item>
+      <title>The Time Teddy Roosevelt Stole the Show at the Army-Navy Game</title>
+      <link>https://www.washingtonsun.com/sports/teddy-roosevelt-army-navy-game</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/teddy-roosevelt-army-navy-game</guid>
+      <pubDate>Fri, 11 Dec 2026 10:31:00 GMT</pubDate>
+      <description>Washington Sun · Fri 5:31 AM — 125 years ago, Roosevelt became the first sitting president to attend the Army-Navy game — and it was a total spectacle.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
+    <item>
+      <title>Montreal dreams of baseball again, even as MLB’s lockout conjures Expos’ darkest memories</title>
+      <link>https://www.nytimes.com/athletic/7853488/2026/12/11/mlb-lockout-montreal-expansion-expos/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7853488/2026/12/11/mlb-lockout-montreal-expansion-expos/</guid>
+      <pubDate>Fri, 11 Dec 2026 10:25:19 GMT</pubDate>
+      <description>The Athletic · Fri 5:25 AM — After all the failed projects, is it fair to get Expos fans’ hopes up again?</description>
+      <source url="https://www.nytimes.com/athletic/rss/mlb/nationals/">The Athletic</source>
+    </item>
     <item>
       <title>How many NHL players use Zyn or snus? Polling estimates run as high as 90 percent</title>
       <link>https://www.nytimes.com/athletic/7853513/2026/12/11/nhl-player-poll-zyn-snus-tobacco-nicotine/</link>
@@ -18,8 +42,8 @@
     </item>
     <item>
       <title>Back on the Brink, the Commanders Try to Keep Calm</title>
-      <link>https://www.washingtonsun.com/sports/commanders/commanders-titans-loss-playoff-chase</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/commanders-titans-loss-playoff-chase</guid>
+      <link>https://www.washingtonsun.com/sports/commanders/titans-loss-playoff-chase</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/titans-loss-playoff-chase</guid>
       <pubDate>Fri, 11 Dec 2026 10:05:00 GMT</pubDate>
       <description>Washington Sun · Fri 5:05 AM — An unexpected loss to the Titans has left no room for mistakes as Washington clings to the edge of the playoff picture.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
@@ -89,17 +113,17 @@
       <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
     </item>
     <item>
-      <title>All-DMV Awards: The Top Offensive Football Players of 2026</title>
-      <link>https://www.washingtonsun.com/sports/all-dmv/football-offense-fall-2026</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/football-offense-fall-2026</guid>
+      <title>All-DMV Awards: The Top Girls Soccer Players of 2026</title>
+      <link>https://www.washingtonsun.com/sports/all-dmv/girls-soccer-fall-2026</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/girls-soccer-fall-2026</guid>
       <pubDate>Thu, 10 Dec 2026 10:15:00 GMT</pubDate>
       <description>Washington Sun · Thu 5:15 AM — See the player of the year, coach of the year and more from the fall season.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
     <item>
-      <title>All-DMV Awards: The Top Girls Soccer Players of 2026</title>
-      <link>https://www.washingtonsun.com/sports/all-dmv/girls-soccer-fall-2026</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/girls-soccer-fall-2026</guid>
+      <title>All-DMV Awards: The Top Offensive Football Players of 2026</title>
+      <link>https://www.washingtonsun.com/sports/all-dmv/football-offense-fall-2026</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/football-offense-fall-2026</guid>
       <pubDate>Thu, 10 Dec 2026 10:15:00 GMT</pubDate>
       <description>Washington Sun · Thu 5:15 AM — See the player of the year, coach of the year and more from the fall season.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
@@ -116,14 +140,6 @@
       <title>All-DMV Awards: The Top Volleyball Players of 2026</title>
       <link>https://www.washingtonsun.com/sports/all-dmv/volleyball-all-dmv-fall-2026</link>
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/volleyball-all-dmv-fall-2026</guid>
-      <pubDate>Thu, 10 Dec 2026 10:14:00 GMT</pubDate>
-      <description>Washington Sun · Thu 5:14 AM — See the player of the year, coach of the year and more from the fall season.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>All-DMV Awards: The Top Defensive Football Players of 2026</title>
-      <link>https://www.washingtonsun.com/sports/all-dmv/football-defense-fall-2026</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/football-defense-fall-2026</guid>
       <pubDate>Thu, 10 Dec 2026 10:14:00 GMT</pubDate>
       <description>Washington Sun · Thu 5:14 AM — See the player of the year, coach of the year and more from the fall season.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
