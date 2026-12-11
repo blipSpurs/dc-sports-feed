@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 15:38:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:32:57 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>The Nationals Lay Out Broad Hopes for $410 Million Renovation</title>
+      <link>https://www.washingtonsun.com/sports/nationals/nationals-park-renovation-plans</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/nationals/nationals-park-renovation-plans</guid>
+      <pubDate>Fri, 11 Dec 2026 16:22:21 GMT</pubDate>
+      <description>Washington Sun · Fri 11:22 AM — The team’s president of business operations said the 20-year mark is usually the time a stadium starts undergoing renovations.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>NHL Power Rankings: Atlantic surges, Wild plummet — plus Santa's naughty list</title>
       <link>https://www.nytimes.com/athletic/7855145/2026/12/11/nhl-power-rankings-santas-lists/</link>
@@ -113,14 +121,6 @@
       <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
     </item>
     <item>
-      <title>All-DMV Awards: The Top Girls Soccer Players of 2026</title>
-      <link>https://www.washingtonsun.com/sports/all-dmv/girls-soccer-fall-2026</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/girls-soccer-fall-2026</guid>
-      <pubDate>Thu, 10 Dec 2026 10:15:00 GMT</pubDate>
-      <description>Washington Sun · Thu 5:15 AM — See the player of the year, coach of the year and more from the fall season.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
       <title>All-DMV Awards: The Top Offensive Football Players of 2026</title>
       <link>https://www.washingtonsun.com/sports/all-dmv/football-offense-fall-2026</link>
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/football-offense-fall-2026</guid>
@@ -129,11 +129,11 @@
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
     <item>
-      <title>All-DMV Awards: The Top Volleyball Players of 2026</title>
-      <link>https://www.washingtonsun.com/sports/all-dmv/volleyball-all-dmv-fall-2026</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/volleyball-all-dmv-fall-2026</guid>
-      <pubDate>Thu, 10 Dec 2026 10:14:00 GMT</pubDate>
-      <description>Washington Sun · Thu 5:14 AM — See the player of the year, coach of the year and more from the fall season.</description>
+      <title>All-DMV Awards: The Top Girls Soccer Players of 2026</title>
+      <link>https://www.washingtonsun.com/sports/all-dmv/girls-soccer-fall-2026</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/girls-soccer-fall-2026</guid>
+      <pubDate>Thu, 10 Dec 2026 10:15:00 GMT</pubDate>
+      <description>Washington Sun · Thu 5:15 AM — See the player of the year, coach of the year and more from the fall season.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
     <item>
