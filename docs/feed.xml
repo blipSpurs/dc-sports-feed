@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 06:58:23 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 08:50:52 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>What I’m Hearing: The NFL’s $75 million QB, Belichick’s future, Jalen Hurts’ next move</title>
+      <link>https://www.nytimes.com/athletic/7856691/2026/12/12/nfl-news-rumors-belichick-quarterback-jalen-hurts/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7856691/2026/12/12/nfl-news-rumors-belichick-quarterback-jalen-hurts/</guid>
+      <pubDate>Sat, 12 Dec 2026 07:30:33 GMT</pubDate>
+      <description>The Athletic · Sat 2:30 AM — Plus, Chargers problems beyond Mike McDaniel, Josh Allen's downturn, a dual-sport QB prospect and more.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
     <item>
       <title>The Nationals Lay Out Broad Hopes for $410 Million Renovation</title>
       <link>https://www.washingtonsun.com/sports/nationals/nationals-park-renovation-plans</link>
@@ -137,9 +145,9 @@
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
     <item>
-      <title>All-DMV Awards: The Top Boys Soccer Players of 2026</title>
-      <link>https://www.washingtonsun.com/sports/all-dmv/boys-soccer-all-dmv-fall-2026</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/boys-soccer-all-dmv-fall-2026</guid>
+      <title>All-DMV Awards: The Top Defensive Football Players of 2026</title>
+      <link>https://www.washingtonsun.com/sports/all-dmv/football-defense-fall-2026</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/football-defense-fall-2026</guid>
       <pubDate>Thu, 10 Dec 2026 10:14:00 GMT</pubDate>
       <description>Washington Sun · Thu 5:14 AM — See the player of the year, coach of the year and more from the fall season.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
