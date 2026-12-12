@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 16:09:11 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 17:36:32 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>The Commanders Won’t Play Brandon Aiyuk Against the Texans</title>
+      <link>https://www.washingtonsun.com/sports/commanders/brandon-aiyuk-texans</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/brandon-aiyuk-texans</guid>
+      <pubDate>Sat, 12 Dec 2026 17:34:46 GMT</pubDate>
+      <description>Washington Sun · Sat 12:34 PM — Washington will be thin at wide receiver in Sunday’s game, with just four on its active roster.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>What I’m Hearing: The NFL’s $75 million QB, Belichick’s future, Jalen Hurts’ next move</title>
       <link>https://www.nytimes.com/athletic/7856691/2026/12/12/nfl-news-rumors-belichick-quarterback-jalen-hurts/</link>
