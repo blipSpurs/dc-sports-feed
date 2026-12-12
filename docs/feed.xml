@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 14:48:02 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 16:09:11 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -103,14 +103,6 @@
       <pubDate>Thu, 10 Dec 2026 21:47:33 GMT</pubDate>
       <description>Washington Sun · Thu 4:47 PM — After four years at Western Michigan, Lance Taylor will be tasked with turning around a struggling Maryland program.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>The Commanders' offensive makeover hasn't worked. Here are the biggest problems</title>
-      <link>https://www.nytimes.com/athletic/7852218/2026/12/10/commanders-offense-jayden-daniels-david-blough/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7852218/2026/12/10/commanders-offense-jayden-daniels-david-blough/</guid>
-      <pubDate>Thu, 10 Dec 2026 13:29:37 GMT</pubDate>
-      <description>The Athletic · Thu 8:29 AM — The Commanders' offense is in some ways the antithesis of what coach Dan Quinn and offensive coordinator David Blough once envisioned.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
     </item>
   </channel>
 </rss>
