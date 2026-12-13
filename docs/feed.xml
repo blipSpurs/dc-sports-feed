@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 17:36:08 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 18:31:38 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>Maryland Women Shut Out Mount St. Mary’s for a Full Half, 57-0</title>
+      <link>https://www.washingtonsun.com/sports/colleges/maryland-womens-basketball-shutout-57-0</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/colleges/maryland-womens-basketball-shutout-57-0</guid>
+      <pubDate>Sun, 13 Dec 2026 18:20:37 GMT</pubDate>
+      <description>Washington Sun · Sun 1:20 PM — It's the first shutout half in recent Division I women's basketball history.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>The Washington Sun Highlights Local High School Athletes at the Inaugural All-DMV Awards</title>
       <link>https://www.washingtonsun.com/sports/all-dmv/the-washington-sun-highlights-local-high-school-athletes-at-the-inaugural-all-dmv-awards</link>
@@ -87,14 +95,6 @@
       <pubDate>Sat, 12 Dec 2026 07:30:33 GMT</pubDate>
       <description>The Athletic · Sat 2:30 AM — Plus, Chargers problems beyond Mike McDaniel, Josh Allen's downturn, a dual-sport QB prospect and more.</description>
       <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>The Nationals Lay Out Broad Hopes for $410 Million Renovation</title>
-      <link>https://www.washingtonsun.com/sports/nationals/nationals-park-renovation-plans</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/nationals/nationals-park-renovation-plans</guid>
-      <pubDate>Fri, 11 Dec 2026 16:22:21 GMT</pubDate>
-      <description>Washington Sun · Fri 11:22 AM — The team’s president of business operations said the 20-year mark is usually the time a stadium starts undergoing renovations.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
 </rss>
