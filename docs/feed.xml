@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 08:59:58 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 10:31:05 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>NFL Sunday Playbook: Mahomes-Burrow, McVay-Shanahan among high-stakes matchups in Week 14</title>
+      <link>https://www.nytimes.com/athletic/7853592/2026/12/13/nfl-week-14-what-to-watch/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7853592/2026/12/13/nfl-week-14-what-to-watch/</guid>
+      <pubDate>Sun, 13 Dec 2026 10:00:55 GMT</pubDate>
+      <description>The Athletic · Sun 5:00 AM — Jayden Daniels and C.J. Stroud will attempt to keep their team’s slim playoff hopes alive Sunday when the Texans face the Commanders.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
     <item>
       <title>The Caps Shut Out the Avalanche, 2-0, For Fourth Straight Win</title>
       <link>https://www.washingtonsun.com/sports/the-caps-shut-out-the-avalanche-2-0-for-fourth-straight-win</link>
