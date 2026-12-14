@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 06:39:17 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 09:39:57 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -127,14 +127,6 @@
       <pubDate>Sat, 12 Dec 2026 17:34:46 GMT</pubDate>
       <description>Washington Sun · Sat 12:34 PM — Washington will be thin at wide receiver in Sunday’s game, with just four on its active roster.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>What I’m Hearing: The NFL’s $75 million QB, Belichick’s future, Jalen Hurts’ next move</title>
-      <link>https://www.nytimes.com/athletic/7856691/2026/12/12/nfl-news-rumors-belichick-quarterback-jalen-hurts/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7856691/2026/12/12/nfl-news-rumors-belichick-quarterback-jalen-hurts/</guid>
-      <pubDate>Sat, 12 Dec 2026 07:30:33 GMT</pubDate>
-      <description>The Athletic · Sat 2:30 AM — Plus, Chargers problems beyond Mike McDaniel, Josh Allen's downturn, a dual-sport QB prospect and more.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
     </item>
   </channel>
 </rss>
