@@ -5,9 +5,57 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 09:39:57 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 11:57:18 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>The Verdict: MLS Cup shines a bright, multilayered spotlight onto Vancouver</title>
+      <link>https://www.nytimes.com/athletic/7861858/2026/12/14/mls-cup-preview-vancouver-whitecaps-new-england-revolution/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7861858/2026/12/14/mls-cup-preview-vancouver-whitecaps-new-england-revolution/</guid>
+      <pubDate>Mon, 14 Dec 2026 11:00:38 GMT</pubDate>
+      <description>The Athletic · Mon 6:00 AM — How MLS's two finalists constructed their squads and the subplot that will be overshadowing a week in Vancouver leading into the title match</description>
+      <source url="https://www.nytimes.com/athletic/rss/football/dcunited/">The Athletic</source>
+    </item>
+    <item>
+      <title>What would an Anthony Davis trade look like? Here are some possibilities</title>
+      <link>https://www.nytimes.com/athletic/7860421/2026/12/14/anthony-davis-trades/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7860421/2026/12/14/anthony-davis-trades/</guid>
+      <pubDate>Mon, 14 Dec 2026 10:58:43 GMT</pubDate>
+      <description>The Athletic · Mon 5:58 AM — Much of the NBA expects the Wizards to trade Anthony Davis before the Feb. 11 trade deadline. What deals would make sense?</description>
+      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
+    </item>
+    <item>
+      <title>In 30 wild minutes Sunday, the Washington Commanders' season came back to life</title>
+      <link>https://www.nytimes.com/athletic/7859754/2026/12/14/commanders-comeback-texans-sonny-styles-jayden-daniels/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7859754/2026/12/14/commanders-comeback-texans-sonny-styles-jayden-daniels/</guid>
+      <pubDate>Mon, 14 Dec 2026 10:45:43 GMT</pubDate>
+      <description>The Athletic · Mon 5:45 AM — The Commanders' performance on Sunday wasn't pretty, but it didn't need to be. Now, they still have a chance.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
+    <item>
+      <title>This rookie kicker is winning games with his leg. He's going viral because of his mind</title>
+      <link>https://www.nytimes.com/athletic/7861230/2026/12/14/drew-stevens-commanders-kicker-field-goal/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7861230/2026/12/14/drew-stevens-commanders-kicker-field-goal/</guid>
+      <pubDate>Mon, 14 Dec 2026 10:28:30 GMT</pubDate>
+      <description>The Athletic · Mon 5:28 AM — Washington Commanders rookie kicker Drew Stevens has an athletic philosophy that could teach any athlete a lesson.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
+    <item>
+      <title>All-DMV High School Basketball Players of Week 1</title>
+      <link>https://www.washingtonsun.com/sports/all-dmv/all-dmv-high-school-basketball-players-dec-14</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/all-dmv-high-school-basketball-players-dec-14</guid>
+      <pubDate>Mon, 14 Dec 2026 10:10:00 GMT</pubDate>
+      <description>Washington Sun · Mon 5:10 AM — Our first group of the season includes a relentless forward from Bullis and a steady guard from South County.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
+    <item>
+      <title>Don Garber's exit interview: MLS's outgoing commissioner 'ready to move on' after 27 years</title>
+      <link>https://www.nytimes.com/athletic/7852835/2026/12/14/don-garber-interview-mls-commissioner-exit/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7852835/2026/12/14/don-garber-interview-mls-commissioner-exit/</guid>
+      <pubDate>Mon, 14 Dec 2026 10:00:19 GMT</pubDate>
+      <description>The Athletic · Mon 5:00 AM — Garber will leave MLS's top seat at the end of the month. Ahead of his last MLS Cup, he reflects on nearly three decades of league history</description>
+      <source url="https://www.nytimes.com/athletic/rss/football/dcunited/">The Athletic</source>
+    </item>
     <item>
       <title>Commanders ran right at the Texans, and then they did it again, and again, and again</title>
       <link>https://www.nytimes.com/athletic/7861433/2026/12/13/commanders-run-game-bill-croskey-merritt-jayden-daniels/</link>
@@ -118,14 +166,6 @@
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/georgetown-loses-to-north-carolina-79-71</guid>
       <pubDate>Sat, 12 Dec 2026 22:23:09 GMT</pubDate>
       <description>Washington Sun · Sat 5:23 PM — The Hoyas fall to 8-3 on the season despite Jaland Lowe's 22 points and nine assists.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>The Commanders Won’t Play Brandon Aiyuk Against the Texans</title>
-      <link>https://www.washingtonsun.com/sports/commanders/brandon-aiyuk-texans</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/brandon-aiyuk-texans</guid>
-      <pubDate>Sat, 12 Dec 2026 17:34:46 GMT</pubDate>
-      <description>Washington Sun · Sat 12:34 PM — Washington will be thin at wide receiver in Sunday’s game, with just four on its active roster.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
