@@ -5,9 +5,25 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 15:56:42 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 17:40:23 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>NBA Power Rankings: As trade season heats up, Giannis and Miami rise into contenders tier</title>
+      <link>https://www.nytimes.com/athletic/7863135/2026/12/14/nba-power-rankings-heat-spurs-celtics-trade-rumors/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7863135/2026/12/14/nba-power-rankings-heat-spurs-celtics-trade-rumors/</guid>
+      <pubDate>Mon, 14 Dec 2026 17:39:09 GMT</pubDate>
+      <description>The Athletic · Mon 12:39 PM — It’s the holiday season, and also the part of the season where basketball takes a two-month backseat to constant trade rumors.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
+    </item>
+    <item>
+      <title>Garber 'hopeful' but 'not optimistic' about Vancouver's future in MLS as relocation threat looms</title>
+      <link>https://www.nytimes.com/athletic/7863090/2026/12/14/vancouver-whitecaps-future-mls-relocation-garber-canada-montreal/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7863090/2026/12/14/vancouver-whitecaps-future-mls-relocation-garber-canada-montreal/</guid>
+      <pubDate>Mon, 14 Dec 2026 16:55:14 GMT</pubDate>
+      <description>The Athletic · Mon 11:55 AM — The Whitecaps have plenty of fan support and on-field success, but the business end of the equation isn't adding up, and time is ticking</description>
+      <source url="https://www.nytimes.com/athletic/rss/football/dcunited/">The Athletic</source>
+    </item>
     <item>
       <title>The Verdict: MLS Cup shines a bright, multilayered spotlight onto Vancouver</title>
       <link>https://www.nytimes.com/athletic/7861858/2026/12/14/mls-cup-preview-vancouver-whitecaps-new-england-revolution/</link>
