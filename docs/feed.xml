@@ -5,15 +5,31 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:34:34 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 02:31:43 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>Commanders ran right at the Texans, and then they did it again, and again, and again</title>
+      <link>https://www.nytimes.com/athletic/7861433/2026/12/13/commanders-run-game-bill-croskey-merritt-jayden-daniels/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7861433/2026/12/13/commanders-run-game-bill-croskey-merritt-jayden-daniels/</guid>
+      <pubDate>Mon, 14 Dec 2026 01:25:03 GMT</pubDate>
+      <description>The Athletic · Sun 8:25 PM — Washington had one of its best rushing days in years on Sunday, and it keyed a crucial victory that kept the Commanders' season alive.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
+    <item>
+      <title>Sonny Styles May Already Be the Commanders’ Best Player</title>
+      <link>https://www.washingtonsun.com/sports/commanders/sonny-styles-commanders-win-texans-interception</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/sonny-styles-commanders-win-texans-interception</guid>
+      <pubDate>Mon, 14 Dec 2026 00:32:19 GMT</pubDate>
+      <description>Washington Sun · Sun 7:32 PM — In a win over the Texans, the rookie linebacker rescued his team from the edge of the abyss with a game-changing interception.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>The Commanders Do Just Enough in a 22-19 Overtime Win Over the Texans</title>
       <link>https://www.washingtonsun.com/sports/commanders/the-commanders-do-just-enough-in-a-22-19-overtime-win-over-the-texans</link>
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/the-commanders-do-just-enough-in-a-22-19-overtime-win-over-the-texans</guid>
       <pubDate>Sun, 13 Dec 2026 21:41:15 GMT</pubDate>
-      <description>Washington Sun · Sun 4:41 PM — Jayden Daniels' 29-yard scramble and Drew Stevens' 35-yard field goal handed Washington a much-needed win.</description>
+      <description>Washington Sun · Sun 4:41 PM — Jayden Daniels' 29-yard run and Drew Stevens' 35-yard field goal handed Washington a much-needed win.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
     <item>
