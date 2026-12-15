@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 17:59:08 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 19:27:15 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -214,22 +214,6 @@
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/colleges/maryland-womens-basketball-shutout-57-0</guid>
       <pubDate>Sun, 13 Dec 2026 18:20:37 GMT</pubDate>
       <description>Washington Sun · Sun 1:20 PM — It's the first shutout half in recent Division I women's basketball history. The Terps won the game, 105-30.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>The Washington Sun Highlights Local High School Athletes at the Inaugural All-DMV Awards</title>
-      <link>https://www.washingtonsun.com/sports/all-dmv/the-washington-sun-highlights-local-high-school-athletes-at-the-inaugural-all-dmv-awards</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/the-washington-sun-highlights-local-high-school-athletes-at-the-inaugural-all-dmv-awards</guid>
-      <pubDate>Sun, 13 Dec 2026 17:25:33 GMT</pubDate>
-      <description>Washington Sun · Sun 12:25 PM — The celebration was hosted in partnership with FOX 5 DC, NBC4 Washington and WTOP News.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>The Spirit Has Hired Vicky Jepson as Its Next Head Coach</title>
-      <link>https://www.washingtonsun.com/sports/spirit/vicky-jepson-spirit-coach</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/spirit/vicky-jepson-spirit-coach</guid>
-      <pubDate>Sun, 13 Dec 2026 16:10:00 GMT</pubDate>
-      <description>Washington Sun · Sun 11:10 AM — Washington is looking to revamp its approach to player development. In Jepson, a 39-year-old from England, the team believes it has found an “exceptional” fit.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
