@@ -5,9 +5,33 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 10:48:09 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:33:37 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>In final address, Garber gives glimpse of Berg's first tasks as MLS commissioner</title>
+      <link>https://www.nytimes.com/athletic/7864498/2026/12/15/don-garber-mls-issues-larry-berg-vancouver-sacramento-nycfc-cba/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7864498/2026/12/15/don-garber-mls-issues-larry-berg-vancouver-sacramento-nycfc-cba/</guid>
+      <pubDate>Tue, 15 Dec 2026 11:00:38 GMT</pubDate>
+      <description>The Athletic · Tue 6:00 AM — Garber is leaving his post after 27 years, but hot-button MLS issues will remain after his departure at the end of the month</description>
+      <source url="https://www.nytimes.com/athletic/rss/football/dcunited/">The Athletic</source>
+    </item>
+    <item>
+      <title>AJ Dybantsa fulfilled a childhood dream by playing in Boston: 'I just thanked God'</title>
+      <link>https://www.nytimes.com/athletic/7864780/2026/12/15/aj-dybantsa-plays-boston-brockton/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7864780/2026/12/15/aj-dybantsa-plays-boston-brockton/</guid>
+      <pubDate>Tue, 15 Dec 2026 11:00:04 GMT</pubDate>
+      <description>The Athletic · Tue 6:00 AM — The 2026 No. 1 pick, who grew up in Brockton, Mass., fulfilled a lifelong dream. But most of Monday night didn't go like he wanted it to go.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
+    </item>
+    <item>
+      <title>2026-27 NBA trade deadline tiers 1.0: Which teams should buy, sell or stand pat?</title>
+      <link>https://www.nytimes.com/athletic/7836824/2026/12/15/nba-trade-deadline-tiers-teams-2026/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7836824/2026/12/15/nba-trade-deadline-tiers-teams-2026/</guid>
+      <pubDate>Tue, 15 Dec 2026 10:55:48 GMT</pubDate>
+      <description>The Athletic · Tue 5:55 AM — Many players who signed contracts this offseason are now eligible to be moved. Who will be most active ahead of Feb. 11?</description>
+      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
+    </item>
     <item>
       <title>NBA trade season is here. Anthony Davis, Kyrie Irving and 18 more names that could be moved</title>
       <link>https://www.nytimes.com/athletic/7863368/2026/12/15/nba-trade-deadline-rumors-anthony-davis-kyrie-irving/</link>
@@ -34,8 +58,8 @@
     </item>
     <item>
       <title>When They Needed It Most, the Commanders Found a Running Game</title>
-      <link>https://www.washingtonsun.com/sports/commanders/commanders-texans-running-game</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/commanders-texans-running-game</guid>
+      <link>https://www.washingtonsun.com/sports/commanders/texans-running-game</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/texans-running-game</guid>
       <pubDate>Tue, 15 Dec 2026 10:20:00 GMT</pubDate>
       <description>Washington Sun · Tue 5:20 AM — Solid blocking and some savvy schemes helped Washington run for a season-high 252 yards in its win over Houston.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
@@ -199,22 +223,6 @@
       <pubDate>Sun, 13 Dec 2026 16:10:00 GMT</pubDate>
       <description>Washington Sun · Sun 11:10 AM — Washington is looking to revamp its approach to player development. In Jepson, a 39-year-old from England, the team believes it has found an “exceptional” fit.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>How to watch Texans vs. Commanders: TV channel and streaming options for December 13</title>
-      <link>https://www.nytimes.com/athletic/7858425/2026/12/13/texans-vs-commanders-stream-how-to-watch-dec-13/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7858425/2026/12/13/texans-vs-commanders-stream-how-to-watch-dec-13/</guid>
-      <pubDate>Sun, 13 Dec 2026 10:31:51 GMT</pubDate>
-      <description>The Athletic · Sun 5:31 AM — Find out how to watch the Houston Texans play the Washington Commanders, with time, TV channel and streaming information.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>NFL Sunday Playbook: Mahomes-Burrow, McVay-Shanahan among high-stakes matchups in Week 14</title>
-      <link>https://www.nytimes.com/athletic/7853592/2026/12/13/nfl-week-14-what-to-watch/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7853592/2026/12/13/nfl-week-14-what-to-watch/</guid>
-      <pubDate>Sun, 13 Dec 2026 10:00:55 GMT</pubDate>
-      <description>The Athletic · Sun 5:00 AM — Jayden Daniels and C.J. Stroud will attempt to keep their team’s slim playoff hopes alive Sunday when the Texans face the Commanders.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
     </item>
   </channel>
 </rss>
