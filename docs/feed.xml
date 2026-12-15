@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 04:39:17 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:40:06 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -182,14 +182,6 @@
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/the-caps-shut-out-the-avalanche-2-0-for-fourth-straight-win</guid>
       <pubDate>Sun, 13 Dec 2026 05:05:53 GMT</pubDate>
       <description>Washington Sun · Sun 12:05 AM — Logan Thompson earned his second shutout of the season as Washington won for the sixth time in seven games.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>The Wizards Collapse Late in 96-90 Loss to the Hornets</title>
-      <link>https://www.washingtonsun.com/sports/the-wizards-collapse-late-in-96-90-loss-to-the-hornets</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/the-wizards-collapse-late-in-96-90-loss-to-the-hornets</guid>
-      <pubDate>Sun, 13 Dec 2026 02:57:10 GMT</pubDate>
-      <description>Washington Sun · Sat 9:57 PM — Washington blows a 23-point lead in one of its most deflating losses of the season.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
