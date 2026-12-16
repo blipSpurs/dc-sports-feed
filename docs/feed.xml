@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 18:45:41 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 19:40:32 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>NFL spread, straight-up picks: Packers, 49ers, Seahawks top Week 15 confidence rankings</title>
+      <link>https://www.nytimes.com/athletic/7868192/2026/12/16/nfl-spread-straight-up-picks-confidence-packers-49ers-seahawks-week-15/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7868192/2026/12/16/nfl-spread-straight-up-picks-confidence-packers-49ers-seahawks-week-15/</guid>
+      <pubDate>Wed, 16 Dec 2026 19:10:42 GMT</pubDate>
+      <description>The Athletic · Wed 2:10 PM — Nick Kostos ranks straight up and against the spread picks for every Week 15 NFL game.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
     <item>
       <title>What is Seaver King's long-term fit? Dylan Crews trade interest? Nationals questions</title>
       <link>https://www.nytimes.com/athletic/7866816/2026/12/16/nationals-roster-offseason-dylan-crews-seaver-king/</link>
@@ -175,22 +183,6 @@
       <pubDate>Mon, 14 Dec 2026 19:10:20 GMT</pubDate>
       <description>The Athletic · Mon 2:10 PM — In the league's latest attempt to lure overseas fans, its brightest stars are now available on European primetime television.</description>
       <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
-    </item>
-    <item>
-      <title>NBA Power Rankings: As trade season heats up, Giannis and Miami rise into contenders tier</title>
-      <link>https://www.nytimes.com/athletic/7863135/2026/12/14/nba-power-rankings-heat-spurs-celtics-trade-rumors/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7863135/2026/12/14/nba-power-rankings-heat-spurs-celtics-trade-rumors/</guid>
-      <pubDate>Mon, 14 Dec 2026 17:39:09 GMT</pubDate>
-      <description>The Athletic · Mon 12:39 PM — It’s the holiday season, and also the part of the season where basketball takes a two-month backseat to constant trade rumors.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
-    </item>
-    <item>
-      <title>Garber 'hopeful' but 'not optimistic' about Vancouver's future in MLS as relocation threat looms</title>
-      <link>https://www.nytimes.com/athletic/7863090/2026/12/14/vancouver-whitecaps-future-mls-relocation-garber-canada-montreal/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7863090/2026/12/14/vancouver-whitecaps-future-mls-relocation-garber-canada-montreal/</guid>
-      <pubDate>Mon, 14 Dec 2026 16:55:14 GMT</pubDate>
-      <description>The Athletic · Mon 11:55 AM — The Whitecaps have plenty of fan support and on-field success, but the business end of the equation isn't adding up, and time is ticking</description>
-      <source url="https://www.nytimes.com/athletic/rss/football/dcunited/">The Athletic</source>
     </item>
   </channel>
 </rss>
