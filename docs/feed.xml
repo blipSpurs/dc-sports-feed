@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 20:43:42 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 21:40:27 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -175,14 +175,6 @@
       <pubDate>Mon, 14 Dec 2026 21:35:58 GMT</pubDate>
       <description>The Athletic · Mon 4:35 PM — The Commanders-Vikings matchup carries major playoff implications, affecting two divisions and the NFC wild-card race.</description>
       <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>Why the NHL is scheduling games on Monday afternoons, and how players feel about it</title>
-      <link>https://www.nytimes.com/athletic/7850651/2026/12/14/nhl-games-europe-monday-night-afternoon-tv/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7850651/2026/12/14/nhl-games-europe-monday-night-afternoon-tv/</guid>
-      <pubDate>Mon, 14 Dec 2026 19:10:20 GMT</pubDate>
-      <description>The Athletic · Mon 2:10 PM — In the league's latest attempt to lure overseas fans, its brightest stars are now available on European primetime television.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
     </item>
   </channel>
 </rss>
