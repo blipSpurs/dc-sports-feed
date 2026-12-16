@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 12:54:03 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:57:19 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -33,12 +33,36 @@
       <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
     </item>
     <item>
+      <title>NHL Playoffs 2026: Latest projections</title>
+      <link>https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/</guid>
+      <pubDate>Wed, 16 Dec 2026 10:55:46 GMT</pubDate>
+      <description>The Athletic · Wed 5:55 AM</description>
+      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
+    </item>
+    <item>
+      <title>NHL 2026-27: Schedule, game projections and scores</title>
+      <link>https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/scores-schedule-win-probabilities/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/scores-schedule-win-probabilities/</guid>
+      <pubDate>Wed, 16 Dec 2026 10:54:43 GMT</pubDate>
+      <description>The Athletic · Wed 5:54 AM</description>
+      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
+    </item>
+    <item>
       <title>Man vs. machine NFL power rankings, Week 15: Broncos are undefeated in one-score games</title>
       <link>https://www.nytimes.com/athletic/7866198/2026/12/16/man-vs-machine-nfl-power-rankings-week-15-broncos/</link>
       <guid isPermaLink="true">https://www.nytimes.com/athletic/7866198/2026/12/16/man-vs-machine-nfl-power-rankings-week-15-broncos/</guid>
       <pubDate>Wed, 16 Dec 2026 10:32:48 GMT</pubDate>
       <description>The Athletic · Wed 5:32 AM — The machines are seeing that Seattle outscored the Giants and Cowboys 74-20 over the last two weeks and now ranks second behind the 49ers.</description>
       <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
+    <item>
+      <title>NHL Playoffs 2026: Latest bracket projections</title>
+      <link>https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/bracket/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/bracket/</guid>
+      <pubDate>Wed, 16 Dec 2026 10:30:46 GMT</pubDate>
+      <description>The Athletic · Wed 5:30 AM</description>
+      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
     </item>
     <item>
       <title>The Caps Beat the Stars, 3-1, For Fifth Straight Win</title>
@@ -167,22 +191,6 @@
       <pubDate>Mon, 14 Dec 2026 16:55:14 GMT</pubDate>
       <description>The Athletic · Mon 11:55 AM — The Whitecaps have plenty of fan support and on-field success, but the business end of the equation isn't adding up, and time is ticking</description>
       <source url="https://www.nytimes.com/athletic/rss/football/dcunited/">The Athletic</source>
-    </item>
-    <item>
-      <title>The Verdict: MLS Cup shines a bright, multilayered spotlight onto Vancouver</title>
-      <link>https://www.nytimes.com/athletic/7861858/2026/12/14/mls-cup-preview-vancouver-whitecaps-new-england-revolution/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7861858/2026/12/14/mls-cup-preview-vancouver-whitecaps-new-england-revolution/</guid>
-      <pubDate>Mon, 14 Dec 2026 11:00:38 GMT</pubDate>
-      <description>The Athletic · Mon 6:00 AM — How MLS's two finalists constructed their squads and the subplot that will be overshadowing a week in Vancouver leading into the title match</description>
-      <source url="https://www.nytimes.com/athletic/rss/football/dcunited/">The Athletic</source>
-    </item>
-    <item>
-      <title>What would an Anthony Davis trade look like? Here are 7 possibilities</title>
-      <link>https://www.nytimes.com/athletic/7860421/2026/12/14/anthony-davis-trades/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7860421/2026/12/14/anthony-davis-trades/</guid>
-      <pubDate>Mon, 14 Dec 2026 10:58:43 GMT</pubDate>
-      <description>The Athletic · Mon 5:58 AM — Much of the NBA expects the Wizards to trade Anthony Davis before the Feb. 11 trade deadline. What deals would make sense?</description>
-      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
     </item>
   </channel>
 </rss>
