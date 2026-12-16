@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 11:47:04 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:54:03 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>What is Seaver King's long-term fit? Dylan Crews trade interest? Nationals questions</title>
+      <link>https://www.nytimes.com/athletic/7866816/2026/12/16/nationals-roster-offseason-dylan-crews-seaver-king/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7866816/2026/12/16/nationals-roster-offseason-dylan-crews-seaver-king/</guid>
+      <pubDate>Wed, 16 Dec 2026 12:02:29 GMT</pubDate>
+      <description>The Athletic · Wed 7:02 AM — The Nationals cannot sign or trade until the lockout is over, but let's discuss roster moves that will impact an eventual spring training.</description>
+      <source url="https://www.nytimes.com/athletic/rss/mlb/nationals/">The Athletic</source>
+    </item>
     <item>
       <title>How Justin Herbert found his rhythm and Kyle Shanahan fooled the Rams in Week 14</title>
       <link>https://www.nytimes.com/athletic/7866130/2026/12/16/nfl-week-14-chargers-justin-herbert/</link>
@@ -175,38 +183,6 @@
       <pubDate>Mon, 14 Dec 2026 10:58:43 GMT</pubDate>
       <description>The Athletic · Mon 5:58 AM — Much of the NBA expects the Wizards to trade Anthony Davis before the Feb. 11 trade deadline. What deals would make sense?</description>
       <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
-    </item>
-    <item>
-      <title>In 30 wild minutes Sunday, the Washington Commanders' season came back to life</title>
-      <link>https://www.nytimes.com/athletic/7859754/2026/12/14/commanders-comeback-texans-sonny-styles-jayden-daniels/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7859754/2026/12/14/commanders-comeback-texans-sonny-styles-jayden-daniels/</guid>
-      <pubDate>Mon, 14 Dec 2026 10:45:43 GMT</pubDate>
-      <description>The Athletic · Mon 5:45 AM — The Commanders' performance on Sunday wasn't pretty, but it didn't need to be. Now, they still have a chance.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>This rookie kicker is winning games with his leg. He's going viral because of his mind</title>
-      <link>https://www.nytimes.com/athletic/7861230/2026/12/14/drew-stevens-commanders-kicker-field-goal/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7861230/2026/12/14/drew-stevens-commanders-kicker-field-goal/</guid>
-      <pubDate>Mon, 14 Dec 2026 10:28:30 GMT</pubDate>
-      <description>The Athletic · Mon 5:28 AM — Washington Commanders rookie kicker Drew Stevens has an athletic philosophy that could teach any athlete a lesson.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>All-DMV High School Basketball Players of Week 1</title>
-      <link>https://www.washingtonsun.com/sports/all-dmv/all-dmv-high-school-basketball-players-dec-14</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/all-dmv-high-school-basketball-players-dec-14</guid>
-      <pubDate>Mon, 14 Dec 2026 10:10:00 GMT</pubDate>
-      <description>Washington Sun · Mon 5:10 AM — Our first group of the season includes a relentless forward from Bullis and a steady guard from South County.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>Don Garber's exit interview: MLS's outgoing commissioner 'ready to move on' after 27 years</title>
-      <link>https://www.nytimes.com/athletic/7852835/2026/12/14/don-garber-interview-mls-commissioner-exit/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7852835/2026/12/14/don-garber-interview-mls-commissioner-exit/</guid>
-      <pubDate>Mon, 14 Dec 2026 10:00:19 GMT</pubDate>
-      <description>The Athletic · Mon 5:00 AM — Garber will leave MLS's top seat at the end of the month. Ahead of his last MLS Cup, he reflects on nearly three decades of league history</description>
-      <source url="https://www.nytimes.com/athletic/rss/football/dcunited/">The Athletic</source>
     </item>
   </channel>
 </rss>
