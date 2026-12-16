@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 03:17:29 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:19:09 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -175,14 +175,6 @@
       <pubDate>Mon, 14 Dec 2026 10:00:19 GMT</pubDate>
       <description>The Athletic · Mon 5:00 AM — Garber will leave MLS's top seat at the end of the month. Ahead of his last MLS Cup, he reflects on nearly three decades of league history</description>
       <source url="https://www.nytimes.com/athletic/rss/football/dcunited/">The Athletic</source>
-    </item>
-    <item>
-      <title>Commanders ran right at the Texans, and then they did it again, and again, and again</title>
-      <link>https://www.nytimes.com/athletic/7861433/2026/12/13/commanders-run-game-bill-croskey-merritt-jayden-daniels/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7861433/2026/12/13/commanders-run-game-bill-croskey-merritt-jayden-daniels/</guid>
-      <pubDate>Mon, 14 Dec 2026 01:25:03 GMT</pubDate>
-      <description>The Athletic · Sun 8:25 PM — Washington had one of its best rushing days in years on Sunday, and it keyed a crucial victory that kept the Commanders' season alive.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
     </item>
   </channel>
 </rss>
