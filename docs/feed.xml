@@ -5,9 +5,41 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 09:49:48 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 10:45:25 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>How the Caps Turned Their Season Around in One Road Trip</title>
+      <link>https://www.washingtonsun.com/sports/capitals/capitals-winning-streak</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/capitals/capitals-winning-streak</guid>
+      <pubDate>Thu, 17 Dec 2026 10:35:00 GMT</pubDate>
+      <description>Washington Sun · Thu 5:35 AM — After five straight wins and some 5,000 miles traveled, Washington looks to have finally found its way.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
+    <item>
+      <title>Should 76ers consider an Embiid-AD swap? Philly might be better off looking elsewhere</title>
+      <link>https://www.nytimes.com/athletic/7867445/2026/12/17/philadelphia-76ers-trade-embiid-davis-nba/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7867445/2026/12/17/philadelphia-76ers-trade-embiid-davis-nba/</guid>
+      <pubDate>Thu, 17 Dec 2026 10:30:50 GMT</pubDate>
+      <description>The Athletic · Thu 5:30 AM — The 76ers need frontcourt help, but Anthony Davis might not be the answer in Philadelphia.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
+    </item>
+    <item>
+      <title>NFL Week 15 ATS picks: It's elimination weekend, and a lot of bad coaches can finally exhale</title>
+      <link>https://www.nytimes.com/athletic/7866635/2026/12/17/nfl-week-15-predictions-betting-picks/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7866635/2026/12/17/nfl-week-15-predictions-betting-picks/</guid>
+      <pubDate>Thu, 17 Dec 2026 10:30:22 GMT</pubDate>
+      <description>The Athletic · Thu 5:30 AM — How is it possible that with so many lousy performances this season no one has gotten fired?</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
+    <item>
+      <title>A Cowboys NFC East title, Bears-Broncos Super Bowl and more surprisingly possible scenarios</title>
+      <link>https://www.nytimes.com/athletic/interactive/surprisingly-possible-nfl-playoff-scenarios-2026/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/interactive/surprisingly-possible-nfl-playoff-scenarios-2026/</guid>
+      <pubDate>Thu, 17 Dec 2026 10:00:43 GMT</pubDate>
+      <description>The Athletic · Thu 5:00 AM</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
     <item>
       <title>AJ Dybantsa’s Boston Homecoming: Two Losses, One Notable Hug, Infinite Love</title>
       <link>https://www.washingtonsun.com/sports/aj-dybantsas-boston-homecoming-two-losses-one-notable-hug-infinite-love</link>
