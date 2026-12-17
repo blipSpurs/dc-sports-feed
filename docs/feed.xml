@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 12:51:57 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:57:56 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -159,30 +159,6 @@
       <pubDate>Tue, 15 Dec 2026 15:00:39 GMT</pubDate>
       <description>The Athletic · Tue 10:00 AM — Messi is the first three-time winner of the MLS MVP award, and he's done it in successive seasons.</description>
       <source url="https://www.nytimes.com/athletic/rss/football/dcunited/">The Athletic</source>
-    </item>
-    <item>
-      <title>In final address, Garber gives glimpse of Berg's first tasks as MLS commissioner</title>
-      <link>https://www.nytimes.com/athletic/7864498/2026/12/15/don-garber-mls-issues-larry-berg-vancouver-sacramento-nycfc-cba/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7864498/2026/12/15/don-garber-mls-issues-larry-berg-vancouver-sacramento-nycfc-cba/</guid>
-      <pubDate>Tue, 15 Dec 2026 11:00:38 GMT</pubDate>
-      <description>The Athletic · Tue 6:00 AM — Garber is leaving his post after 27 years, but hot-button MLS issues will remain after his departure at the end of the month</description>
-      <source url="https://www.nytimes.com/athletic/rss/football/dcunited/">The Athletic</source>
-    </item>
-    <item>
-      <title>AJ Dybantsa fulfilled a childhood dream by playing in Boston: 'I just thanked God'</title>
-      <link>https://www.nytimes.com/athletic/7864780/2026/12/15/aj-dybantsa-plays-boston-brockton/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7864780/2026/12/15/aj-dybantsa-plays-boston-brockton/</guid>
-      <pubDate>Tue, 15 Dec 2026 11:00:04 GMT</pubDate>
-      <description>The Athletic · Tue 6:00 AM — The 2026 No. 1 pick, who grew up in Brockton, Mass., fulfilled a lifelong dream. But most of Monday night didn't go like he wanted it to go.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
-    </item>
-    <item>
-      <title>2026-27 NBA trade deadline tiers 1.0: Which teams should buy, sell or stand pat?</title>
-      <link>https://www.nytimes.com/athletic/7836824/2026/12/15/nba-trade-deadline-tiers-teams-2026/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7836824/2026/12/15/nba-trade-deadline-tiers-teams-2026/</guid>
-      <pubDate>Tue, 15 Dec 2026 10:55:48 GMT</pubDate>
-      <description>The Athletic · Tue 5:55 AM — Many players who signed contracts this offseason are now eligible to be moved. Who will be most active ahead of Feb. 11?</description>
-      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
     </item>
   </channel>
 </rss>
