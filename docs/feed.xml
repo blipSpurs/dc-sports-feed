@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 11:40:47 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:51:57 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -26,8 +26,8 @@
     </item>
     <item>
       <title>How the Caps Turned Their Season Around in One Road Trip</title>
-      <link>https://www.washingtonsun.com/sports/capitals/capitals-winning-streak</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/capitals/capitals-winning-streak</guid>
+      <link>https://www.washingtonsun.com/sports/capitals/washington-nhl-cole-hutson-road-trip</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/capitals/washington-nhl-cole-hutson-road-trip</guid>
       <pubDate>Thu, 17 Dec 2026 10:35:00 GMT</pubDate>
       <description>Washington Sun · Thu 5:35 AM — After five straight wins and some 5,000 miles traveled, Washington looks to have finally found its way.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
@@ -58,8 +58,8 @@
     </item>
     <item>
       <title>AJ Dybantsa’s Boston Homecoming: Two Losses, One Notable Hug, Infinite Love</title>
-      <link>https://www.washingtonsun.com/sports/aj-dybantsas-boston-homecoming-two-losses-one-notable-hug-infinite-love</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/aj-dybantsas-boston-homecoming-two-losses-one-notable-hug-infinite-love</guid>
+      <link>https://www.washingtonsun.com/sports/wizards/aj-dybantsa-boston-homecoming-losses-hug</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/wizards/aj-dybantsa-boston-homecoming-losses-hug</guid>
       <pubDate>Thu, 17 Dec 2026 06:35:24 GMT</pubDate>
       <description>Washington Sun · Thu 1:35 AM — The Wizards rookie suffered a crushing 119-114 loss Wednesday night to the team he grew up rooting for.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
@@ -183,46 +183,6 @@
       <pubDate>Tue, 15 Dec 2026 10:55:48 GMT</pubDate>
       <description>The Athletic · Tue 5:55 AM — Many players who signed contracts this offseason are now eligible to be moved. Who will be most active ahead of Feb. 11?</description>
       <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
-    </item>
-    <item>
-      <title>NBA trade season is here. Anthony Davis, Kyrie Irving and 18 more names that could be moved</title>
-      <link>https://www.nytimes.com/athletic/7863368/2026/12/15/nba-trade-deadline-rumors-anthony-davis-kyrie-irving/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7863368/2026/12/15/nba-trade-deadline-rumors-anthony-davis-kyrie-irving/</guid>
-      <pubDate>Tue, 15 Dec 2026 10:42:00 GMT</pubDate>
-      <description>The Athletic · Tue 5:42 AM — NBA trade season is officially upon us. Why aren't bad teams selling? A look at the changing trade landscape and 20 names to watch.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
-    </item>
-    <item>
-      <title>NFL Week 15 Power Rankings: You decide</title>
-      <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-15/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-15/</guid>
-      <pubDate>Tue, 15 Dec 2026 10:30:57 GMT</pubDate>
-      <description>The Athletic · Tue 5:30 AM</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>NFL Week 15 power rankings: Bills, Broncos, Bengals rising as Chiefs show some cracks</title>
-      <link>https://www.nytimes.com/athletic/7863095/2026/12/15/nfl-power-rankings-week-15-bills-broncos-bengals-chiefs/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7863095/2026/12/15/nfl-power-rankings-week-15-bills-broncos-bengals-chiefs/</guid>
-      <pubDate>Tue, 15 Dec 2026 10:30:50 GMT</pubDate>
-      <description>The Athletic · Tue 5:30 AM — The 49ers simply refuse to leave their top spot in our weekly power rankings. But Josh Allen may be back, and the Bengals aren't far behind.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>When They Needed It Most, the Commanders Found a Running Game</title>
-      <link>https://www.washingtonsun.com/sports/commanders/texans-running-game</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/texans-running-game</guid>
-      <pubDate>Tue, 15 Dec 2026 10:20:00 GMT</pubDate>
-      <description>Washington Sun · Tue 5:20 AM — Solid blocking and some savvy schemes helped Washington run for a season-high 252 yards in its win over Houston.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>Washington Commanders 2026 NFL Playoff Simulator</title>
-      <link>https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/washington-commanders-season-projections/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/washington-commanders-season-projections/</guid>
-      <pubDate>Tue, 15 Dec 2026 10:02:52 GMT</pubDate>
-      <description>The Athletic · Tue 5:02 AM</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
     </item>
   </channel>
 </rss>
