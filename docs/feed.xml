@@ -5,9 +5,25 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 10:45:25 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:40:47 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>How do you coach effort? By doing what the Wizards' Adam Caporn just did</title>
+      <link>https://www.nytimes.com/athletic/7869597/2026/12/17/washington-wizards-effort-adam-caporn/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7869597/2026/12/17/washington-wizards-effort-adam-caporn/</guid>
+      <pubDate>Thu, 17 Dec 2026 11:13:10 GMT</pubDate>
+      <description>The Athletic · Thu 6:13 AM — Washington lost to the Celtics Wednesday night, but may have raised its accountability level in the process.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
+    </item>
+    <item>
+      <title>Which fringe NFL playoff teams could do the most damage? Here are 5 that are still in the hunt</title>
+      <link>https://www.nytimes.com/athletic/7868086/2026/12/17/nfl-playoffs-contenders-week-15/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7868086/2026/12/17/nfl-playoffs-contenders-week-15/</guid>
+      <pubDate>Thu, 17 Dec 2026 11:00:22 GMT</pubDate>
+      <description>The Athletic · Thu 6:00 AM — Seven teams can clinch in Week 15, but we're focusing on five teams on the fringes of the playoff picture.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
     <item>
       <title>How the Caps Turned Their Season Around in One Road Trip</title>
       <link>https://www.washingtonsun.com/sports/capitals/capitals-winning-streak</link>
