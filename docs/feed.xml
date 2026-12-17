@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 05:19:53 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 06:17:22 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -167,14 +167,6 @@
       <pubDate>Tue, 15 Dec 2026 10:02:52 GMT</pubDate>
       <description>The Athletic · Tue 5:02 AM</description>
       <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>The Wizards Are Clobbered by the Celtics, 134-103</title>
-      <link>https://www.washingtonsun.com/sports/wizards-celtics-score-12-14-2026</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/wizards-celtics-score-12-14-2026</guid>
-      <pubDate>Tue, 15 Dec 2026 03:24:18 GMT</pubDate>
-      <description>Washington Sun · Mon 10:24 PM — The Celtics’ win spoiled the homecoming for AJ Dybantsa, who was born in Boston and grew up outside of the city.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
 </rss>
