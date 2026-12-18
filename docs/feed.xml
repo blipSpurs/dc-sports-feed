@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 11:41:06 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:53:01 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -26,8 +26,8 @@
     </item>
     <item>
       <title>With Four Games Remaining, the Commanders Have a Lot on the Line</title>
-      <link>https://www.washingtonsun.com/sports/commanders/commanders-roster-playoff-report</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/commanders-roster-playoff-report</guid>
+      <link>https://www.washingtonsun.com/sports/commanders-playoffs-report</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders-playoffs-report</guid>
       <pubDate>Fri, 18 Dec 2026 10:15:00 GMT</pubDate>
       <description>Washington Sun · Fri 5:15 AM — The last quarter of the season will decide both the immediate and long-term future of the franchise.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
@@ -150,22 +150,6 @@
       <guid isPermaLink="true">https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/scores-schedule-win-probabilities/</guid>
       <pubDate>Wed, 16 Dec 2026 10:54:43 GMT</pubDate>
       <description>The Athletic · Wed 5:54 AM</description>
-      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
-    </item>
-    <item>
-      <title>Man vs. machine NFL power rankings, Week 15: The Broncos can't keep getting away with this!</title>
-      <link>https://www.nytimes.com/athletic/7866198/2026/12/16/man-vs-machine-nfl-power-rankings-week-15-broncos/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7866198/2026/12/16/man-vs-machine-nfl-power-rankings-week-15-broncos/</guid>
-      <pubDate>Wed, 16 Dec 2026 10:32:48 GMT</pubDate>
-      <description>The Athletic · Wed 5:32 AM — The machines are seeing that Seattle outscored the Giants and Cowboys 74-20 over the last two weeks and now ranks second behind the 49ers.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>NHL Playoffs 2026: Latest bracket projections</title>
-      <link>https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/bracket/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/interactive/nhl-season-2026-projections-playoffs-forecast/bracket/</guid>
-      <pubDate>Wed, 16 Dec 2026 10:30:46 GMT</pubDate>
-      <description>The Athletic · Wed 5:30 AM</description>
       <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
     </item>
   </channel>
