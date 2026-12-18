@@ -5,9 +5,25 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 10:45:08 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:41:06 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>He's struggling with simple snaps. He still thinks center is 'the best position in football'</title>
+      <link>https://www.nytimes.com/athletic/7871110/2026/12/18/lucas-patrick-commanders-snaps-center-nfl/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7871110/2026/12/18/lucas-patrick-commanders-snaps-center-nfl/</guid>
+      <pubDate>Fri, 18 Dec 2026 11:00:34 GMT</pubDate>
+      <description>The Athletic · Fri 6:00 AM — Lucas Patrick's responsibilities aren't only to deliver the ball to the quarterback. But that's what fans see first.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
+    <item>
+      <title>Did the Capitals win the Forsberg-for-Erat swap? NHL Trade Court is now in session</title>
+      <link>https://www.nytimes.com/athletic/7871085/2026/12/18/nhl-trade-court-review-quinn-hughes-wild-canucks/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7871085/2026/12/18/nhl-trade-court-review-quinn-hughes-wild-canucks/</guid>
+      <pubDate>Fri, 18 Dec 2026 10:44:58 GMT</pubDate>
+      <description>The Athletic · Fri 5:44 AM — Welcome to Trade Court, a new feature where you send me your best argument about why your team’s allegedly bad trade was actually good.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
+    </item>
     <item>
       <title>With Four Games Remaining, the Commanders Have a Lot on the Line</title>
       <link>https://www.washingtonsun.com/sports/commanders/commanders-roster-playoff-report</link>
