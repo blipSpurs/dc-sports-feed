@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 02:48:11 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 03:47:57 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>Capitals Lose 4-1 to Red Wings, Ending Five-Game Winning Streak</title>
+      <link>https://www.washingtonsun.com/sports/capitals-red-wings-score-12-17-2026</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/capitals-red-wings-score-12-17-2026</guid>
+      <pubDate>Fri, 18 Dec 2026 03:13:31 GMT</pubDate>
+      <description>Washington Sun · Thu 10:13 PM — Washington had not trailed by two goals in any of its previous five games but came out flat at home.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>Why Alex Ovechkin decided he shouldn't be an NHL All-Star: 'It would not be fair'</title>
       <link>https://www.nytimes.com/athletic/7870539/2026/12/17/alex-ovechkin-nhl-all-star/</link>
