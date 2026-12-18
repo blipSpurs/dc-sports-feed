@@ -5,9 +5,25 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 09:48:38 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 10:45:08 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>With Four Games Remaining, the Commanders Have a Lot on the Line</title>
+      <link>https://www.washingtonsun.com/sports/commanders/commanders-roster-playoff-report</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/commanders-roster-playoff-report</guid>
+      <pubDate>Fri, 18 Dec 2026 10:15:00 GMT</pubDate>
+      <description>Washington Sun · Fri 5:15 AM — The last quarter of the season will decide both the immediate and long-term future of the franchise.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
+    <item>
+      <title>Washington Commanders 2026 NFL Playoff Simulator</title>
+      <link>https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/washington-commanders-season-projections/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/washington-commanders-season-projections/</guid>
+      <pubDate>Fri, 18 Dec 2026 10:01:51 GMT</pubDate>
+      <description>The Athletic · Fri 5:01 AM — A live forecast of the Commanders’ playoff chances, updated after every game, plus a Playoff Assistant that can explain any scenario.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
     <item>
       <title>Capitals Lose 4-1 to Red Wings, Ending Five-Game Winning Streak</title>
       <link>https://www.washingtonsun.com/sports/capitals-red-wings-score-12-17-2026</link>
