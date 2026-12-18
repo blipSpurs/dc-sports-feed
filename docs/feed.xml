@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 06:57:31 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:02:57 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -135,14 +135,6 @@
       <pubDate>Wed, 16 Dec 2026 10:30:46 GMT</pubDate>
       <description>The Athletic · Wed 5:30 AM</description>
       <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
-    </item>
-    <item>
-      <title>The Caps Beat the Stars, 3-1, For Fifth Straight Win</title>
-      <link>https://www.washingtonsun.com/sports/the-caps-beat-the-stars-for-fifth-straight-win</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/the-caps-beat-the-stars-for-fifth-straight-win</guid>
-      <pubDate>Wed, 16 Dec 2026 05:58:25 GMT</pubDate>
-      <description>Washington Sun · Wed 12:58 AM — Cole Hutson scored again for Washington to extend his point streak to 10 games.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
 </rss>
