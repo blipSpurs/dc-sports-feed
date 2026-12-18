@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 13:54:23 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:48:44 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -41,7 +41,7 @@
       <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
     </item>
     <item>
-      <title>Capitals Lose 4-1 to Red Wings, Ending Five-Game Winning Streak</title>
+      <title>The Caps Lose 4-1 to the Red Wings, Ending Five-Game Winning Streak</title>
       <link>https://www.washingtonsun.com/sports/capitals-red-wings-score-12-17-2026</link>
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/capitals-red-wings-score-12-17-2026</guid>
       <pubDate>Fri, 18 Dec 2026 03:13:31 GMT</pubDate>
@@ -111,14 +111,6 @@
       <pubDate>Wed, 16 Dec 2026 21:45:05 GMT</pubDate>
       <description>The Athletic · Wed 4:45 PM — With Joel Embiid at the center of trade speculation, Nick Nurse says the Sixers must focus on what they can control.</description>
       <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
-    </item>
-    <item>
-      <title>What is Seaver King's long-term fit? Dylan Crews trade interest? Nationals questions</title>
-      <link>https://www.nytimes.com/athletic/7866816/2026/12/16/nationals-roster-offseason-dylan-crews-seaver-king/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7866816/2026/12/16/nationals-roster-offseason-dylan-crews-seaver-king/</guid>
-      <pubDate>Wed, 16 Dec 2026 12:02:29 GMT</pubDate>
-      <description>The Athletic · Wed 7:02 AM — The Nationals cannot sign or trade until the lockout is over, but let's discuss roster moves that will impact an eventual spring training.</description>
-      <source url="https://www.nytimes.com/athletic/rss/mlb/nationals/">The Athletic</source>
     </item>
   </channel>
 </rss>
