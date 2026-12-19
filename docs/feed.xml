@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 11:38:06 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:46:32 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>The Knicks Can't Beat the Wizards. It's True.</title>
+      <link>https://www.washingtonsun.com/sports/wizards/wizards-beat-knicks-108-105</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/wizards/wizards-beat-knicks-108-105</guid>
+      <pubDate>Sat, 19 Dec 2026 12:26:50 GMT</pubDate>
+      <description>Washington Sun · Sat 7:26 AM — We fact-checked this on Friday night, using our own eyes.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>The Wizards just glimpsed their post-Anthony Davis future, and it looked bright</title>
       <link>https://www.nytimes.com/athletic/7874382/2026/12/19/washington-wizards-new-york-knicks-anthony-davis/</link>
@@ -118,30 +126,6 @@
       <guid isPermaLink="true">https://www.nytimes.com/athletic/7868086/2026/12/17/nfl-playoffs-contenders-week-15/</guid>
       <pubDate>Thu, 17 Dec 2026 11:00:22 GMT</pubDate>
       <description>The Athletic · Thu 6:00 AM — Seven teams can clinch in Week 15, but we're focusing on five teams on the fringes of the playoff picture.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>How the Caps Turned Their Season Around in One Road Trip</title>
-      <link>https://www.washingtonsun.com/sports/capitals/washington-nhl-cole-hutson-road-trip</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/capitals/washington-nhl-cole-hutson-road-trip</guid>
-      <pubDate>Thu, 17 Dec 2026 10:35:00 GMT</pubDate>
-      <description>Washington Sun · Thu 5:35 AM — After five straight wins and some 5,000 miles traveled, Washington looks to have finally found its way.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>Should 76ers consider an Embiid-AD swap? Philly might be better off looking elsewhere</title>
-      <link>https://www.nytimes.com/athletic/7867445/2026/12/17/philadelphia-76ers-trade-embiid-davis-nba/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7867445/2026/12/17/philadelphia-76ers-trade-embiid-davis-nba/</guid>
-      <pubDate>Thu, 17 Dec 2026 10:30:50 GMT</pubDate>
-      <description>The Athletic · Thu 5:30 AM — The 76ers need frontcourt help, but Anthony Davis might not be the answer in Philadelphia.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
-    </item>
-    <item>
-      <title>A Cowboys NFC East title, Bears-Broncos Super Bowl and more surprisingly possible scenarios</title>
-      <link>https://www.nytimes.com/athletic/interactive/surprisingly-possible-nfl-playoff-scenarios-2026/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/interactive/surprisingly-possible-nfl-playoff-scenarios-2026/</guid>
-      <pubDate>Thu, 17 Dec 2026 10:00:43 GMT</pubDate>
-      <description>The Athletic · Thu 5:00 AM</description>
       <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
     </item>
   </channel>
