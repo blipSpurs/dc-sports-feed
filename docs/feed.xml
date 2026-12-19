@@ -5,9 +5,33 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 09:38:51 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 10:35:16 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>Every NHL team's biggest celebrity fan, from Will Ferrell to Ariana Grande to Justin Bieber</title>
+      <link>https://www.nytimes.com/athletic/7866183/2026/12/19/nhl-teams-biggest-celebrity-fans/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7866183/2026/12/19/nhl-teams-biggest-celebrity-fans/</guid>
+      <pubDate>Sat, 19 Dec 2026 10:13:49 GMT</pubDate>
+      <description>The Athletic · Sat 5:13 AM — From the Billboard charts to silver-screen credits, we found hockey’s most recognizable followers.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
+    </item>
+    <item>
+      <title>The Whitecaps were already worth saving. MLS Cup scenes in Vancouver showed why</title>
+      <link>https://www.nytimes.com/athletic/7874402/2026/12/19/vancouver-whitecaps-mls-cup-title-relocation-future/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7874402/2026/12/19/vancouver-whitecaps-mls-cup-title-relocation-future/</guid>
+      <pubDate>Sat, 19 Dec 2026 10:08:38 GMT</pubDate>
+      <description>The Athletic · Sat 5:08 AM — Defiance and delight among fans. Dominance on the turf. The Whitecaps won MLS's title in 2026 — and ideally preserved their place at home</description>
+      <source url="https://www.nytimes.com/athletic/rss/football/dcunited/">The Athletic</source>
+    </item>
+    <item>
+      <title>NHL trade board 5.0: A new No. 1 ahead of Saturday evening's holiday roster freeze</title>
+      <link>https://www.nytimes.com/athletic/7873830/2026/12/19/nhl-trade-board-malkin-karlsson-holiday-roster-freeze/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7873830/2026/12/19/nhl-trade-board-malkin-karlsson-holiday-roster-freeze/</guid>
+      <pubDate>Sat, 19 Dec 2026 10:05:22 GMT</pubDate>
+      <description>The Athletic · Sat 5:05 AM — The freeze starts Saturday at 11:59 p.m. and runs through Dec. 28 at 12:01 a.m., making this the ideal time to reset the Big Board.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
+    </item>
     <item>
       <title>NHL Power Rankings: Can anyone challenge the Carolina Hurricanes?</title>
       <link>https://www.nytimes.com/athletic/7872734/2026/12/18/nhl-power-rankings-hurricanes-2/</link>
