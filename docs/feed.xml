@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 19:36:39 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:06:17 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -95,14 +95,6 @@
       <pubDate>Fri, 18 Dec 2026 03:13:31 GMT</pubDate>
       <description>Washington Sun · Thu 10:13 PM — Washington had not trailed by two goals in any of its previous five games but came out flat at home.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>Why Alex Ovechkin decided he shouldn't be an NHL All-Star: 'It would not be fair'</title>
-      <link>https://www.nytimes.com/athletic/7870539/2026/12/17/alex-ovechkin-nhl-all-star/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7870539/2026/12/17/alex-ovechkin-nhl-all-star/</guid>
-      <pubDate>Thu, 17 Dec 2026 17:40:34 GMT</pubDate>
-      <description>The Athletic · Thu 12:40 PM — The league's all-time leading goal scorer wasn't on the ballot that was released Thursday.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
     </item>
   </channel>
 </rss>
