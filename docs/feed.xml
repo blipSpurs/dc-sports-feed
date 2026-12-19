@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 23:09:25 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:02:11 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -111,14 +111,6 @@
       <pubDate>Thu, 17 Dec 2026 06:35:24 GMT</pubDate>
       <description>Washington Sun · Thu 1:35 AM — The Wizards rookie suffered a crushing 119-114 loss Wednesday night to the team he grew up rooting for.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>Sixers' coach Nick Nurse addresses Joel Embiid trade rumors: 'We can't react to it'</title>
-      <link>https://www.nytimes.com/athletic/7868473/2026/12/16/nick-nurse-joel-embiid-trade-rumors-sixers/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7868473/2026/12/16/nick-nurse-joel-embiid-trade-rumors-sixers/</guid>
-      <pubDate>Wed, 16 Dec 2026 21:45:05 GMT</pubDate>
-      <description>The Athletic · Wed 4:45 PM — With Joel Embiid at the center of trade speculation, Nick Nurse says the Sixers must focus on what they can control.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
     </item>
   </channel>
 </rss>
