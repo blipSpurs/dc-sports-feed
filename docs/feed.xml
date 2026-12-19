@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 07:48:38 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 08:40:53 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -103,14 +103,6 @@
       <pubDate>Thu, 17 Dec 2026 10:00:43 GMT</pubDate>
       <description>The Athletic · Thu 5:00 AM</description>
       <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>AJ Dybantsa’s Boston Homecoming: Two Losses, One Notable Hug, Infinite Love</title>
-      <link>https://www.washingtonsun.com/sports/wizards/aj-dybantsa-boston-homecoming-losses-hug</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/wizards/aj-dybantsa-boston-homecoming-losses-hug</guid>
-      <pubDate>Thu, 17 Dec 2026 06:35:24 GMT</pubDate>
-      <description>Washington Sun · Thu 1:35 AM — The Wizards rookie suffered a crushing 119-114 loss Wednesday night to the team he grew up rooting for.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
 </rss>
