@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 04:41:27 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:37:35 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -111,14 +111,6 @@
       <pubDate>Fri, 18 Dec 2026 10:01:51 GMT</pubDate>
       <description>The Athletic · Fri 5:01 AM — A live forecast of the Commanders’ playoff chances, updated after every game, plus a Playoff Assistant that can explain any scenario.</description>
       <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>The Caps Lose 4-1 to the Red Wings, Ending Five-Game Winning Streak</title>
-      <link>https://www.washingtonsun.com/sports/capitals-red-wings-score-12-17-2026</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/capitals-red-wings-score-12-17-2026</guid>
-      <pubDate>Fri, 18 Dec 2026 03:13:31 GMT</pubDate>
-      <description>Washington Sun · Thu 10:13 PM — Washington had not trailed by two goals in any of its previous five games but came out flat at home.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
 </rss>
