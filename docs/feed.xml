@@ -5,9 +5,25 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 22:46:09 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 23:41:52 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>After the Commanders' latest implosion, the status quo can't be OK</title>
+      <link>https://www.nytimes.com/athletic/7879158/2026/12/20/commanders-loss-falcons-dan-quinn/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7879158/2026/12/20/commanders-loss-falcons-dan-quinn/</guid>
+      <pubDate>Sun, 20 Dec 2026 23:40:56 GMT</pubDate>
+      <description>The Athletic · Sun 6:40 PM — Washington's collapse against Atlanta was the latest unforgivable result for Dan Quinn's operation.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
+    <item>
+      <title>Wizards Can't Climb Back in a 105-102 Loss to the Nets</title>
+      <link>https://www.washingtonsun.com/sports/wizards/wizards-nets-loss</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/wizards/wizards-nets-loss</guid>
+      <pubDate>Sun, 20 Dec 2026 23:22:37 GMT</pubDate>
+      <description>Washington Sun · Sun 6:22 PM — Washington's late rally wasn't enough on the road. The Wizards have lost four of their last five.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>The Commanders Collapse in a 22-21 Loss to the Falcons</title>
       <link>https://www.washingtonsun.com/sports/commanders/commanders-falcons-loss-playoff-hopes</link>
