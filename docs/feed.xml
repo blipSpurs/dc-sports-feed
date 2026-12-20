@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 12:49:52 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 13:55:03 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -103,14 +103,6 @@
       <pubDate>Fri, 18 Dec 2026 14:59:04 GMT</pubDate>
       <description>The Athletic · Fri 9:59 AM — As a holiday send off, one Christmas song and an appropriate lyric describing each team’s season so far.</description>
       <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
-    </item>
-    <item>
-      <title>He's struggling with simple snaps. He still thinks center is 'the best position in football'</title>
-      <link>https://www.nytimes.com/athletic/7871110/2026/12/18/lucas-patrick-commanders-snaps-center-nfl/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7871110/2026/12/18/lucas-patrick-commanders-snaps-center-nfl/</guid>
-      <pubDate>Fri, 18 Dec 2026 11:00:34 GMT</pubDate>
-      <description>The Athletic · Fri 6:00 AM — Lucas Patrick's responsibilities aren't only to deliver the ball to the quarterback. But that's what fans see first.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
     </item>
   </channel>
 </rss>
