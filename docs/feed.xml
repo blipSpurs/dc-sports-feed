@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 02:41:25 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 03:42:17 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>The Caps Fall to the Blues, 5-2, For Second Straight Loss</title>
+      <link>https://www.washingtonsun.com/sports/the-caps-lose-to-the-blues-5-2-for-second-straight-loss</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/the-caps-lose-to-the-blues-5-2-for-second-straight-loss</guid>
+      <pubDate>Sun, 20 Dec 2026 02:58:20 GMT</pubDate>
+      <description>Washington Sun · Sat 9:58 PM — After five straight wins on the road, Washington has dropped consecutive games at home.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>Maryland Can't Keep Up With South Carolina in 75-66 Loss</title>
       <link>https://www.washingtonsun.com/sports/maryland-cant-keep-up-with-south-carolina-in-75-66-loss</link>
