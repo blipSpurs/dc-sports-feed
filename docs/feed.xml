@@ -5,9 +5,33 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 09:58:53 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 10:54:26 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>NFL Wake-up Call: Missing teeth, a Gatorade bath and a culture conundrum</title>
+      <link>https://www.nytimes.com/athletic/7879869/2026/12/21/nfl-week-15-takeaways-winners-losers/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7879869/2026/12/21/nfl-week-15-takeaways-winners-losers/</guid>
+      <pubDate>Mon, 21 Dec 2026 10:30:17 GMT</pubDate>
+      <description>The Athletic · Mon 5:30 AM — There are still three weeks of the regular season to go, but half of the NFL’s eight divisions have already been decided.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
+    <item>
+      <title>All-DMV High School Basketball Players of Week 2</title>
+      <link>https://www.washingtonsun.com/sports/all-dmv/all-dmv-high-school-basketball-players-dec-21</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/all-dmv-high-school-basketball-players-dec-21</guid>
+      <pubDate>Mon, 21 Dec 2026 10:20:00 GMT</pubDate>
+      <description>Washington Sun · Mon 5:20 AM — This week’s standouts include a breakout star from Cardozo and a steady senior from Largo.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
+    <item>
+      <title>Baseball Barely Survived Its Last True Stoppage, Yet Here We Go Again</title>
+      <link>https://www.washingtonsun.com/sports/baseball-lockout-mlb-1995</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/baseball-lockout-mlb-1995</guid>
+      <pubDate>Mon, 21 Dec 2026 10:15:00 GMT</pubDate>
+      <description>Washington Sun · Mon 5:15 AM — Do the players and owners really not know when they’re winning? And will they come back before they’ve already lost?</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>A Horrid Loss to the Falcons Provided a Microcosm of the Commanders’ Season</title>
       <link>https://www.washingtonsun.com/sports/commanders/commanders-season-over-falcons-loss-dan-quinn</link>
@@ -94,14 +118,6 @@
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/georgetown-loses-to-seton-hall-69-66</guid>
       <pubDate>Sat, 19 Dec 2026 21:26:47 GMT</pubDate>
       <description>Washington Sun · Sat 4:26 PM — The Hoyas blew a nine-point halftime lead to drop their Big East Conference opener.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>The Knicks Can't Beat the Wizards. It's True.</title>
-      <link>https://www.washingtonsun.com/sports/wizards/knicks-defeat</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/wizards/knicks-defeat</guid>
-      <pubDate>Sat, 19 Dec 2026 12:26:50 GMT</pubDate>
-      <description>Washington Sun · Sat 7:26 AM — We fact-checked this on Friday night, using our own eyes.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
     <item>
