@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 12:58:23 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 14:02:06 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -127,22 +127,6 @@
       <pubDate>Sat, 19 Dec 2026 21:26:47 GMT</pubDate>
       <description>Washington Sun · Sat 4:26 PM — The Hoyas blew a nine-point halftime lead to drop their Big East Conference opener.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>The Wizards just glimpsed their post-Anthony Davis future, and it looked bright</title>
-      <link>https://www.nytimes.com/athletic/7874382/2026/12/19/washington-wizards-new-york-knicks-anthony-davis/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7874382/2026/12/19/washington-wizards-new-york-knicks-anthony-davis/</guid>
-      <pubDate>Sat, 19 Dec 2026 11:11:47 GMT</pubDate>
-      <description>The Athletic · Sat 6:11 AM — Playing without their leading scorer and rebounder, the Wizards relied on their youngers in a victory over the Knicks.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
-    </item>
-    <item>
-      <title>Awaiting Brandon Aiyuk, Commanders have quietly found a deep receiving corps</title>
-      <link>https://www.nytimes.com/athletic/7873769/2026/12/19/brandon-aiyuk-commanders-receiver-depth/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7873769/2026/12/19/brandon-aiyuk-commanders-receiver-depth/</guid>
-      <pubDate>Sat, 19 Dec 2026 11:01:14 GMT</pubDate>
-      <description>The Athletic · Sat 6:01 AM — It’s a far cry from last year, when the Commanders opened with only five receivers on their active roster and lost their top two.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
     </item>
   </channel>
 </rss>
