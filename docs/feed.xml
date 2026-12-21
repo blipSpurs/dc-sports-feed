@@ -5,9 +5,25 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 10:54:26 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 11:48:20 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>Anatomy of a collapse: How the Commanders, once again, fell apart in crunch time</title>
+      <link>https://www.nytimes.com/athletic/7879984/2026/12/21/commanders-collapse-falcons-loss-fourth-quarter/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7879984/2026/12/21/commanders-collapse-falcons-loss-fourth-quarter/</guid>
+      <pubDate>Mon, 21 Dec 2026 11:45:39 GMT</pubDate>
+      <description>The Athletic · Mon 6:45 AM — Washington botched this game in the final few minutes because of the same failures it has vowed repeatedly to correct.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
+    <item>
+      <title>The Commanders crash and burn again — and their season is now in the ashes</title>
+      <link>https://www.nytimes.com/athletic/7877551/2026/12/21/commanders-falcons-dan-quinn-future/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7877551/2026/12/21/commanders-falcons-dan-quinn-future/</guid>
+      <pubDate>Mon, 21 Dec 2026 11:00:11 GMT</pubDate>
+      <description>The Athletic · Mon 6:00 AM — Washington's been bad for the better part of two full seasons now. That usually costs an NFL coach his job.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
     <item>
       <title>NFL Wake-up Call: Missing teeth, a Gatorade bath and a culture conundrum</title>
       <link>https://www.nytimes.com/athletic/7879869/2026/12/21/nfl-week-15-takeaways-winners-losers/</link>
