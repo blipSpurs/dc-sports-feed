@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 22:41:57 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:38:14 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -126,14 +126,6 @@
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/maryland-cant-keep-up-with-south-carolina-in-75-66-loss</guid>
       <pubDate>Sat, 19 Dec 2026 21:48:08 GMT</pubDate>
       <description>Washington Sun · Sat 4:48 PM — The Terps led for just 23 seconds against the Gamecocks in the Battle in Baltimore.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>Georgetown Loses to Seton Hall, 69-66</title>
-      <link>https://www.washingtonsun.com/sports/georgetown-loses-to-seton-hall-69-66</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/georgetown-loses-to-seton-hall-69-66</guid>
-      <pubDate>Sat, 19 Dec 2026 21:26:47 GMT</pubDate>
-      <description>Washington Sun · Sat 4:26 PM — The Hoyas blew a nine-point halftime lead to drop their Big East Conference opener.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
