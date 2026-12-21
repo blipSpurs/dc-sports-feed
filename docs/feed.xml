@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 16:48:59 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 17:43:25 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>NBA Power Rankings: Celtics are red-hot and No. 1; Lakers enter contenders tier</title>
+      <link>https://www.nytimes.com/athletic/7880746/2026/12/21/nba-power-rankings-celtics-lakers-contenders/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7880746/2026/12/21/nba-power-rankings-celtics-lakers-contenders/</guid>
+      <pubDate>Mon, 21 Dec 2026 16:58:16 GMT</pubDate>
+      <description>The Athletic · Mon 11:58 AM — In October, we had a list of one big question for each of the 30 NBA teams. 'Tis the season for Santa Law to check that list twice.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
+    </item>
     <item>
       <title>Anatomy of a collapse: How the Commanders, once again, fell apart in crunch time</title>
       <link>https://www.nytimes.com/athletic/7879984/2026/12/21/commanders-collapse-falcons-loss-fourth-quarter/</link>
