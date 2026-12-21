@@ -5,15 +5,23 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 23:41:52 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:27:36 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>A Horrid Loss to the Falcons Provided a Microcosm of the Commanders’ Season</title>
+      <link>https://www.washingtonsun.com/sports/commanders/commanders-season-over-falcons-loss-dan-quinn</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/commanders-season-over-falcons-loss-dan-quinn</guid>
+      <pubDate>Sun, 20 Dec 2026 23:56:18 GMT</pubDate>
+      <description>Washington Sun · Sun 6:56 PM — In the final moments of a 22-21 defeat, Washington put all of its worst attributes on display.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>After the Commanders' latest implosion, the status quo can't be OK</title>
       <link>https://www.nytimes.com/athletic/7879158/2026/12/20/commanders-loss-falcons-dan-quinn/</link>
       <guid isPermaLink="true">https://www.nytimes.com/athletic/7879158/2026/12/20/commanders-loss-falcons-dan-quinn/</guid>
       <pubDate>Sun, 20 Dec 2026 23:40:56 GMT</pubDate>
-      <description>The Athletic · Sun 6:40 PM — Washington's collapse against Atlanta was the latest unforgivable result for Dan Quinn's operation.</description>
+      <description>The Athletic · Sun 6:40 PM — Washington's collapse late against the Falcons was the latest unforgivable result for Dan Quinn's operation.</description>
       <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
     </item>
     <item>
