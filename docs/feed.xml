@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 12:17:13 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:38:30 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -159,22 +159,6 @@
       <pubDate>Sun, 20 Dec 2026 12:28:38 GMT</pubDate>
       <description>Washington Sun · Sun 7:28 AM — Earlier this month, even the bill’s supporters thought it had virtually no chance of becoming law.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>Senate Sends College Sports Bill to the White House</title>
-      <link>https://www.washingtonsun.com/congress/college-sports-bill</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/congress/college-sports-bill</guid>
-      <pubDate>Sun, 20 Dec 2026 11:36:42 GMT</pubDate>
-      <description>Washington Sun · Sun 6:36 AM — The bill would pave the way for rules around athlete compensation, transfers and eligibility.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>How to watch Falcons vs. Commanders: TV channel and streaming options for December 20</title>
-      <link>https://www.nytimes.com/athletic/7876527/2026/12/20/falcons-vs-commanders-stream-how-to-watch-dec-20/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7876527/2026/12/20/falcons-vs-commanders-stream-how-to-watch-dec-20/</guid>
-      <pubDate>Sun, 20 Dec 2026 10:37:13 GMT</pubDate>
-      <description>The Athletic · Sun 5:37 AM — Find out how to watch the Atlanta Falcons play the Washington Commanders, with time, TV channel and streaming information.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
     </item>
   </channel>
 </rss>
