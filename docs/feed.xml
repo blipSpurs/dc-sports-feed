@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 15:49:31 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:51:37 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>NFL flexes Broncos-Patriots to SNF in Week 17, taps 2 games for Saturday window</title>
+      <link>https://www.nytimes.com/athletic/7879351/2026/12/22/nfl-week-17-flex-schedule-patriots-broncos/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7879351/2026/12/22/nfl-week-17-flex-schedule-patriots-broncos/</guid>
+      <pubDate>Tue, 22 Dec 2026 16:16:15 GMT</pubDate>
+      <description>The Athletic · Tue 11:16 AM — The NFL replaced the previously scheduled game between the out-of-contention Eagles and the NFC-leading 49ers.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
     <item>
       <title>In Taylor Hearn, the Nationals add a gutsy arm following in Foster Griffin's footsteps</title>
       <link>https://www.nytimes.com/athletic/7880906/2026/12/22/taylor-hearn-nationals-japan/</link>
