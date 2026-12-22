@@ -5,9 +5,33 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 09:22:38 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:23:14 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>NFL Week 16 power rankings: Lions, Seahawks, Panthers climb as we hand out holiday gifts</title>
+      <link>https://www.nytimes.com/athletic/7881192/2026/12/22/nfl-power-rankings-week-16-lions-seahawks-panthers-holiday/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7881192/2026/12/22/nfl-power-rankings-week-16-lions-seahawks-panthers-holiday/</guid>
+      <pubDate>Tue, 22 Dec 2026 10:15:00 GMT</pubDate>
+      <description>The Athletic · Tue 5:15 AM — The Lions are roaring after their big win Sunday night, the Browns are falling back and we hand out holiday gifts to every NFL team.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
+    <item>
+      <title>All-DMV Week 2 Swimming Spotlight</title>
+      <link>https://www.washingtonsun.com/sports/all-dmv/all-dmv-swimming-spotlight-dec-22</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/all-dmv-swimming-spotlight-dec-22</guid>
+      <pubDate>Tue, 22 Dec 2026 10:05:00 GMT</pubDate>
+      <description>Washington Sun · Tue 5:05 AM — This week’s high school swimmers are two of the most versatile athletes in the D.C. area.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
+    <item>
+      <title>Washington Commanders 2026 NFL Playoff Simulator</title>
+      <link>https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/washington-commanders-season-projections/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/washington-commanders-season-projections/</guid>
+      <pubDate>Tue, 22 Dec 2026 10:02:21 GMT</pubDate>
+      <description>The Athletic · Tue 5:02 AM — A live forecast of the Commanders’ playoff chances, updated after every game, plus a Playoff Assistant that can explain any scenario.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
     <item>
       <title>Capitals shut out Maple Leafs, 3-0</title>
       <link>https://www.washingtonsun.com/sports/capitals/capitals-shut-out-maple-leafs-3-0</link>
