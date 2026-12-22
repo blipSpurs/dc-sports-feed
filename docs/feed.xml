@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 14:52:50 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 15:49:31 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -33,7 +33,7 @@
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
     <item>
-      <title>NFL Week 16 power rankings: Lions, Seahawks, Panthers climb as we hand out holiday gifts</title>
+      <title>NFL power rankings for Week 16: Lions, Seahawks, Panthers climb as we hand out holiday gifts</title>
       <link>https://www.nytimes.com/athletic/7881192/2026/12/22/nfl-power-rankings-week-16-lions-seahawks-panthers-holiday/</link>
       <guid isPermaLink="true">https://www.nytimes.com/athletic/7881192/2026/12/22/nfl-power-rankings-week-16-lions-seahawks-panthers-holiday/</guid>
       <pubDate>Tue, 22 Dec 2026 10:15:00 GMT</pubDate>
