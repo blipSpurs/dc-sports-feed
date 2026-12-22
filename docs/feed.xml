@@ -5,9 +5,41 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:23:14 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:16:54 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>In Taylor Hearn, the Nationals add a gutsy arm following in Foster Griffin's footsteps</title>
+      <link>https://www.nytimes.com/athletic/7880906/2026/12/22/taylor-hearn-nationals-japan/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7880906/2026/12/22/taylor-hearn-nationals-japan/</guid>
+      <pubDate>Tue, 22 Dec 2026 11:00:40 GMT</pubDate>
+      <description>The Athletic · Tue 6:00 AM — The Nationals plucked Hearn from Japan, hoping they've found a reliever they can trust at the back of their bullpen.</description>
+      <source url="https://www.nytimes.com/athletic/rss/mlb/nationals/">The Athletic</source>
+    </item>
+    <item>
+      <title>NFL Week 16 Power Rankings: You decide</title>
+      <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-16/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-16/</guid>
+      <pubDate>Tue, 22 Dec 2026 10:30:50 GMT</pubDate>
+      <description>The Athletic · Tue 5:30 AM</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
+    <item>
+      <title>How the Commanders’ Defense Crumbled Against the Falcons</title>
+      <link>https://www.washingtonsun.com/sports/commanders/commanders-defense-big-plays-falcons-loss</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/commanders-defense-big-plays-falcons-loss</guid>
+      <pubDate>Tue, 22 Dec 2026 10:25:00 GMT</pubDate>
+      <description>Washington Sun · Tue 5:25 AM — Facing Andy Dalton and a banged-up Atlanta offense, Washington gave up big plays when it mattered most.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
+    <item>
+      <title>Who are the 2026-27 NBA season’s most disappointing players so far?</title>
+      <link>https://www.nytimes.com/athletic/7880719/2026/12/22/nba-disappointments-knicks-bucks-punishment/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7880719/2026/12/22/nba-disappointments-knicks-bucks-punishment/</guid>
+      <pubDate>Tue, 22 Dec 2026 10:22:38 GMT</pubDate>
+      <description>The Athletic · Tue 5:22 AM — Among the highlights (or lowlights): the defending champions in New York and a Hornets duo that has yet to dial in.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
+    </item>
     <item>
       <title>NFL Week 16 power rankings: Lions, Seahawks, Panthers climb as we hand out holiday gifts</title>
       <link>https://www.nytimes.com/athletic/7881192/2026/12/22/nfl-power-rankings-week-16-lions-seahawks-panthers-holiday/</link>
