@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 23:38:14 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:59:15 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>Capitals shut out Maple Leafs, 3-0</title>
+      <link>https://www.washingtonsun.com/sports/capitals/capitals-shut-out-maple-leafs-3-0</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/capitals/capitals-shut-out-maple-leafs-3-0</guid>
+      <pubDate>Tue, 22 Dec 2026 00:38:54 GMT</pubDate>
+      <description>Washington Sun · Mon 7:38 PM — Logan Thompson made 24 saves for his third shutout of the season.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>NBA Power Rankings: Celtics are red-hot and No. 1; Lakers enter contenders tier</title>
       <link>https://www.nytimes.com/athletic/7880746/2026/12/21/nba-power-rankings-celtics-lakers-contenders/</link>
@@ -118,14 +126,6 @@
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/the-caps-lose-to-the-blues-5-2-for-second-straight-loss</guid>
       <pubDate>Sun, 20 Dec 2026 02:58:20 GMT</pubDate>
       <description>Washington Sun · Sat 9:58 PM — After five straight wins on the road, Washington has dropped consecutive games at home.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>Maryland Can't Keep Up With South Carolina in 75-66 Loss</title>
-      <link>https://www.washingtonsun.com/sports/maryland-cant-keep-up-with-south-carolina-in-75-66-loss</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/maryland-cant-keep-up-with-south-carolina-in-75-66-loss</guid>
-      <pubDate>Sat, 19 Dec 2026 21:48:08 GMT</pubDate>
-      <description>Washington Sun · Sat 4:48 PM — The Terps led for just 23 seconds against the Gamecocks in the Battle in Baltimore.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
