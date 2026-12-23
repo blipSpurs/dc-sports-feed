@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 20:42:24 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:40:05 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>Sidney Crosby leads NHL players in 2026 jersey sales, 3 Canadiens crack top 10</title>
+      <link>https://www.nytimes.com/athletic/7886528/2026/12/23/nhl-jersey-sales-2026-sidney-crosby-canadiens/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7886528/2026/12/23/nhl-jersey-sales-2026-sidney-crosby-canadiens/</guid>
+      <pubDate>Wed, 23 Dec 2026 21:17:51 GMT</pubDate>
+      <description>The Athletic · Wed 4:17 PM — The ranking features No. 1 picks in each of the top-six slots, and seven players who played at the 2026 Olympics.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
+    </item>
     <item>
       <title>NFL spread, straight-up picks: Bengals, Texans, Vikings top Week 16 confidence rankings</title>
       <link>https://www.nytimes.com/athletic/7885978/2026/12/23/nfl-spread-straight-up-picks-confidence-bengals-texans-vikings-week-16/</link>
