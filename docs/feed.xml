@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 02:51:43 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 03:51:33 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>Wizards Finish Strong in a 109-102 Win Over the Raptors</title>
+      <link>https://www.washingtonsun.com/sports/wizards/wizards-raptors-win</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/wizards/wizards-raptors-win</guid>
+      <pubDate>Wed, 23 Dec 2026 03:21:32 GMT</pubDate>
+      <description>Washington Sun · Tue 10:21 PM — Washington outscored Toronto 31-19 in the fourth quarter.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>NFL playoff scenarios: NFC North under the spotlight in Week 16, No. 1 seeds on the table</title>
       <link>https://www.nytimes.com/athletic/7883799/2026/12/22/nfl-playoff-clinching-scenarios-week-16/</link>
