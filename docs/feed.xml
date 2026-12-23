@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 01:00:19 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 02:00:44 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -118,30 +118,6 @@
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/baseball-lockout-mlb-1995</guid>
       <pubDate>Mon, 21 Dec 2026 10:15:00 GMT</pubDate>
       <description>Washington Sun · Mon 5:15 AM — Do the players and owners really not know when they’re winning? And will they come back before they’ve already lost?</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>A Horrid Loss to the Falcons Provided a Microcosm of the Commanders’ Season</title>
-      <link>https://www.washingtonsun.com/sports/commanders/commanders-season-over-falcons-loss-dan-quinn</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/commanders-season-over-falcons-loss-dan-quinn</guid>
-      <pubDate>Sun, 20 Dec 2026 23:56:18 GMT</pubDate>
-      <description>Washington Sun · Sun 6:56 PM — In the final moments of a 22-21 defeat, Washington put all of its worst attributes on display.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>After the Commanders' latest implosion, the status quo can't be OK</title>
-      <link>https://www.nytimes.com/athletic/7879158/2026/12/20/commanders-loss-falcons-dan-quinn/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7879158/2026/12/20/commanders-loss-falcons-dan-quinn/</guid>
-      <pubDate>Sun, 20 Dec 2026 23:40:56 GMT</pubDate>
-      <description>The Athletic · Sun 6:40 PM — Washington's collapse late against the Falcons was the latest unforgivable result for Dan Quinn's operation.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>Wizards Can't Climb Back in a 105-102 Loss to the Nets</title>
-      <link>https://www.washingtonsun.com/sports/wizards/wizards-nets-loss</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/wizards/wizards-nets-loss</guid>
-      <pubDate>Sun, 20 Dec 2026 23:22:37 GMT</pubDate>
-      <description>Washington Sun · Sun 6:22 PM — Washington's late rally wasn't enough on the road. The Wizards have lost four of their last five.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
