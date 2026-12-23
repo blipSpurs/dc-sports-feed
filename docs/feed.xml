@@ -5,9 +5,25 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 17:46:55 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:52:10 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>NFL spread, straight-up picks: Bengals, Texans, Vikings top Week 16 confidence rankings</title>
+      <link>https://www.nytimes.com/athletic/7885978/2026/12/23/nfl-spread-straight-up-picks-confidence-bengals-texans-vikings-week-16/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7885978/2026/12/23/nfl-spread-straight-up-picks-confidence-bengals-texans-vikings-week-16/</guid>
+      <pubDate>Wed, 23 Dec 2026 18:46:18 GMT</pubDate>
+      <description>The Athletic · Wed 1:46 PM — Nick Kostos ranks straight up and against the spread picks for every Week 16 NFL game.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
+    <item>
+      <title>MLB Tells Congress It Has Lost Money in Seven Straight Seasons</title>
+      <link>https://www.washingtonsun.com/sports/mlb-lockout-letter-to-congress</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/mlb-lockout-letter-to-congress</guid>
+      <pubDate>Wed, 23 Dec 2026 18:14:48 GMT</pubDate>
+      <description>Washington Sun · Wed 1:14 PM — In a 25-page letter to 12 lawmakers, commissioner Rob Manfred defended the league's push for a salary cap.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>Kyshawn George, Will Riley show they could help Team Canada in win over Raptors</title>
       <link>https://www.nytimes.com/athletic/7885332/2026/12/23/kyshawn-george-will-riley-show-they-could-help-team-canada-toronto-raptors/</link>
