@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 11:17:37 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:16:16 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>Kyshawn George, Will Riley show they could help Team Canada in win over Raptors</title>
+      <link>https://www.nytimes.com/athletic/7885332/2026/12/23/kyshawn-george-will-riley-show-they-could-help-team-canada-toronto-raptors/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7885332/2026/12/23/kyshawn-george-will-riley-show-they-could-help-team-canada-toronto-raptors/</guid>
+      <pubDate>Wed, 23 Dec 2026 11:17:05 GMT</pubDate>
+      <description>The Athletic · Wed 6:17 AM — George and Riley gave the Wizards the boost they needed to edge the Raptors on Tuesday.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
+    </item>
     <item>
       <title>MLS offseason team needs: What all 30 clubs must do before 2027 sprint season</title>
       <link>https://www.nytimes.com/athletic/7883540/2026/12/23/mls-offseason-team-needs-30-clubs-transfers-signings/</link>
@@ -42,8 +50,8 @@
     </item>
     <item>
       <title>For the Wizards, a Long Tunnel Meets a Bright Light</title>
-      <link>https://www.washingtonsun.com/sports/wizards/aj-dybantsa-wizards-fans</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/wizards/aj-dybantsa-wizards-fans</guid>
+      <link>https://www.washingtonsun.com/sports/wizards/aj-dybantsa-fans</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/wizards/aj-dybantsa-fans</guid>
       <pubDate>Wed, 23 Dec 2026 10:15:00 GMT</pubDate>
       <description>Washington Sun · Wed 5:15 AM — Peeking in on the AJ Dybantsa experience in Washington, two months in.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
@@ -158,14 +166,6 @@
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/all-dmv/all-dmv-high-school-basketball-players-dec-21</guid>
       <pubDate>Mon, 21 Dec 2026 10:20:00 GMT</pubDate>
       <description>Washington Sun · Mon 5:20 AM — This week’s standouts include a breakout star from Cardozo and a steady senior from Largo.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>Baseball Barely Survived Its Last True Stoppage, Yet Here We Go Again</title>
-      <link>https://www.washingtonsun.com/sports/baseball-lockout-mlb-1995</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/baseball-lockout-mlb-1995</guid>
-      <pubDate>Mon, 21 Dec 2026 10:15:00 GMT</pubDate>
-      <description>Washington Sun · Mon 5:15 AM — Do the players and owners really not know when they’re winning? And will they come back before they’ve already lost?</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
