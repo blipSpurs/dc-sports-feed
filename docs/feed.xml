@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 02:01:52 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 02:52:51 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -159,14 +159,6 @@
       <pubDate>Tue, 22 Dec 2026 10:02:21 GMT</pubDate>
       <description>The Athletic · Tue 5:02 AM — A live forecast of the Commanders’ playoff chances, updated after every game, plus a Playoff Assistant that can explain any scenario.</description>
       <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>Capitals shut out Maple Leafs, 3-0</title>
-      <link>https://www.washingtonsun.com/sports/capitals/capitals-shut-out-maple-leafs-3-0</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/capitals/capitals-shut-out-maple-leafs-3-0</guid>
-      <pubDate>Tue, 22 Dec 2026 00:38:54 GMT</pubDate>
-      <description>Washington Sun · Mon 7:38 PM — Logan Thompson made 24 saves for his third shutout of the season.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
 </rss>
