@@ -5,9 +5,33 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 09:23:11 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 10:22:44 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>Where Do the Commanders Go From Here?</title>
+      <link>https://www.washingtonsun.com/sports/commanders/commanders-vikings-bounce-back-playoffs</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/commanders-vikings-bounce-back-playoffs</guid>
+      <pubDate>Thu, 24 Dec 2026 10:20:00 GMT</pubDate>
+      <description>Washington Sun · Thu 5:20 AM — After a crushing loss to the Falcons, Washington appears hell-bent on salvaging what’s left of its season.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
+    <item>
+      <title>The 2026 MLB trivia extravaganza: Can you ace our challenging mega quiz?</title>
+      <link>https://www.nytimes.com/athletic/7886393/2026/12/24/baseball-trivia-quiz-2026/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7886393/2026/12/24/baseball-trivia-quiz-2026/</guid>
+      <pubDate>Thu, 24 Dec 2026 10:15:02 GMT</pubDate>
+      <description>The Athletic · Thu 5:15 AM — It’s the most wonderful time of the year: Our annual trivia quiz is back to test even the most diehard baseball fans.</description>
+      <source url="https://www.nytimes.com/athletic/rss/mlb/nationals/">The Athletic</source>
+    </item>
+    <item>
+      <title>‘Let Them Fight:’ A History of Presidents and Sports Labor Disputes</title>
+      <link>https://www.washingtonsun.com/sports/history-of-presidents-and-sports-labor-disputes</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/history-of-presidents-and-sports-labor-disputes</guid>
+      <pubDate>Thu, 24 Dec 2026 10:10:00 GMT</pubDate>
+      <description>Washington Sun · Thu 5:10 AM — As the baseball lockout gets going, the president has offered to get involved. Historically, that has produced mixed results.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>Meet Jacob Murrell, the young striker scoring for fun in Scotland and aiming for a USMNT call</title>
       <link>https://www.nytimes.com/athletic/7881007/2026/12/24/jacob-murrell-interview-falkirk/</link>
