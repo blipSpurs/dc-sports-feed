@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 19:45:13 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 20:42:04 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -135,14 +135,6 @@
       <pubDate>Wed, 23 Dec 2026 03:21:32 GMT</pubDate>
       <description>Washington Sun · Tue 10:21 PM — Washington outscored Toronto 31-19 in the fourth quarter.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>NFL playoff scenarios: NFC North under the spotlight in Week 16, No. 1 seeds on the table</title>
-      <link>https://www.nytimes.com/athletic/7883799/2026/12/22/nfl-playoff-clinching-scenarios-week-16/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7883799/2026/12/22/nfl-playoff-clinching-scenarios-week-16/</guid>
-      <pubDate>Tue, 22 Dec 2026 18:39:53 GMT</pubDate>
-      <description>The Athletic · Tue 1:39 PM — The Bears, Lions and Vikings can clinch their playoff spots this weekend, while the Bills and 49ers have a chance to wrap up the top seeds.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
     </item>
   </channel>
 </rss>
