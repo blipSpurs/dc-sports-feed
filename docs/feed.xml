@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 06:55:10 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 07:56:07 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -55,14 +55,6 @@
       <pubDate>Thu, 24 Dec 2026 10:10:00 GMT</pubDate>
       <description>Washington Sun · Thu 5:10 AM — As the baseball lockout gets going, the president has offered to get involved. Historically, that has produced mixed results.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>Meet Jacob Murrell, the young striker scoring for fun in Scotland and aiming for a USMNT call</title>
-      <link>https://www.nytimes.com/athletic/7881007/2026/12/24/jacob-murrell-interview-falkirk/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7881007/2026/12/24/jacob-murrell-interview-falkirk/</guid>
-      <pubDate>Thu, 24 Dec 2026 05:09:44 GMT</pubDate>
-      <description>The Athletic · Thu 12:09 AM — The 22-year-old was named the best high school player in the U.S. in 2022. After 'rotting' at D.C. United, he is thriving in Scotland</description>
-      <source url="https://www.nytimes.com/athletic/rss/football/dcunited/">The Athletic</source>
     </item>
   </channel>
 </rss>
