@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 12:05:19 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:51:16 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -39,30 +39,6 @@
       <pubDate>Fri, 25 Dec 2026 10:01:53 GMT</pubDate>
       <description>The Athletic · Fri 5:01 AM — A live forecast of the Commanders’ playoff chances, updated after every game, plus a Playoff Assistant that can explain any scenario.</description>
       <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>NFL Week 16 ATS picks highlight the Giants in Detroit, plus a money-line parlay</title>
-      <link>https://www.nytimes.com/athletic/7884343/2026/12/24/nfl-week-16-predictions-betting-picks/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7884343/2026/12/24/nfl-week-16-predictions-betting-picks/</guid>
-      <pubDate>Thu, 24 Dec 2026 10:30:57 GMT</pubDate>
-      <description>The Athletic · Thu 5:30 AM — We'll take two of the three underdogs on Christmas Day, the Niners over the Chiefs and Tommy DeVito's Pats to keep rolling.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>Where Do the Commanders Go From Here?</title>
-      <link>https://www.washingtonsun.com/sports/commanders/commanders-vikings-bounce-back-playoffs</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/commanders-vikings-bounce-back-playoffs</guid>
-      <pubDate>Thu, 24 Dec 2026 10:20:00 GMT</pubDate>
-      <description>Washington Sun · Thu 5:20 AM — After a crushing loss to the Falcons, Washington appears hell-bent on salvaging what’s left of its season.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>‘Let Them Fight:’ A History of Presidents and Sports Labor Disputes</title>
-      <link>https://www.washingtonsun.com/sports/history-of-presidents-and-sports-labor-disputes</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/history-of-presidents-and-sports-labor-disputes</guid>
-      <pubDate>Thu, 24 Dec 2026 10:10:00 GMT</pubDate>
-      <description>Washington Sun · Thu 5:10 AM — As the baseball lockout gets going, the president has offered to get involved. Historically, that has produced mixed results.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
 </rss>
