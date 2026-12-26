@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 09:38:47 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 10:37:07 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>As frustration mounts for Jayden Daniels, the Commanders face difficult offensive questions</title>
+      <link>https://www.nytimes.com/athletic/7887670/2026/12/26/jayden-daniels-commanders-offense-fit-david-blough/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7887670/2026/12/26/jayden-daniels-commanders-offense-fit-david-blough/</guid>
+      <pubDate>Sat, 26 Dec 2026 10:30:04 GMT</pubDate>
+      <description>The Athletic · Sat 5:30 AM — With three weeks left, the Commanders could end this season without a clear vision of their offensive future.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
     <item>
       <title>Golf carts, Can-Ams, cows and grills: The exotic (and expensive) gifts QBs give their linemen</title>
       <link>https://www.nytimes.com/athletic/7887922/2026/12/25/nfl-christmas-gifts-quarterbacks-offensive-line/</link>
