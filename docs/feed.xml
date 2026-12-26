@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 04:47:52 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:42:02 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -63,14 +63,6 @@
       <pubDate>Thu, 24 Dec 2026 05:09:44 GMT</pubDate>
       <description>The Athletic · Thu 12:09 AM — The 22-year-old was named the best high school player in the U.S. in 2022. After 'rotting' at D.C. United, he is thriving in Scotland</description>
       <source url="https://www.nytimes.com/athletic/rss/football/dcunited/">The Athletic</source>
-    </item>
-    <item>
-      <title>The Wizards Fall to the Cavaliers, 125-112</title>
-      <link>https://www.washingtonsun.com/sports/the-wizards-fall-to-the-cavaliers-125-112</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/the-wizards-fall-to-the-cavaliers-125-112</guid>
-      <pubDate>Thu, 24 Dec 2026 03:07:25 GMT</pubDate>
-      <description>Washington Sun · Wed 10:07 PM — Washington sank to 1-4 without star Anthony Davis, who sat out with back soreness.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
 </rss>
