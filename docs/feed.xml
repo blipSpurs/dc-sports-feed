@@ -5,9 +5,25 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 13:47:07 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 14:36:53 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>AJ Dybantsa Matched His Career-High With 25 Points in Win Over Blazers</title>
+      <link>https://www.washingtonsun.com/sports/wizards/wizards-blazers-dec-26</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/wizards/wizards-blazers-dec-26</guid>
+      <pubDate>Sun, 27 Dec 2026 14:32:57 GMT</pubDate>
+      <description>Washington Sun · Sun 9:32 AM — Dybantsa and Will Riley led the way in Washington's 123-113 victory, as Anthony Davis and Kyshawn George missed the game due to injuries.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
+    <item>
+      <title>Alex Tuch's Hat Trick Leads the Caps to a 6-4 Win over Columbus</title>
+      <link>https://www.washingtonsun.com/sports/capitals/capitals-blue-jackets-dec-26</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/capitals/capitals-blue-jackets-dec-26</guid>
+      <pubDate>Sun, 27 Dec 2026 14:11:20 GMT</pubDate>
+      <description>Washington Sun · Sun 9:11 AM — Tuch has proven to be a valuable addition for Washington, which earned its seventh win in nine games.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>Commanders star rookie Sonny Styles is largely why Washington won't go away</title>
       <link>https://www.nytimes.com/athletic/7890533/2026/12/27/commanders-sonny-styles-win-defense-vikings/</link>
@@ -17,11 +33,11 @@
       <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
     </item>
     <item>
-      <title>The Commanders Keep Fighting With a 17-10 Win Over the Vikings</title>
+      <title>The Commanders Stay Alive With an Upset Win Over the Vikings</title>
       <link>https://www.washingtonsun.com/sports/commanders/commanders-vikings-win-playoffs</link>
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/commanders-vikings-win-playoffs</guid>
       <pubDate>Sun, 27 Dec 2026 04:38:32 GMT</pubDate>
-      <description>Washington Sun · Sat 11:38 PM — Washington kept its playoff hopes alive with an upset win on the road.</description>
+      <description>Washington Sun · Sat 11:38 PM — Washington used its ground game and an imposing defense to beat Minnesota on the road, 17-10, and keep its long-shot playoff hopes alive.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
     <item>
