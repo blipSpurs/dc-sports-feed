@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 00:01:56 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:58:23 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>Deni Avdija became a star in Portland. We're still debating why it didn't happen in D.C.</title>
+      <link>https://www.nytimes.com/athletic/7889393/2026/12/26/deni-avdija-trail-blazers-star-nba/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7889393/2026/12/26/deni-avdija-trail-blazers-star-nba/</guid>
+      <pubDate>Sun, 27 Dec 2026 00:51:49 GMT</pubDate>
+      <description>The Athletic · Sat 7:51 PM — "This trade (was) meant to happen. I’m meant to be in Portland, and now I love it," Avdija said.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
+    </item>
     <item>
       <title>How to watch Commanders vs. Vikings: TV channel and streaming options for December 26</title>
       <link>https://www.nytimes.com/athletic/7889603/2026/12/26/commanders-vs-vikings-stream-how-to-watch-dec-26/</link>
