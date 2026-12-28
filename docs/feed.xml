@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 17:23:21 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 18:16:09 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>NBA Power Rankings: Sixers are contenders again as we reflect on 2026</title>
+      <link>https://www.nytimes.com/athletic/7894390/2026/12/28/nba-power-rankings-sixers-heat-celtics-warriors/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7894390/2026/12/28/nba-power-rankings-sixers-heat-celtics-warriors/</guid>
+      <pubDate>Mon, 28 Dec 2026 17:30:52 GMT</pubDate>
+      <description>The Athletic · Mon 12:30 PM — Let's put together an end-of-the-year time capsule, though some teams might not want to see what's in there.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
+    </item>
     <item>
       <title>MLB's Strange But True 2026: The wildest games of the year</title>
       <link>https://www.nytimes.com/athletic/7891334/2026/12/28/mlb-2026-season-greatest-games/</link>
