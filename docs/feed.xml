@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 01:05:10 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 02:09:04 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>The Wizards Lose to the Cavs on the Road, 123-104</title>
+      <link>https://www.washingtonsun.com/sports/wizards/wizards-cavaliers-dec-27</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/wizards/wizards-cavaliers-dec-27</guid>
+      <pubDate>Mon, 28 Dec 2026 01:48:04 GMT</pubDate>
+      <description>Washington Sun · Sun 8:48 PM — Trae Young led Washington with 24 points and 13 assists.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>Maryland Quarterback Malik Washington Is Planning to Transfer</title>
       <link>https://www.washingtonsun.com/sports/colleges/malik-washington-maryland-transfer</link>
