@@ -5,9 +5,33 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 10:00:07 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 10:55:13 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>Which NHL defensemen do coaches trust most and least? Breaking down all 32 teams</title>
+      <link>https://www.nytimes.com/athletic/7884692/2026/12/28/nhl-most-least-trusted-defensemen/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7884692/2026/12/28/nhl-most-least-trusted-defensemen/</guid>
+      <pubDate>Mon, 28 Dec 2026 10:38:18 GMT</pubDate>
+      <description>The Athletic · Mon 5:38 AM — We’re looking at every NHL defenseman’s five-on-five matchups and putting them into percentiles to see who has the toughest assignments.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nhl/capitals/">The Athletic</source>
+    </item>
+    <item>
+      <title>NBA trade deadline: What all 30 teams need most, from help for Steph Curry to a Clippers rebuild</title>
+      <link>https://www.nytimes.com/athletic/7885965/2026/12/28/nba-trade-deadline-needs-2026-27/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7885965/2026/12/28/nba-trade-deadline-needs-2026-27/</guid>
+      <pubDate>Mon, 28 Dec 2026 10:28:55 GMT</pubDate>
+      <description>The Athletic · Mon 5:28 AM — As you canvass the NBA landscape ahead of Feb. 11, a few common themes emerge.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
+    </item>
+    <item>
+      <title>From Australia to the NBA: Inside Adam Caporn’s Coaching Journey</title>
+      <link>https://www.washingtonsun.com/sports/wizards/adam-caporn-australia-wizards-coach</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/wizards/adam-caporn-australia-wizards-coach</guid>
+      <pubDate>Mon, 28 Dec 2026 10:15:00 GMT</pubDate>
+      <description>Washington Sun · Mon 5:15 AM — People who have worked closely with the Wizards’ interim coach believe he has some preternatural insight into the game.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>The Wizards Lose to the Cavs on the Road, 123-104</title>
       <link>https://www.washingtonsun.com/sports/wizards/wizards-cavaliers-dec-27</link>
