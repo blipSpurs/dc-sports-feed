@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 11:50:18 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 12:57:55 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -118,14 +118,6 @@
       <guid isPermaLink="true">https://www.nytimes.com/athletic/7889603/2026/12/26/commanders-vs-vikings-stream-how-to-watch-dec-26/</guid>
       <pubDate>Sat, 26 Dec 2026 18:30:11 GMT</pubDate>
       <description>The Athletic · Sat 1:30 PM — Find out how to watch the Washington Commanders play the Minnesota Vikings, with time, TV channel and streaming information.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>As frustration mounts for Jayden Daniels, the Commanders face difficult offensive questions</title>
-      <link>https://www.nytimes.com/athletic/7887670/2026/12/26/jayden-daniels-commanders-offense-fit-david-blough/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7887670/2026/12/26/jayden-daniels-commanders-offense-fit-david-blough/</guid>
-      <pubDate>Sat, 26 Dec 2026 10:30:04 GMT</pubDate>
-      <description>The Athletic · Sat 5:30 AM — With three weeks left, the Commanders could end this season without a clear vision of their offensive future.</description>
       <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
     </item>
   </channel>
