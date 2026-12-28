@@ -5,9 +5,25 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 10:55:13 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 11:50:18 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>MLB's Strange But True 2026: The wildest games of the year</title>
+      <link>https://www.nytimes.com/athletic/7891334/2026/12/28/mlb-2026-season-greatest-games/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7891334/2026/12/28/mlb-2026-season-greatest-games/</guid>
+      <pubDate>Mon, 28 Dec 2026 11:30:55 GMT</pubDate>
+      <description>The Athletic · Mon 6:30 AM — Here they come, the Strange But True Games of 2026, including some postseason classics and a minor-league detour to cap things off.</description>
+      <source url="https://www.nytimes.com/athletic/rss/mlb/nationals/">The Athletic</source>
+    </item>
+    <item>
+      <title>How can the Washington Commanders win the NFC East? Here's what they need to happen</title>
+      <link>https://www.nytimes.com/athletic/7892535/2026/12/28/commanders-playoff-path-nfc-east-scenarios/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7892535/2026/12/28/commanders-playoff-path-nfc-east-scenarios/</guid>
+      <pubDate>Mon, 28 Dec 2026 11:00:48 GMT</pubDate>
+      <description>The Athletic · Mon 6:00 AM — The unpredictable Commanders will have an eye on the Giants-Lions game Monday night.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
     <item>
       <title>Which NHL defensemen do coaches trust most and least? Breaking down all 32 teams</title>
       <link>https://www.nytimes.com/athletic/7884692/2026/12/28/nhl-most-least-trusted-defensemen/</link>
