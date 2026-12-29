@@ -5,9 +5,49 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 12:19:53 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 20:24:41 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>Warriors-Wizards trade grades: Draymond Green era ends, Anthony Davis’ begins</title>
+      <link>https://www.nytimes.com/athletic/7896588/2026/12/29/anthony-davis-trade-grades-warriors-draymond-green/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7896588/2026/12/29/anthony-davis-trade-grades-warriors-draymond-green/</guid>
+      <pubDate>Tue, 29 Dec 2026 19:24:26 GMT</pubDate>
+      <description>The Athletic · Tue 2:24 PM — Golden State sends a mainstay east to try to keep its contention window open. Will it work? Is it worth it?</description>
+      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
+    </item>
+    <item>
+      <title>The Wizards Reportedly Trade Anthony Davis to the Warriors in Blockbuster Deal</title>
+      <link>https://www.washingtonsun.com/sports/wizards-trade-anthony-davis-to-warriors</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/wizards-trade-anthony-davis-to-warriors</guid>
+      <pubDate>Tue, 29 Dec 2026 19:05:04 GMT</pubDate>
+      <description>Washington Sun · Tue 2:05 PM — Washington is set to receive Draymond Green, Kristaps Porzingis, Moses Moody and a 2032 first-round pick in the trade.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
+    <item>
+      <title>Wizards trade Anthony Davis to Warriors for package that includes Draymond Green: Sources</title>
+      <link>https://www.nytimes.com/athletic/7896223/2026/12/29/anthony-davis-draymond-green-traded-warriors-wizards-blockbuster/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7896223/2026/12/29/anthony-davis-draymond-green-traded-warriors-wizards-blockbuster/</guid>
+      <pubDate>Tue, 29 Dec 2026 18:40:20 GMT</pubDate>
+      <description>The Athletic · Tue 1:40 PM — The Warriors expect to sign Davis to a contract extension at some point, team sources told The Athletic.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
+    </item>
+    <item>
+      <title>What Has to Happen for the Commanders to Make the Playoffs</title>
+      <link>https://www.washingtonsun.com/sports/commanders/how-commanders-make-playoffs</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/how-commanders-make-playoffs</guid>
+      <pubDate>Tue, 29 Dec 2026 17:16:16 GMT</pubDate>
+      <description>Washington Sun · Tue 12:16 PM — Washington is one game behind the Giants in the NFC East, with two games to go.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
+    <item>
+      <title>NFL Week 17 Power Rankings: You decide</title>
+      <link>https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-17/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/interactive/nfl-power-rankings-weekly-you-decide/week-17/</guid>
+      <pubDate>Tue, 29 Dec 2026 15:33:29 GMT</pubDate>
+      <description>The Athletic · Tue 10:33 AM</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
     <item>
       <title>NFL Week 17 power rankings: A new No. 1 as Jets soar and we pick an MVP for each team</title>
       <link>https://www.nytimes.com/athletic/7894525/2026/12/29/nfl-week-17-power-rankings-standings-playoffs/</link>
@@ -57,14 +97,6 @@
       <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
     </item>
     <item>
-      <title>MLB's Strange But True 2026: The wildest games of the year</title>
-      <link>https://www.nytimes.com/athletic/7891334/2026/12/28/mlb-2026-season-greatest-games/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7891334/2026/12/28/mlb-2026-season-greatest-games/</guid>
-      <pubDate>Mon, 28 Dec 2026 11:30:55 GMT</pubDate>
-      <description>The Athletic · Mon 6:30 AM — Here they come, the Strange But True Games of 2026, including some postseason classics and a minor-league detour to cap things off.</description>
-      <source url="https://www.nytimes.com/athletic/rss/mlb/nationals/">The Athletic</source>
-    </item>
-    <item>
       <title>How can the Washington Commanders win the NFC East? Here's what they need to happen</title>
       <link>https://www.nytimes.com/athletic/7892535/2026/12/28/commanders-playoff-path-nfc-east-scenarios/</link>
       <guid isPermaLink="true">https://www.nytimes.com/athletic/7892535/2026/12/28/commanders-playoff-path-nfc-east-scenarios/</guid>
@@ -111,30 +143,6 @@
       <pubDate>Sun, 27 Dec 2026 20:03:21 GMT</pubDate>
       <description>Washington Sun · Sun 3:03 PM — The sophomore informed the Terrapins’ new coaching staff that he will enter the transfer portal, according to multiple reports.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>AJ Dybantsa Matched His Career-High With 25 Points in Win Over Blazers</title>
-      <link>https://www.washingtonsun.com/sports/wizards/wizards-blazers-dec-26</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/wizards/wizards-blazers-dec-26</guid>
-      <pubDate>Sun, 27 Dec 2026 14:32:57 GMT</pubDate>
-      <description>Washington Sun · Sun 9:32 AM — Dybantsa and Will Riley led the way in Washington's 123-113 victory, as Anthony Davis and Kyshawn George missed the game due to injuries.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>Alex Tuch's Hat Trick Leads the Caps to a 6-4 Win over Columbus</title>
-      <link>https://www.washingtonsun.com/sports/capitals/capitals-blue-jackets-dec-26</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/capitals/capitals-blue-jackets-dec-26</guid>
-      <pubDate>Sun, 27 Dec 2026 14:11:20 GMT</pubDate>
-      <description>Washington Sun · Sun 9:11 AM — Tuch has proven to be a valuable addition for Washington, which earned its seventh win in nine games.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>Commanders star rookie Sonny Styles is largely why Washington won't go away</title>
-      <link>https://www.nytimes.com/athletic/7890533/2026/12/27/commanders-sonny-styles-win-defense-vikings/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7890533/2026/12/27/commanders-sonny-styles-win-defense-vikings/</guid>
-      <pubDate>Sun, 27 Dec 2026 11:15:43 GMT</pubDate>
-      <description>The Athletic · Sun 6:15 AM — Styles again showed his knack for making the right reads and impactful plays in the biggest moments in Saturday's win over the Vikings.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
     </item>
   </channel>
 </rss>
