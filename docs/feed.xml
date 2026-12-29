@@ -5,9 +5,33 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 03:57:55 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:19:53 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>NFL Week 17 power rankings: A new No. 1 as Jets soar and we pick an MVP for each team</title>
+      <link>https://www.nytimes.com/athletic/7894525/2026/12/29/nfl-week-17-power-rankings-standings-playoffs/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7894525/2026/12/29/nfl-week-17-power-rankings-standings-playoffs/</guid>
+      <pubDate>Tue, 29 Dec 2026 10:15:45 GMT</pubDate>
+      <description>The Athletic · Tue 5:15 AM — The power rankings have a new No. 1 team, the red-hot Jets are on the rise and we pick an MVP for every team.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
+    <item>
+      <title>Washington Commanders 2026 NFL Playoff Simulator</title>
+      <link>https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/washington-commanders-season-projections/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/washington-commanders-season-projections/</guid>
+      <pubDate>Tue, 29 Dec 2026 10:01:52 GMT</pubDate>
+      <description>The Athletic · Tue 5:01 AM — A live forecast of the Commanders’ playoff chances, updated after every game, plus a Playoff Assistant that can explain any scenario.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
+    <item>
+      <title>Welcome to D.C., Sports Fans: A Look at the Local Pro Teams</title>
+      <link>https://www.washingtonsun.com/welcome-to-washington/welcome-to-d-c-sports-fans-a-look-at-the-local-pro-teams</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/welcome-to-washington/welcome-to-d-c-sports-fans-a-look-at-the-local-pro-teams</guid>
+      <pubDate>Tue, 29 Dec 2026 10:00:00 GMT</pubDate>
+      <description>Washington Sun · Tue 5:00 AM — For generations, non-natives arriving in Washington have been bringing their own sports allegiances with them — a phenomenon that manifests most vividly (and awkwardly) when, say, a Celtics-Wizards game at Capital One Arena or a Cubs-Nationals game at Nats Park feels like a road game. It hasn’t helped matters that Washington’s teams have not exactly bathed themselves in glory, historically speaking. But there has never been a better time to be a D.C.-area sports fan than right now. Not only…</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>Commanders to sign veteran WR Jauan Jennings to practice squad: Source</title>
       <link>https://www.nytimes.com/athletic/7894680/2026/12/28/commanders-jauan-jennings-practice-squad/</link>
@@ -110,22 +134,6 @@
       <guid isPermaLink="true">https://www.nytimes.com/athletic/7890533/2026/12/27/commanders-sonny-styles-win-defense-vikings/</guid>
       <pubDate>Sun, 27 Dec 2026 11:15:43 GMT</pubDate>
       <description>The Athletic · Sun 6:15 AM — Styles again showed his knack for making the right reads and impactful plays in the biggest moments in Saturday's win over the Vikings.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>The Commanders Stay Alive With an Upset Win Over the Vikings</title>
-      <link>https://www.washingtonsun.com/sports/commanders/commanders-vikings-win-playoffs</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/commanders-vikings-win-playoffs</guid>
-      <pubDate>Sun, 27 Dec 2026 04:38:32 GMT</pubDate>
-      <description>Washington Sun · Sat 11:38 PM — Washington used its ground game and an imposing defense to beat Minnesota on the road, 17-10, and keep its long-shot playoff hopes alive.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>Commanders topple Vikings to stay alive in NFC East, keep Minnesota from clinching playoff bid</title>
-      <link>https://www.nytimes.com/athletic/7890182/2026/12/26/vikings-commanders-nfl-saturday-score-result-takeaways-playoffs/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7890182/2026/12/26/vikings-commanders-nfl-saturday-score-result-takeaways-playoffs/</guid>
-      <pubDate>Sun, 27 Dec 2026 04:08:00 GMT</pubDate>
-      <description>The Athletic · Sat 11:08 PM — The Commanders scored 17 unanswered points against one of the NFL’s top defenses in a must-win game to remain alive in the playoff race.</description>
       <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
     </item>
   </channel>
