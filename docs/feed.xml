@@ -5,9 +5,33 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 17:48:14 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 22:25:22 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>NFL spread, straight-up picks: 49ers, Bills, Bengals top Week 17 confidence rankings</title>
+      <link>https://www.nytimes.com/athletic/7898648/2026/12/30/nfl-spread-straight-up-picks-confidence-49ers-bills-bengals-week-17/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7898648/2026/12/30/nfl-spread-straight-up-picks-confidence-49ers-bills-bengals-week-17/</guid>
+      <pubDate>Wed, 30 Dec 2026 19:52:52 GMT</pubDate>
+      <description>The Athletic · Wed 2:52 PM — Nick Kostos ranks straight up and against the spread picks for every Week 17 NFL game.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
+    <item>
+      <title>Trump Golfs as World Leaders Seethe</title>
+      <link>https://www.washingtonsun.com/whitehouse/trump-golfs-florida-cuba-strikes-criticism</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/whitehouse/trump-golfs-florida-cuba-strikes-criticism</guid>
+      <pubDate>Wed, 30 Dec 2026 19:35:30 GMT</pubDate>
+      <description>Washington Sun · Wed 2:35 PM — The president has spent significant time this week at his Florida club.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
+    <item>
+      <title>Where could Draymond Green go next? Celtics, 76ers, Lakers, Wizards or somewhere else?</title>
+      <link>https://www.nytimes.com/athletic/7898613/2026/12/30/draymond-green-trade-destinations-wizards-76ers-lakers-celtics/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7898613/2026/12/30/draymond-green-trade-destinations-wizards-76ers-lakers-celtics/</guid>
+      <pubDate>Wed, 30 Dec 2026 17:59:35 GMT</pubDate>
+      <description>The Athletic · Wed 12:59 PM — If Draymond Green doesn't stay with the Wizards, where could he go? Perhaps a partnership with longtime friend LeBron James awaits.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
+    </item>
     <item>
       <title>What’s Next for the Wizards After the Anthony Davis Trade?</title>
       <link>https://www.washingtonsun.com/sports/wizards/wizards-anthony-davis-trade-whats-next</link>
@@ -175,30 +199,6 @@
       <pubDate>Tue, 29 Dec 2026 10:00:00 GMT</pubDate>
       <description>Washington Sun · Tue 5:00 AM — For generations, non-natives arriving in Washington have been bringing their own sports allegiances with them — a phenomenon that manifests most vividly (and awkwardly) when, say, a Celtics-Wizards game at Capital One Arena or a Cubs-Nationals game at Nats Park feels like a road game. It hasn’t helped matters that Washington’s teams have not exactly bathed themselves in glory, historically speaking. But there has never been a better time to be a D.C.-area sports fan than right now. Not only…</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>Commanders to sign veteran WR Jauan Jennings to practice squad: Source</title>
-      <link>https://www.nytimes.com/athletic/7894680/2026/12/28/commanders-jauan-jennings-practice-squad/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7894680/2026/12/28/commanders-jauan-jennings-practice-squad/</guid>
-      <pubDate>Mon, 28 Dec 2026 19:25:45 GMT</pubDate>
-      <description>The Athletic · Mon 2:25 PM — The Commanders are bringing in another proven veteran to bolster their injury-depleted receiving corps.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>The Commanders Are Adding Yet Another Former 49ers Receiver</title>
-      <link>https://www.washingtonsun.com/sports/commanders/jauan-jennings-commanders-practice-squad</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/jauan-jennings-commanders-practice-squad</guid>
-      <pubDate>Mon, 28 Dec 2026 18:59:55 GMT</pubDate>
-      <description>Washington Sun · Mon 1:59 PM — Washington is planning to sign Jauan Jennings to its practice squad as it continues to look to reinforce its receiving corps.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>NBA Power Rankings: Sixers are contenders again as we reflect on 2026</title>
-      <link>https://www.nytimes.com/athletic/7894390/2026/12/28/nba-power-rankings-sixers-heat-celtics-warriors/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7894390/2026/12/28/nba-power-rankings-sixers-heat-celtics-warriors/</guid>
-      <pubDate>Mon, 28 Dec 2026 17:30:52 GMT</pubDate>
-      <description>The Athletic · Mon 12:30 PM — Let's put together an end-of-the-year time capsule, though some teams might not want to see what's in there.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
     </item>
   </channel>
 </rss>
