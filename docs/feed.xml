@@ -5,9 +5,25 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 01:32:14 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:33:02 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>LeBron James says Draymond Green would be 'an asset to any team' trying to win a title</title>
+      <link>https://www.nytimes.com/athletic/7897829/2026/12/30/lebron-james-draymond-green-trade-buyout-76ers-reaction/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7897829/2026/12/30/lebron-james-draymond-green-trade-buyout-76ers-reaction/</guid>
+      <pubDate>Wed, 30 Dec 2026 06:44:43 GMT</pubDate>
+      <description>The Athletic · Wed 1:44 AM — "We’ll see what happens, but he could be an asset to any team that is trying to win a championship," James said.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
+    </item>
+    <item>
+      <title>Paul Pierce gets last laugh with Draymond Green after Anthony Davis trade</title>
+      <link>https://www.nytimes.com/athletic/7897421/2026/12/29/paul-pierce-draymond-green-warriors-celtics-anthony-davis-trade-farewell-tour/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7897421/2026/12/29/paul-pierce-draymond-green-warriors-celtics-anthony-davis-trade-farewell-tour/</guid>
+      <pubDate>Wed, 30 Dec 2026 01:34:28 GMT</pubDate>
+      <description>The Athletic · Tue 8:34 PM — Between Green and Pierce, the latter got the last laugh by referencing a viral moment from a 2017 Clippers-Warriors game.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
+    </item>
     <item>
       <title>Trump Will Sign the College Sports Bill Into Law Next Week</title>
       <link>https://www.washingtonsun.com/whitehouse/trump-will-sign-college-sports-bill-white-house-monday</link>
@@ -150,14 +166,6 @@
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/wizards/adam-caporn-australia-wizards-coach</guid>
       <pubDate>Mon, 28 Dec 2026 10:15:00 GMT</pubDate>
       <description>Washington Sun · Mon 5:15 AM — People who have worked closely with the Wizards’ interim coach believe he has some preternatural insight into the game.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>The Wizards Lose to the Cavs on the Road, 123-104</title>
-      <link>https://www.washingtonsun.com/sports/wizards/wizards-cavaliers-dec-27</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/wizards/wizards-cavaliers-dec-27</guid>
-      <pubDate>Mon, 28 Dec 2026 01:48:04 GMT</pubDate>
-      <description>Washington Sun · Sun 8:48 PM — Trae Young led Washington with 24 points and 13 assists.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
