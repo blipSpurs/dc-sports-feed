@@ -5,9 +5,33 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 20:24:41 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 01:32:14 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>Trump Will Sign the College Sports Bill Into Law Next Week</title>
+      <link>https://www.washingtonsun.com/whitehouse/trump-will-sign-college-sports-bill-white-house-monday</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/whitehouse/trump-will-sign-college-sports-bill-white-house-monday</guid>
+      <pubDate>Tue, 29 Dec 2026 23:03:10 GMT</pubDate>
+      <description>Washington Sun · Tue 6:03 PM — The president will sign the Protect College Sports Act on Jan. 4.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
+    <item>
+      <title>After trading Anthony Davis, Wizards now must find out who and what they really are</title>
+      <link>https://www.nytimes.com/athletic/7896677/2026/12/29/wizards-anthony-davis-trade-young-players-core/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7896677/2026/12/29/wizards-anthony-davis-trade-young-players-core/</guid>
+      <pubDate>Tue, 29 Dec 2026 22:01:54 GMT</pubDate>
+      <description>The Athletic · Tue 5:01 PM — It's time to take the training wheels off. Let's see what these young Wizards can do on their own, for better or worse.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
+    </item>
+    <item>
+      <title>The Capitals Finally Have a Healthy Defense</title>
+      <link>https://www.washingtonsun.com/sports/the-capitals-finally-have-a-healthy-defense</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/the-capitals-finally-have-a-healthy-defense</guid>
+      <pubDate>Tue, 29 Dec 2026 21:57:00 GMT</pubDate>
+      <description>Washington Sun · Tue 4:57 PM — After months of shuffling, Washington now has a chance to figure out how its top six defensemen fit together.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
     <item>
       <title>Warriors-Wizards trade grades: Draymond Green era ends, Anthony Davis’ begins</title>
       <link>https://www.nytimes.com/athletic/7896588/2026/12/29/anthony-davis-trade-grades-warriors-draymond-green/</link>
@@ -17,11 +41,11 @@
       <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
     </item>
     <item>
-      <title>The Wizards Reportedly Trade Anthony Davis to the Warriors in Blockbuster Deal</title>
+      <title>The Wizards Trade Anthony Davis to the Warriors in Blockbuster Deal</title>
       <link>https://www.washingtonsun.com/sports/wizards-trade-anthony-davis-to-warriors</link>
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/wizards-trade-anthony-davis-to-warriors</guid>
       <pubDate>Tue, 29 Dec 2026 19:05:04 GMT</pubDate>
-      <description>Washington Sun · Tue 2:05 PM — Washington is set to receive Draymond Green, Kristaps Porzingis, Moses Moody and a 2032 first-round pick in the trade.</description>
+      <description>Washington Sun · Tue 2:05 PM — Washington will receive Draymond Green, Kristaps Porziņģis, Moses Moody and a 2032 first-round pick in the trade.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
     <item>
@@ -134,14 +158,6 @@
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/wizards/wizards-cavaliers-dec-27</guid>
       <pubDate>Mon, 28 Dec 2026 01:48:04 GMT</pubDate>
       <description>Washington Sun · Sun 8:48 PM — Trae Young led Washington with 24 points and 13 assists.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>Maryland Quarterback Malik Washington Is Planning to Transfer</title>
-      <link>https://www.washingtonsun.com/sports/colleges/malik-washington-maryland-transfer</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/colleges/malik-washington-maryland-transfer</guid>
-      <pubDate>Sun, 27 Dec 2026 20:03:21 GMT</pubDate>
-      <description>Washington Sun · Sun 3:03 PM — The sophomore informed the Terrapins’ new coaching staff that he will enter the transfer portal, according to multiple reports.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
