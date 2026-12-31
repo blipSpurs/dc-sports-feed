@@ -5,9 +5,25 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 18:09:57 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 23:51:52 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>The Caps Beat the Blue Jackets, 8-3, For Fifth Straight Win</title>
+      <link>https://www.washingtonsun.com/sports/the-caps-beat-the-blue-jackets-8-3-for-fifth-straight-win</link>
+      <guid isPermaLink="true">https://www.washingtonsun.com/sports/the-caps-beat-the-blue-jackets-8-3-for-fifth-straight-win</guid>
+      <pubDate>Thu, 31 Dec 2026 22:12:45 GMT</pubDate>
+      <description>Washington Sun · Thu 5:12 PM — Aliaksei Protas and Dylan Strome both had two goals and an assist as Washington extended its road winning streak to eight games.</description>
+      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
+    </item>
+    <item>
+      <title>Wizards have so far been unable to expand Anthony Davis trade with Warriors</title>
+      <link>https://www.nytimes.com/athletic/7900797/2026/12/31/wizards-warriors-trade-draymond-green-anthony-davis-status/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7900797/2026/12/31/wizards-warriors-trade-draymond-green-anthony-davis-status/</guid>
+      <pubDate>Thu, 31 Dec 2026 20:58:13 GMT</pubDate>
+      <description>The Athletic · Thu 3:58 PM — Washington has attempted to expand the deal with the Warriors but have been unsuccessful so far.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
+    </item>
     <item>
       <title>Chuba Hubbard, Nick Bolton among notable 2027 NFL Pro Bowl snubs</title>
       <link>https://www.nytimes.com/athletic/7900605/2026/12/31/nfl-pro-bowl-snubs-chuba-hubbard-nick-bolton/</link>
@@ -198,38 +214,6 @@
       <guid isPermaLink="true">https://www.washingtonsun.com/sports/the-capitals-finally-have-a-healthy-defense</guid>
       <pubDate>Tue, 29 Dec 2026 21:57:00 GMT</pubDate>
       <description>Washington Sun · Tue 4:57 PM — After months of shuffling, Washington now has a chance to figure out how its top six defensemen fit together.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>Warriors-Wizards trade grades: Draymond Green era ends, Anthony Davis’ begins</title>
-      <link>https://www.nytimes.com/athletic/7896588/2026/12/29/anthony-davis-trade-grades-warriors-draymond-green/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7896588/2026/12/29/anthony-davis-trade-grades-warriors-draymond-green/</guid>
-      <pubDate>Tue, 29 Dec 2026 19:24:26 GMT</pubDate>
-      <description>The Athletic · Tue 2:24 PM — Golden State sends a mainstay east to try to keep its contention window open. Will it work? Is it worth it?</description>
-      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
-    </item>
-    <item>
-      <title>The Wizards Trade Anthony Davis to the Warriors in Blockbuster Deal</title>
-      <link>https://www.washingtonsun.com/sports/wizards-trade-anthony-davis-to-warriors</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/wizards-trade-anthony-davis-to-warriors</guid>
-      <pubDate>Tue, 29 Dec 2026 19:05:04 GMT</pubDate>
-      <description>Washington Sun · Tue 2:05 PM — Washington will receive Draymond Green, Kristaps Porziņģis, Moses Moody and a 2032 first-round pick in the trade.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>Wizards trade Anthony Davis to Warriors for package that includes Draymond Green: Sources</title>
-      <link>https://www.nytimes.com/athletic/7896223/2026/12/29/anthony-davis-draymond-green-traded-warriors-wizards-blockbuster/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7896223/2026/12/29/anthony-davis-draymond-green-traded-warriors-wizards-blockbuster/</guid>
-      <pubDate>Tue, 29 Dec 2026 18:40:20 GMT</pubDate>
-      <description>The Athletic · Tue 1:40 PM — The Warriors expect to sign Davis to a contract extension at some point, team sources told The Athletic.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
-    </item>
-    <item>
-      <title>What Has to Happen for the Commanders to Make the Playoffs</title>
-      <link>https://www.washingtonsun.com/sports/commanders/how-commanders-make-playoffs</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/commanders/how-commanders-make-playoffs</guid>
-      <pubDate>Tue, 29 Dec 2026 17:16:16 GMT</pubDate>
-      <description>Washington Sun · Tue 12:16 PM — Washington is one game behind the Giants in the NFC East, with two games to go.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
