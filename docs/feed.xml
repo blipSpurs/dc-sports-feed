@@ -5,9 +5,17 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 15:22:27 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:48:17 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>Warriors introduce Anthony Davis, who is expected to debut Saturday vs. Nets</title>
+      <link>https://www.nytimes.com/athletic/7902630/2027/01/01/warriors-anthony-davis-introduced-debut-nets-dunleavy/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7902630/2027/01/01/warriors-anthony-davis-introduced-debut-nets-dunleavy/</guid>
+      <pubDate>Fri, 01 Jan 2027 20:08:57 GMT</pubDate>
+      <description>The Athletic · Fri 3:08 PM — Davis, acquired for Draymond Green, Moses Moody and Kristaps Porziņģis, is expected to practice Friday.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
+    </item>
     <item>
       <title>Are these Dan Quinn's last days in Washington? It's not as cut-and-dried as it seems</title>
       <link>https://www.nytimes.com/athletic/7896142/2027/01/01/dan-quinn-washington-commanders-future-decision/</link>
@@ -111,54 +119,6 @@
       <pubDate>Wed, 30 Dec 2026 19:52:52 GMT</pubDate>
       <description>The Athletic · Wed 2:52 PM — Nick Kostos ranks straight up and against the spread picks for every Week 17 NFL game.</description>
       <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>Trump Golfs as World Leaders Seethe</title>
-      <link>https://www.washingtonsun.com/whitehouse/trump-golfs-florida-cuba-strikes-criticism</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/whitehouse/trump-golfs-florida-cuba-strikes-criticism</guid>
-      <pubDate>Wed, 30 Dec 2026 19:35:30 GMT</pubDate>
-      <description>Washington Sun · Wed 2:35 PM — The president has spent significant time this week at his Florida club.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>Where could Draymond Green go next? Celtics, 76ers, Lakers, Wizards or somewhere else?</title>
-      <link>https://www.nytimes.com/athletic/7898613/2026/12/30/draymond-green-trade-destinations-wizards-76ers-lakers-celtics/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7898613/2026/12/30/draymond-green-trade-destinations-wizards-76ers-lakers-celtics/</guid>
-      <pubDate>Wed, 30 Dec 2026 17:59:35 GMT</pubDate>
-      <description>The Athletic · Wed 12:59 PM — If Draymond Green doesn't stay with the Wizards, where could he go? Perhaps a partnership with longtime friend LeBron James awaits.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
-    </item>
-    <item>
-      <title>What’s Next for the Wizards After the Anthony Davis Trade?</title>
-      <link>https://www.washingtonsun.com/sports/wizards/wizards-anthony-davis-trade-whats-next</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/wizards/wizards-anthony-davis-trade-whats-next</guid>
-      <pubDate>Wed, 30 Dec 2026 17:30:25 GMT</pubDate>
-      <description>Washington Sun · Wed 12:30 PM — Several of Washington’s young players could benefit from more playing time, while a second trade might be coming.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>Wizards look to expand Anthony Davis trade, possibly reroute Draymond Green: Sources</title>
-      <link>https://www.nytimes.com/athletic/7898522/2026/12/30/anthony-davis-draymond-green-trade-wizards-warriors-expand/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7898522/2026/12/30/anthony-davis-draymond-green-trade-wizards-warriors-expand/</guid>
-      <pubDate>Wed, 30 Dec 2026 16:11:43 GMT</pubDate>
-      <description>The Athletic · Wed 11:11 AM — The Wizards' attempts to widen the Anthony Davis trade could result in Draymond Green being rerouted elsewhere.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
-    </item>
-    <item>
-      <title>Why Draymond Green (almost certainly) can't return to Warriors this season</title>
-      <link>https://www.nytimes.com/athletic/7898564/2026/12/30/draymond-green-warriors-trade-return-nba-cap-signing/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7898564/2026/12/30/draymond-green-warriors-trade-return-nba-cap-signing/</guid>
-      <pubDate>Wed, 30 Dec 2026 15:57:51 GMT</pubDate>
-      <description>The Athletic · Wed 10:57 AM — Even if Green is bought out by the Wizards or traded again, salary-cap restrictions make a reunion this season practically impossible.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
-    </item>
-    <item>
-      <title>Anthony Davis' agent says he thought trade to Warriors 'was done last year'</title>
-      <link>https://www.nytimes.com/athletic/7898526/2026/12/30/anthony-davis-trade-warriors-rich-paul-comments/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7898526/2026/12/30/anthony-davis-trade-warriors-rich-paul-comments/</guid>
-      <pubDate>Wed, 30 Dec 2026 15:30:20 GMT</pubDate>
-      <description>The Athletic · Wed 10:30 AM — Speaking on his "Game Over" podcast, Rich Paul suggested that a trade to bring Davis to Golden State was in the works last season.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
     </item>
   </channel>
 </rss>
