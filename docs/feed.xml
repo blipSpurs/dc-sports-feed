@@ -5,9 +5,25 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:36:33 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:22:27 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
+    <item>
+      <title>Are these Dan Quinn's last days in Washington? It's not as cut-and-dried as it seems</title>
+      <link>https://www.nytimes.com/athletic/7896142/2027/01/01/dan-quinn-washington-commanders-future-decision/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/7896142/2027/01/01/dan-quinn-washington-commanders-future-decision/</guid>
+      <pubDate>Fri, 01 Jan 2027 11:00:51 GMT</pubDate>
+      <description>The Athletic · Fri 6:00 AM — Quinn's team, warts and all, is still in the fight and still has a chance.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
+    <item>
+      <title>Washington Commanders 2026 NFL Playoff Simulator</title>
+      <link>https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/washington-commanders-season-projections/</link>
+      <guid isPermaLink="true">https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/washington-commanders-season-projections/</guid>
+      <pubDate>Fri, 01 Jan 2027 10:01:45 GMT</pubDate>
+      <description>The Athletic · Fri 5:01 AM — A live forecast of the Commanders’ playoff chances, updated after every game, plus a Playoff Assistant that can explain any scenario.</description>
+      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
+    </item>
     <item>
       <title>The Caps Beat the Blue Jackets, 8-3, For Fifth Straight Win</title>
       <link>https://www.washingtonsun.com/sports/the-caps-beat-the-blue-jackets-8-3-for-fifth-straight-win</link>
@@ -142,46 +158,6 @@
       <guid isPermaLink="true">https://www.nytimes.com/athletic/7898526/2026/12/30/anthony-davis-trade-warriors-rich-paul-comments/</guid>
       <pubDate>Wed, 30 Dec 2026 15:30:20 GMT</pubDate>
       <description>The Athletic · Wed 10:30 AM — Speaking on his "Game Over" podcast, Rich Paul suggested that a trade to bring Davis to Golden State was in the works last season.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
-    </item>
-    <item>
-      <title>Jacory Croskey-Merritt is emerging. Can he change the Commanders' identity?</title>
-      <link>https://www.nytimes.com/athletic/7897048/2026/12/30/jacory-bill-croskey-merritt-commanders-running-back/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7897048/2026/12/30/jacory-bill-croskey-merritt-commanders-running-back/</guid>
-      <pubDate>Wed, 30 Dec 2026 11:05:46 GMT</pubDate>
-      <description>The Athletic · Wed 6:05 AM — The second-year running back is coming off several notable performances, and could be key in Washington's final two games.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>How would Draymond Green fit the Celtics if the Wizards buy him out?</title>
-      <link>https://www.nytimes.com/athletic/7897572/2026/12/30/draymond-green-celtics-wizards-buyout-jayson-tatum-nba/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7897572/2026/12/30/draymond-green-celtics-wizards-buyout-jayson-tatum-nba/</guid>
-      <pubDate>Wed, 30 Dec 2026 10:45:21 GMT</pubDate>
-      <description>The Athletic · Wed 5:45 AM — Green certainly knows what goes into winning, but he will need to determine what is the right situation for him.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
-    </item>
-    <item>
-      <title>QB future for all 32 NFL teams: Lamar Jackson’s rare leverage and other looming questions</title>
-      <link>https://www.nytimes.com/athletic/7897246/2026/12/30/nfl-quarterback-futures-lamar-jackson-bryce-young/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7897246/2026/12/30/nfl-quarterback-futures-lamar-jackson-bryce-young/</guid>
-      <pubDate>Wed, 30 Dec 2026 10:30:32 GMT</pubDate>
-      <description>The Athletic · Wed 5:30 AM — Jackson holds all of the cards, and he's only one of several quarterbacks who could seek market-setting contracts this offseason.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
-    </item>
-    <item>
-      <title>Was the Washington Wizards' Anthony Davis experiment worth it?</title>
-      <link>https://www.nytimes.com/athletic/7896939/2026/12/30/anthony-davis-wizards-warriors-trade-experiment/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7896939/2026/12/30/anthony-davis-wizards-warriors-trade-experiment/</guid>
-      <pubDate>Wed, 30 Dec 2026 10:23:29 GMT</pubDate>
-      <description>The Athletic · Wed 5:23 AM — Davis played like an All-Star for the Wizards. But was acquiring him from the Mavericks worth it?</description>
-      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
-    </item>
-    <item>
-      <title>LeBron James says Draymond Green would be 'an asset to any team' trying to win a title</title>
-      <link>https://www.nytimes.com/athletic/7897829/2026/12/30/lebron-james-draymond-green-trade-buyout-76ers-reaction/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7897829/2026/12/30/lebron-james-draymond-green-trade-buyout-76ers-reaction/</guid>
-      <pubDate>Wed, 30 Dec 2026 06:44:43 GMT</pubDate>
-      <description>The Athletic · Wed 1:44 AM — "We’ll see what happens, but he could be an asset to any team that is trying to win a championship," James said.</description>
       <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
     </item>
   </channel>
