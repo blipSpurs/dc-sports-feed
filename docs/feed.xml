@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 23:51:52 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:36:33 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -17,11 +17,11 @@
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
     <item>
-      <title>Wizards have so far been unable to expand Anthony Davis trade with Warriors</title>
+      <title>Draymond Green remains with Wizards for now as Anthony Davis trade is finalized</title>
       <link>https://www.nytimes.com/athletic/7900797/2026/12/31/wizards-warriors-trade-draymond-green-anthony-davis-status/</link>
       <guid isPermaLink="true">https://www.nytimes.com/athletic/7900797/2026/12/31/wizards-warriors-trade-draymond-green-anthony-davis-status/</guid>
       <pubDate>Thu, 31 Dec 2026 20:58:13 GMT</pubDate>
-      <description>The Athletic · Thu 3:58 PM — Washington has attempted to expand the deal with the Warriors but have been unsuccessful so far.</description>
+      <description>The Athletic · Thu 3:58 PM — Unable to expand deal, Wizards excuse Green from reporting during trade search.</description>
       <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
     </item>
     <item>
@@ -183,38 +183,6 @@
       <pubDate>Wed, 30 Dec 2026 06:44:43 GMT</pubDate>
       <description>The Athletic · Wed 1:44 AM — "We’ll see what happens, but he could be an asset to any team that is trying to win a championship," James said.</description>
       <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
-    </item>
-    <item>
-      <title>Paul Pierce gets last laugh with Draymond Green after Anthony Davis trade</title>
-      <link>https://www.nytimes.com/athletic/7897421/2026/12/29/paul-pierce-draymond-green-warriors-celtics-anthony-davis-trade-farewell-tour/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7897421/2026/12/29/paul-pierce-draymond-green-warriors-celtics-anthony-davis-trade-farewell-tour/</guid>
-      <pubDate>Wed, 30 Dec 2026 01:34:28 GMT</pubDate>
-      <description>The Athletic · Tue 8:34 PM — Between Green and Pierce, the latter got the last laugh by referencing a viral moment from a 2017 Clippers-Warriors game.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
-    </item>
-    <item>
-      <title>Trump Will Sign the College Sports Bill Into Law Next Week</title>
-      <link>https://www.washingtonsun.com/whitehouse/trump-will-sign-college-sports-bill-white-house-monday</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/whitehouse/trump-will-sign-college-sports-bill-white-house-monday</guid>
-      <pubDate>Tue, 29 Dec 2026 23:03:10 GMT</pubDate>
-      <description>Washington Sun · Tue 6:03 PM — The president will sign the Protect College Sports Act on Jan. 4.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>After trading Anthony Davis, Wizards now must find out who and what they really are</title>
-      <link>https://www.nytimes.com/athletic/7896677/2026/12/29/wizards-anthony-davis-trade-young-players-core/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7896677/2026/12/29/wizards-anthony-davis-trade-young-players-core/</guid>
-      <pubDate>Tue, 29 Dec 2026 22:01:54 GMT</pubDate>
-      <description>The Athletic · Tue 5:01 PM — It's time to take the training wheels off. Let's see what these young Wizards can do on their own, for better or worse.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
-    </item>
-    <item>
-      <title>The Capitals Finally Have a Healthy Defense</title>
-      <link>https://www.washingtonsun.com/sports/the-capitals-finally-have-a-healthy-defense</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/the-capitals-finally-have-a-healthy-defense</guid>
-      <pubDate>Tue, 29 Dec 2026 21:57:00 GMT</pubDate>
-      <description>Washington Sun · Tue 4:57 PM — After months of shuffling, Washington now has a chance to figure out how its top six defensemen fit together.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
 </rss>
