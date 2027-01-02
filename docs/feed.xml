@@ -5,7 +5,7 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 02 Jan 2027 02:38:01 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 10:10:27 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
@@ -79,22 +79,6 @@
       <pubDate>Thu, 31 Dec 2026 10:59:12 GMT</pubDate>
       <description>The Athletic · Thu 5:59 AM — James said Green would be "an asset to any team" trying to win a title.</description>
       <source url="https://www.nytimes.com/athletic/rss/nba/wizards/">The Athletic</source>
-    </item>
-    <item>
-      <title>Georgetown Needs Late Game-Winner to Beat Xavier, 85-83</title>
-      <link>https://www.washingtonsun.com/sports/georgetown-needs-late-game-winner-to-beat-xavier-85-83</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/georgetown-needs-late-game-winner-to-beat-xavier-85-83</guid>
-      <pubDate>Thu, 31 Dec 2026 05:10:23 GMT</pubDate>
-      <description>Washington Sun · Thu 12:10 AM — The Hoyas blew a big second half lead before Jaland Lowe bailed his team out with a 3-pointer in the final seconds.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>The Short-Handed Wizards Lose to the Raptors, 113-100</title>
-      <link>https://www.washingtonsun.com/sports/wizards/the-short-handed-wizards-lose-to-the-raptors-113-100</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/wizards/the-short-handed-wizards-lose-to-the-raptors-113-100</guid>
-      <pubDate>Thu, 31 Dec 2026 03:33:40 GMT</pubDate>
-      <description>Washington Sun · Wed 10:33 PM — A day after its seismic trade of star Anthony Davis, Washington was also without forward Kyshawn George in a second straight loss.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
     </item>
   </channel>
 </rss>
