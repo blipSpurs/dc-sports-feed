@@ -5,11 +5,11 @@
     <link>https://blipspurs.github.io/dc-sports-feed/feed.xml</link>
     <description>Washington, D.C. sports stories from the last 50 hours</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 21:48:17 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 02:38:01 GMT</lastBuildDate>
     <ttl>30</ttl>
     <generator>dc-sports-feed</generator>
     <item>
-      <title>Warriors introduce Anthony Davis, who is expected to debut Saturday vs. Nets</title>
+      <title>Will Warriors give Anthony Davis an extension? AD is not a 'rental,' GM says</title>
       <link>https://www.nytimes.com/athletic/7902630/2027/01/01/warriors-anthony-davis-introduced-debut-nets-dunleavy/</link>
       <guid isPermaLink="true">https://www.nytimes.com/athletic/7902630/2027/01/01/warriors-anthony-davis-introduced-debut-nets-dunleavy/</guid>
       <pubDate>Fri, 01 Jan 2027 20:08:57 GMT</pubDate>
@@ -95,30 +95,6 @@
       <pubDate>Thu, 31 Dec 2026 03:33:40 GMT</pubDate>
       <description>Washington Sun · Wed 10:33 PM — A day after its seismic trade of star Anthony Davis, Washington was also without forward Kyshawn George in a second straight loss.</description>
       <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>The Caps Rally Past the Islanders, 4-2, For Fourth Straight Win</title>
-      <link>https://www.washingtonsun.com/sports/the-caps-rally-past-the-islanders-4-2-for-fourth-straight-win</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/the-caps-rally-past-the-islanders-4-2-for-fourth-straight-win</guid>
-      <pubDate>Wed, 30 Dec 2026 23:56:22 GMT</pubDate>
-      <description>Washington Sun · Wed 6:56 PM — Washington scores three unanswered goals in the third period to extend its winning streak.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>Maryland Holds Off Minnesota For a 84-81 Win</title>
-      <link>https://www.washingtonsun.com/sports/maryland-holds-off-minnesota-for-a-84-81-win</link>
-      <guid isPermaLink="true">https://www.washingtonsun.com/sports/maryland-holds-off-minnesota-for-a-84-81-win</guid>
-      <pubDate>Wed, 30 Dec 2026 23:42:36 GMT</pubDate>
-      <description>Washington Sun · Wed 6:42 PM — Behind Bri McDaniel and Nunu Agara, the Terps hand the Gophers their first loss of the season.</description>
-      <source url="https://www.washingtonsun.com/sports.rss">Washington Sun</source>
-    </item>
-    <item>
-      <title>NFL spread, straight-up picks: 49ers, Bills, Bengals top Week 17 confidence rankings</title>
-      <link>https://www.nytimes.com/athletic/7898648/2026/12/30/nfl-spread-straight-up-picks-confidence-49ers-bills-bengals-week-17/</link>
-      <guid isPermaLink="true">https://www.nytimes.com/athletic/7898648/2026/12/30/nfl-spread-straight-up-picks-confidence-49ers-bills-bengals-week-17/</guid>
-      <pubDate>Wed, 30 Dec 2026 19:52:52 GMT</pubDate>
-      <description>The Athletic · Wed 2:52 PM — Nick Kostos ranks straight up and against the spread picks for every Week 17 NFL game.</description>
-      <source url="https://www.nytimes.com/athletic/rss/nfl/commanders/">The Athletic</source>
     </item>
   </channel>
 </rss>
